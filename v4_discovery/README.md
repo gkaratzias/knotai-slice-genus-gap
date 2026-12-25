@@ -1,5 +1,7 @@
 # Phase 4 (`v4_discovery`): Residual Slice-Genus Modeling & Rich Invariants
 
+**Published Preprint (Zenodo):** https://zenodo.org/records/25642303 — DOI: `10.5281/zenodo.25642303`
+
 Independent, modular extension of the KnotAI Phase 3 benchmark (`v1.0` files in the repository root are untouched).
 
 ## Core Idea
