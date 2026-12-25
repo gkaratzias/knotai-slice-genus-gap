@@ -1,0 +1,563 @@
+{
+  "random_seed": 42,
+  "cv_config": {
+    "n_splits": 5,
+    "n_repeats": 5
+  },
+  "ood_cutoff_crossings": 10,
+  "shap_available": true,
+  "audit": {
+    "raw_rows": 12966,
+    "missing_counts": {
+      "name": 0,
+      "target": 19,
+      "crossing": 0,
+      "signature": 0,
+      "genus_3d": 0,
+      "determinant": 0,
+      "braid_index": 9988,
+      "volume": 1,
+      "alternating": 0,
+      "rasmussen_s": 1,
+      "tau": 0,
+      "abs_signature": 0
+    },
+    "dropped_due_to_missing_volume_approx": 1
+  },
+  "nadeau_bengio_tests": {
+    "SetA_low_collinearity_vs_SetA_no_g3_MacroF1": {
+      "mean_diff": 0.09482329336662079,
+      "t_stat": 2.2324821263799137,
+      "p_value": 0.035174531621164906
+    },
+    "SetB_3D_plus_4D_vs_SetA_low_collinearity_MacroF1": {
+      "mean_diff": 0.11190976468393737,
+      "t_stat": 3.1165754161521777,
+      "p_value": 0.004696807657166291
+    }
+  },
+  "cv_results": {
+    "SetA_no_g3": {
+      "n_knots": 2977,
+      "dropped_rare": 0,
+      "math_baselines_same_data": {
+        "murasugi_bound": {
+          "accuracy": 0.7406785354383608,
+          "macro_f1": 0.6452533777305857,
+          "mae": 0.25999328182734294
+        },
+        "g3_upper_bound": {
+          "accuracy": 0.09304669129996641,
+          "macro_f1": 0.0986092791988203,
+          "mae": 1.8847833389318105
+        },
+        "combined_lower_bound": {
+          "bounds_used": [
+            "|sigma|/2",
+            "|s|/2",
+            "|tau|"
+          ],
+          "accuracy": 0.7675512260665099,
+          "macro_f1": 0.8469214095373072,
+          "mae": 0.23312059119919382
+        },
+        "pinch_sig_half_eq_g3_fraction": 0.07154853879744709
+      },
+      "XGBClassifier": {
+        "oof_acc_mean": 0.9540476990258651,
+        "oof_acc_std_repeats": 0.001815150297091891,
+        "oof_f1_mean": 0.7766169506998862,
+        "oof_f1_std_repeats": 0.014567273323880109,
+        "oof_mae_mean": 0.04595230097413504,
+        "oof_mae_std_repeats": 0.0018151502970918795
+      },
+      "XGBRegressor_Rounded": {
+        "oof_acc_mean": 0.9549210614712796,
+        "oof_acc_std_repeats": 0.0012204166694379944,
+        "oof_f1_mean": 0.8571504137850523,
+        "oof_f1_std_repeats": 0.01410190087526887,
+        "oof_mae_mean": 0.04507893852872019,
+        "oof_mae_std_repeats": 0.0012204166694380237
+      },
+      "RandomForest": {
+        "oof_acc_mean": 0.9441719852200201,
+        "oof_acc_std_repeats": 0.001635292098708518,
+        "oof_f1_mean": 0.7928446554945818,
+        "oof_f1_std_repeats": 0.010432466465467567,
+        "oof_mae_mean": 0.055828014779979854,
+        "oof_mae_std_repeats": 0.0016352920987085086
+      },
+      "MLP": {
+        "oof_acc_mean": 0.9100436681222707,
+        "oof_acc_std_repeats": 0.003644260357437796,
+        "oof_f1_mean": 0.5324402165328507,
+        "oof_f1_std_repeats": 0.030842675418193827,
+        "oof_mae_mean": 0.09049378569029223,
+        "oof_mae_std_repeats": 0.004021094323586277
+      }
+    },
+    "SetA_low_collinearity": {
+      "n_knots": 2977,
+      "dropped_rare": 0,
+      "math_baselines_same_data": {
+        "murasugi_bound": {
+          "accuracy": 0.7406785354383608,
+          "macro_f1": 0.6452533777305857,
+          "mae": 0.25999328182734294
+        },
+        "g3_upper_bound": {
+          "accuracy": 0.09304669129996641,
+          "macro_f1": 0.0986092791988203,
+          "mae": 1.8847833389318105
+        },
+        "combined_lower_bound": {
+          "bounds_used": [
+            "|sigma|/2",
+            "|s|/2",
+            "|tau|"
+          ],
+          "accuracy": 0.7675512260665099,
+          "macro_f1": 0.8469214095373072,
+          "mae": 0.23312059119919382
+        },
+        "pinch_sig_half_eq_g3_fraction": 0.07154853879744709
+      },
+      "XGBClassifier": {
+        "oof_acc_mean": 0.9583473295263687,
+        "oof_acc_std_repeats": 0.0015933545482876938,
+        "oof_f1_mean": 0.8792124265170915,
+        "oof_f1_std_repeats": 0.01939285336453896,
+        "oof_mae_mean": 0.041719852200201545,
+        "oof_mae_std_repeats": 0.0017193797637984167
+      },
+      "XGBRegressor_Rounded": {
+        "oof_acc_mean": 0.9566006046355392,
+        "oof_acc_std_repeats": 0.0006461331562536217,
+        "oof_f1_mean": 0.8774354153690437,
+        "oof_f1_std_repeats": 0.006849664801565793,
+        "oof_mae_mean": 0.043399395364460865,
+        "oof_mae_std_repeats": 0.0006461331562536556
+      },
+      "RandomForest": {
+        "oof_acc_mean": 0.9418878065166275,
+        "oof_acc_std_repeats": 0.0018551160593193346,
+        "oof_f1_mean": 0.8505993520883454,
+        "oof_f1_std_repeats": 0.008135754168466217,
+        "oof_mae_mean": 0.05811219348337252,
+        "oof_mae_std_repeats": 0.0018551160593193233
+      },
+      "MLP": {
+        "oof_acc_mean": 0.9102452133019818,
+        "oof_acc_std_repeats": 0.0012204166694380128,
+        "oof_f1_mean": 0.5457271068285441,
+        "oof_f1_std_repeats": 0.009042452582135447,
+        "oof_mae_mean": 0.09015787705744038,
+        "oof_mae_std_repeats": 0.0014564651252051645
+      }
+    },
+    "SetA_3D_hyperbolic_full": {
+      "n_knots": 2977,
+      "dropped_rare": 0,
+      "math_baselines_same_data": {
+        "murasugi_bound": {
+          "accuracy": 0.7406785354383608,
+          "macro_f1": 0.6452533777305857,
+          "mae": 0.25999328182734294
+        },
+        "g3_upper_bound": {
+          "accuracy": 0.09304669129996641,
+          "macro_f1": 0.0986092791988203,
+          "mae": 1.8847833389318105
+        },
+        "combined_lower_bound": {
+          "bounds_used": [
+            "|sigma|/2",
+            "|s|/2",
+            "|tau|"
+          ],
+          "accuracy": 0.7675512260665099,
+          "macro_f1": 0.8469214095373072,
+          "mae": 0.23312059119919382
+        },
+        "pinch_sig_half_eq_g3_fraction": 0.07154853879744709
+      },
+      "XGBClassifier": {
+        "oof_acc_mean": 0.9583473295263689,
+        "oof_acc_std_repeats": 0.0015933545482877114,
+        "oof_f1_mean": 0.8738497209875924,
+        "oof_f1_std_repeats": 0.012811463861677507,
+        "oof_mae_mean": 0.04165267047363117,
+        "oof_mae_std_repeats": 0.0015933545482877277
+      },
+      "XGBRegressor_Rounded": {
+        "oof_acc_mean": 0.9569365132683909,
+        "oof_acc_std_repeats": 0.001197079588928814,
+        "oof_f1_mean": 0.8772554898934615,
+        "oof_f1_std_repeats": 0.008217940919290755,
+        "oof_mae_mean": 0.043063486731609,
+        "oof_mae_std_repeats": 0.0011970795889288174
+      },
+      "RandomForest": {
+        "oof_acc_mean": 0.9410144440712127,
+        "oof_acc_std_repeats": 0.0024176088969360713,
+        "oof_f1_mean": 0.8549172802912046,
+        "oof_f1_std_repeats": 0.0032218713422305706,
+        "oof_mae_mean": 0.05898555592878737,
+        "oof_mae_std_repeats": 0.002417608896936054
+      },
+      "MLP": {
+        "oof_acc_mean": 0.909371850856567,
+        "oof_acc_std_repeats": 0.0034779117515740072,
+        "oof_f1_mean": 0.564004125579415,
+        "oof_f1_std_repeats": 0.037196913637360274,
+        "oof_mae_mean": 0.09062814914343298,
+        "oof_mae_std_repeats": 0.003477911751574015
+      }
+    },
+    "SetA_no_volume_incl_nonhyp": {
+      "n_knots": 2977,
+      "dropped_rare": 0,
+      "math_baselines_same_data": {
+        "murasugi_bound": {
+          "accuracy": 0.7406785354383608,
+          "macro_f1": 0.6452533777305857,
+          "mae": 0.25999328182734294
+        },
+        "g3_upper_bound": {
+          "accuracy": 0.09304669129996641,
+          "macro_f1": 0.0986092791988203,
+          "mae": 1.8847833389318105
+        },
+        "combined_lower_bound": {
+          "bounds_used": [
+            "|sigma|/2",
+            "|s|/2",
+            "|tau|"
+          ],
+          "accuracy": 0.7675512260665099,
+          "macro_f1": 0.8469214095373072,
+          "mae": 0.23312059119919382
+        },
+        "pinch_sig_half_eq_g3_fraction": 0.07154853879744709
+      },
+      "XGBClassifier": {
+        "oof_acc_mean": 0.9552569701041318,
+        "oof_acc_std_repeats": 0.0024500614751508795,
+        "oof_f1_mean": 0.8564961969431156,
+        "oof_f1_std_repeats": 0.008811361596638161,
+        "oof_mae_mean": 0.04474302989586833,
+        "oof_mae_std_repeats": 0.0024500614751508877
+      },
+      "XGBRegressor_Rounded": {
+        "oof_acc_mean": 0.9553241518307021,
+        "oof_acc_std_repeats": 0.0015022290745715615,
+        "oof_f1_mean": 0.8613754802815299,
+        "oof_f1_std_repeats": 0.011188676824518937,
+        "oof_mae_mean": 0.04467584816929794,
+        "oof_mae_std_repeats": 0.0015022290745715775
+      },
+      "RandomForest": {
+        "oof_acc_mean": 0.9361773597581458,
+        "oof_acc_std_repeats": 0.00300445814914317,
+        "oof_f1_mean": 0.827088884597404,
+        "oof_f1_std_repeats": 0.0053139319340876215,
+        "oof_mae_mean": 0.06429291232784681,
+        "oof_mae_std_repeats": 0.00284631779164459
+      },
+      "MLP": {
+        "oof_acc_mean": 0.9105811219348338,
+        "oof_acc_std_repeats": 0.0018459699918083941,
+        "oof_f1_mean": 0.5427411551912298,
+        "oof_f1_std_repeats": 0.018898757319553653,
+        "oof_mae_mean": 0.08968760497144776,
+        "oof_mae_std_repeats": 0.0021244727310503093
+      }
+    },
+    "SetB_3D_plus_4D": {
+      "n_knots": 2977,
+      "dropped_rare": 0,
+      "math_baselines_same_data": {
+        "murasugi_bound": {
+          "accuracy": 0.7406785354383608,
+          "macro_f1": 0.6452533777305857,
+          "mae": 0.25999328182734294
+        },
+        "g3_upper_bound": {
+          "accuracy": 0.09304669129996641,
+          "macro_f1": 0.0986092791988203,
+          "mae": 1.8847833389318105
+        },
+        "combined_lower_bound": {
+          "bounds_used": [
+            "|sigma|/2",
+            "|s|/2",
+            "|tau|"
+          ],
+          "accuracy": 0.7675512260665099,
+          "macro_f1": 0.8469214095373072,
+          "mae": 0.23312059119919382
+        },
+        "pinch_sig_half_eq_g3_fraction": 0.07154853879744709
+      },
+      "XGBClassifier": {
+        "oof_acc_mean": 0.9787033926771919,
+        "oof_acc_std_repeats": 0.0009677433853468535,
+        "oof_f1_mean": 0.9739513861968568,
+        "oof_f1_std_repeats": 0.0016765302610026883,
+        "oof_mae_mean": 0.021296607322808195,
+        "oof_mae_std_repeats": 0.0009677433853468539
+      },
+      "XGBRegressor_Rounded": {
+        "oof_acc_mean": 0.9790393013100436,
+        "oof_acc_std_repeats": 0.0007733197469413035,
+        "oof_f1_mean": 0.9733840360379762,
+        "oof_f1_std_repeats": 0.0015568614126140446,
+        "oof_mae_mean": 0.02096069868995633,
+        "oof_mae_std_repeats": 0.0007733197469413052
+      },
+      "RandomForest": {
+        "oof_acc_mean": 0.9612361437688948,
+        "oof_acc_std_repeats": 0.0021846976878077662,
+        "oof_f1_mean": 0.93520038990856,
+        "oof_f1_std_repeats": 0.004231420772992868,
+        "oof_mae_mean": 0.03876385623110514,
+        "oof_mae_std_repeats": 0.00218469768780774
+      },
+      "MLP": {
+        "oof_acc_mean": 0.9285858246556937,
+        "oof_acc_std_repeats": 0.0048305483405434784,
+        "oof_f1_mean": 0.642593858861198,
+        "oof_f1_std_repeats": 0.018582530680780678,
+        "oof_mae_mean": 0.07148135707087672,
+        "oof_mae_std_repeats": 0.004927677748308299
+      }
+    }
+  },
+  "ood_results": {
+    "SetA_no_g3": {
+      "math_baselines_ood": {
+        "murasugi_bound": {
+          "accuracy": 0.7397360703812317,
+          "macro_f1": 0.643684022456134,
+          "mae": 0.26099706744868034
+        },
+        "g3_upper_bound": {
+          "accuracy": 0.08431085043988269,
+          "macro_f1": 0.09207117556865348,
+          "mae": 1.9314516129032258
+        },
+        "combined_lower_bound": {
+          "bounds_used": [
+            "|sigma|/2",
+            "|s|/2",
+            "|tau|"
+          ],
+          "accuracy": 0.7668621700879765,
+          "macro_f1": 0.8445736486322616,
+          "mae": 0.23387096774193547
+        },
+        "pinch_sig_half_eq_g3_fraction": 0.06414956011730205
+      },
+      "XGBClassifier": {
+        "accuracy": 0.9241202346041055,
+        "macro_f1": 0.5627037224226411,
+        "mae": 0.07771260997067449
+      },
+      "XGBRegressor_Rounded": {
+        "accuracy": 0.6132697947214076,
+        "macro_f1": 0.4359861994362391,
+        "mae": 0.3911290322580645
+      },
+      "RandomForest": {
+        "accuracy": 0.8852639296187683,
+        "macro_f1": 0.5075769125075793,
+        "mae": 0.1158357771260997
+      },
+      "MLP": {
+        "accuracy": 0.6334310850439883,
+        "macro_f1": 0.1351440762729069,
+        "mae": 0.4351173020527859
+      }
+    },
+    "SetA_low_collinearity": {
+      "math_baselines_ood": {
+        "murasugi_bound": {
+          "accuracy": 0.7397360703812317,
+          "macro_f1": 0.643684022456134,
+          "mae": 0.26099706744868034
+        },
+        "g3_upper_bound": {
+          "accuracy": 0.08431085043988269,
+          "macro_f1": 0.09207117556865348,
+          "mae": 1.9314516129032258
+        },
+        "combined_lower_bound": {
+          "bounds_used": [
+            "|sigma|/2",
+            "|s|/2",
+            "|tau|"
+          ],
+          "accuracy": 0.7668621700879765,
+          "macro_f1": 0.8445736486322616,
+          "mae": 0.23387096774193547
+        },
+        "pinch_sig_half_eq_g3_fraction": 0.06414956011730205
+      },
+      "XGBClassifier": {
+        "accuracy": 0.9252199413489736,
+        "macro_f1": 0.604673187253869,
+        "mae": 0.07624633431085044
+      },
+      "XGBRegressor_Rounded": {
+        "accuracy": 0.6085043988269795,
+        "macro_f1": 0.47796318212682887,
+        "mae": 0.39552785923753664
+      },
+      "RandomForest": {
+        "accuracy": 0.8885630498533724,
+        "macro_f1": 0.5383497129074153,
+        "mae": 0.1125366568914956
+      },
+      "MLP": {
+        "accuracy": 0.6352639296187683,
+        "macro_f1": 0.1711155657507101,
+        "mae": 0.4901026392961877
+      }
+    },
+    "SetA_3D_hyperbolic_full": {
+      "math_baselines_ood": {
+        "murasugi_bound": {
+          "accuracy": 0.7397360703812317,
+          "macro_f1": 0.643684022456134,
+          "mae": 0.26099706744868034
+        },
+        "g3_upper_bound": {
+          "accuracy": 0.08431085043988269,
+          "macro_f1": 0.09207117556865348,
+          "mae": 1.9314516129032258
+        },
+        "combined_lower_bound": {
+          "bounds_used": [
+            "|sigma|/2",
+            "|s|/2",
+            "|tau|"
+          ],
+          "accuracy": 0.7668621700879765,
+          "macro_f1": 0.8445736486322616,
+          "mae": 0.23387096774193547
+        },
+        "pinch_sig_half_eq_g3_fraction": 0.06414956011730205
+      },
+      "XGBClassifier": {
+        "accuracy": 0.9200879765395894,
+        "macro_f1": 0.5933996100023382,
+        "mae": 0.0813782991202346
+      },
+      "XGBRegressor_Rounded": {
+        "accuracy": 0.6030058651026393,
+        "macro_f1": 0.4659921546637529,
+        "mae": 0.4010263929618768
+      },
+      "RandomForest": {
+        "accuracy": 0.8834310850439883,
+        "macro_f1": 0.5381939397836141,
+        "mae": 0.11766862170087977
+      },
+      "MLP": {
+        "accuracy": 0.6334310850439883,
+        "macro_f1": 0.13591423957472498,
+        "mae": 0.42558651026392963
+      }
+    },
+    "SetA_no_volume_incl_nonhyp": {
+      "math_baselines_ood": {
+        "murasugi_bound": {
+          "accuracy": 0.7397360703812317,
+          "macro_f1": 0.643684022456134,
+          "mae": 0.26099706744868034
+        },
+        "g3_upper_bound": {
+          "accuracy": 0.08431085043988269,
+          "macro_f1": 0.09207117556865348,
+          "mae": 1.9314516129032258
+        },
+        "combined_lower_bound": {
+          "bounds_used": [
+            "|sigma|/2",
+            "|s|/2",
+            "|tau|"
+          ],
+          "accuracy": 0.7668621700879765,
+          "macro_f1": 0.8445736486322616,
+          "mae": 0.23387096774193547
+        },
+        "pinch_sig_half_eq_g3_fraction": 0.06414956011730205
+      },
+      "XGBClassifier": {
+        "accuracy": 0.9230205278592375,
+        "macro_f1": 0.6006650910824564,
+        "mae": 0.07844574780058651
+      },
+      "XGBRegressor_Rounded": {
+        "accuracy": 0.5993401759530792,
+        "macro_f1": 0.4404640266223201,
+        "mae": 0.4046920821114369
+      },
+      "RandomForest": {
+        "accuracy": 0.9134897360703812,
+        "macro_f1": 0.5864991982081458,
+        "mae": 0.08760997067448681
+      },
+      "MLP": {
+        "accuracy": 0.6356304985337243,
+        "macro_f1": 0.13764914932471203,
+        "mae": 0.437316715542522
+      }
+    },
+    "SetB_3D_plus_4D": {
+      "math_baselines_ood": {
+        "murasugi_bound": {
+          "accuracy": 0.7397360703812317,
+          "macro_f1": 0.643684022456134,
+          "mae": 0.26099706744868034
+        },
+        "g3_upper_bound": {
+          "accuracy": 0.08431085043988269,
+          "macro_f1": 0.09207117556865348,
+          "mae": 1.9314516129032258
+        },
+        "combined_lower_bound": {
+          "bounds_used": [
+            "|sigma|/2",
+            "|s|/2",
+            "|tau|"
+          ],
+          "accuracy": 0.7668621700879765,
+          "macro_f1": 0.8445736486322616,
+          "mae": 0.23387096774193547
+        },
+        "pinch_sig_half_eq_g3_fraction": 0.06414956011730205
+      },
+      "XGBClassifier": {
+        "accuracy": 0.9439149560117303,
+        "macro_f1": 0.7350966889915219,
+        "mae": 0.056085043988269793
+      },
+      "XGBRegressor_Rounded": {
+        "accuracy": 0.6312316715542522,
+        "macro_f1": 0.61245528320437,
+        "mae": 0.3717008797653959
+      },
+      "RandomForest": {
+        "accuracy": 0.9090909090909091,
+        "macro_f1": 0.6700081269491727,
+        "mae": 0.09090909090909091
+      },
+      "MLP": {
+        "accuracy": 0.6462609970674487,
+        "macro_f1": 0.19254696422249817,
+        "mae": 0.4237536656891496
+      }
+    }
+  }
+}

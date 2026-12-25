@@ -1,0 +1,18 @@
+{
+  "raw_rows": 12966,
+  "missing_counts": {
+    "name": 0,
+    "target": 19,
+    "crossing": 0,
+    "signature": 0,
+    "genus_3d": 0,
+    "determinant": 0,
+    "braid_index": 9988,
+    "volume": 1,
+    "alternating": 0,
+    "rasmussen_s": 1,
+    "tau": 0,
+    "abs_signature": 0
+  },
+  "dropped_due_to_missing_volume_approx": 1
+}

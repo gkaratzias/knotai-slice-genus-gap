@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Environment & OS
+.env
+.DS_Store
+Thumbs.db
+
+# Generated/large local artifacts (optional: remove if you intend to commit KnotInfo CSV)
+# data/knotinfo_data.csv
