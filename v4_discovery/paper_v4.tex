@@ -1,0 +1,130 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{float}
+
+\title{\textbf{Residual Learning of the Smooth Slice-Genus Gap: Rediscovering Classical Obstructions and Outperforming Concordance Bounds on 12,946 Prime Knots}}
+
+\author{George Karatzias\\
+KnotAI Visuals --- Independent Research \& Mathematical Visualization\\
+\url{https://www.youtube.com/@KnotAIVisuals}\\
+Code: \url{https://github.com/gkaratzias/knotai-slice-genus-gap}}
+
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Direct classification of the smooth four-dimensional slice genus $g_4(K)$ fails to extrapolate out-of-distribution (OOD) to unseen genus values and wastes model capacity re-learning proven lower bounds. Here we reformulate the task as \textbf{residual prediction} $\Delta(K) = g_4(K) - \mathrm{LB}(K)$ with $\hat{g}_4(K) = \mathrm{LB}(K) + \hat{\Delta}(K)$, evaluated across all $12{,}946$ exact-$g_4$ prime knots with $\le 13$ crossings from \texttt{database\_knotinfo} (\texttt{2026.12.16}) and a rich $2{,}977$-knot ($\le 12$ crossings) subset incorporating Alexander/Jones/Conway polynomial vectors, Chern--Simons invariants, maximum cusp volume, and Turaev genus. Compared against our earlier direct-classification Phase~3 baseline (OOD Macro-F1 $= 0.7351$, $0\%$ on unseen $g_4 = 5$), residual modeling raises strict OOD performance to $97.27\%$ accuracy / $0.9704$ Macro-F1 on 13-crossing knots (train $\le 11$, $n=801$ $\to$ test $= 12\text{--}13$, $n=12{,}145$) and $98.24\%$ accuracy / $0.9790$ Macro-F1 on rich 12-crossing knots (train $\le 10$ $\to$ test $= 11\text{--}12$), decisively surpassing both the proven lower bound ($0.8583$ / $0.8450$) and a majority-class dummy prior ($0.8483$ / $0.8234$), while achieving $100\%$ zero-shot accuracy on unseen classes ($g_4 = 5$ in \texttt{12c}, $g_4 = 6$ in \texttt{13c}). On a slice-vs-nonslice probe over $\sigma = s = \tau = 0$ knots ($N = 3{,}379$), adding cyclic branched-cover torsion, Tristram--Levine signature-function jumps, and square-determinant indicators raises ROC-AUC from $0.9838$ to $0.9902$ ($0.9912$ on \texttt{12c}) and PR-AUC from $0.8772$ to $0.9296$ ($0.9565$ on \texttt{12c}). TreeSHAP attribution autonomously rediscovers Fox--Milnor (\texttt{det\_is\_square} \#1, \texttt{det\_odd\_primes} \#2) and Tristram--Levine jump statistics as the primary classical drivers beyond $\sigma(K)$, and recovers several famous Lewark--McCoy hard benchmark knots ($11n_9$ using purely 3D features, plus $12n_{505}$, $12a_{908}$, and $12a_{1185}$ beating $\max(|\sigma|/2, |s|/2, |\tau|)$).
+\end{abstract}
+
+\textbf{Keywords:} Smooth Slice Genus, Residual Learning, KnotInfo, Fox--Milnor Condition, Tristram--Levine Signature, Cyclic Branched Covers, TreeSHAP, Out-of-Distribution Generalization.
+
+\section{Motivation and Methodological Shift}
+In earlier work (Phase~2, DOI: \texttt{10.5281/zenodo.24989515}; Phase~3 \texttt{v1.0}, $N = 2{,}977$), predicting $g_4(K)$ directly with tabular classifiers revealed two structural bottlenecks: (1) zero extrapolation to unseen $g_4$ classes ($0/8$ on $g_4 = 5$, dropping OOD Macro-F1 to $0.7351$, below the combined lower bound's $0.8446$), and (2) missing 13-crossing data caused by requiring \texttt{braid\_index}.
+
+Phase~4 (\texttt{v4\_discovery}) addresses both issues cleanly without altering any \texttt{v1.0} artifacts:
+\begin{itemize}
+    \item \textbf{Residual Target:} $\Delta(K) = g_4(K) - \mathrm{LB}(K) \ge 0$, with $\mathrm{LB}_{3D}(K) = |\sigma(K)|/2$ and $\mathrm{LB}_{4D}(K) = \max(|\sigma(K)|/2, |s(K)|/2, |\tau(K)|)$. Predictions $\hat{g}_4(K) = \mathrm{LB}(K) + \hat{\Delta}(K)$ never violate the proven lower bound and extrapolate seamlessly to unseen $g_4$ values.
+    \item \textbf{Rich Non-4D Invariants:} Extracted from \texttt{database\_knotinfo} (\texttt{2026.12.16}): Tristram--Levine \texttt{signature\_function} $\sigma_\omega(K)$ (0 missing across $12{,}966$ rows), cyclic branched-cover homology torsion $H_1(\Sigma_n(K); \mathbb{Z})$ for $n \in \{2,3,4,5\}$ (1 missing), determinant arithmetic (\texttt{det\_is\_square}, \texttt{det\_odd\_primes}), and on $\le 12$ crossings, Alexander/Jones/Conway polynomial vectors, Chern--Simons invariants, maximum cusp volume, and Turaev genus.
+\end{itemize}
+
+\section{Dataset Summary}
+\begin{itemize}
+    \item \textbf{\texttt{knotinfo\_rich\_13c.csv}:} $12{,}946$ exact-$g_4$ prime knots ($\le 13$ crossings, $86$ columns). $\Delta_{4D} \in \{0: 9{,}949,\; 1: 2{,}991,\; 2: 6\}$; $\Delta_{3D} \in \{0: 9{,}606,\; 1: 3{,}331,\; 2: 9\}$. Subset $\mathrm{LB}_{4D} = 0$ ($\sigma = s = \tau = 0$): $3{,}379$ knots ($511$ slice with $g_4 = 0$, $2{,}868$ non-slice with $g_4 \ge 1$).
+    \item \textbf{\texttt{knotinfo\_rich\_12c.csv}:} $2{,}977$ exact-$g_4$ prime knots ($\le 12$ crossings, complete polynomial and hyperbolic coverage).
+\end{itemize}
+
+\section{Experimental Results}
+
+\subsection{Residual Prediction vs.\ Direct Phase~3 and Baselines}
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{lccccccc}
+\toprule
+Experiment & $N$ & CV Acc & CV F1 & OOD Acc & OOD F1 & LB OOD F1 & Unseen $g_4$ \\
+\midrule
+Phase~3 \texttt{v1.0} (\texttt{SetB}, direct) & 2,977 & 0.9787 & 0.9740 & 0.9439 & 0.7351 & 0.8446 & 0.00 ($g_4{=}5$) \\
+\texttt{13c\_3D\_base\_delta3d} & 12,946 & 0.9565 & 0.9102 & 0.9364 & 0.8019 & 0.7470 & \textbf{1.00} ($g_4{=}6$) \\
+\texttt{13c\_3D\_rich\_delta3d} & 12,946 & \textbf{0.9752} & \textbf{0.9635} & \textbf{0.9573} & \textbf{0.8675} & 0.7470 & \textbf{1.00} ($g_4{=}6$) \\
+\texttt{13c\_4D\_rich\_delta4d} & 12,946 & \textbf{0.9810} & \textbf{0.9788} & \textbf{0.9727} & \textbf{0.9704} & 0.8583 & \textbf{1.00} ($g_4{=}6$) \\
+\texttt{12c\_poly\_geom\_4D\_delta4d} & 2,975 & \textbf{0.9839} & \textbf{0.9809} & \textbf{0.9824} & \textbf{0.9790} & 0.8450 & \textbf{1.00} ($g_4{=}5$) \\
+\bottomrule
+\end{tabular}
+\caption{Comparison of direct $g_4$ classification (\texttt{v1.0}) against residual prediction $\Delta(K) = g_4(K) - \mathrm{LB}(K)$. Dummy prior OOD F1 was $0.7388$ (\texttt{13c\_3D}), $0.8483$ (\texttt{13c\_4D}), and $0.8234$ (\texttt{12c\_4D}).}
+\end{table}
+
+\subsection{Slice vs.\ Non-Slice Discovery Probe ($\sigma = s = \tau = 0$)}
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{lccccc}
+\toprule
+Feature Set & $N$ ($\mathrm{LB}_{4D}{=}0$) & Slice ($g_4{=}0$) & ROC-AUC & PR-AUC & Bal.\ Acc \\
+\midrule
+\texttt{13c\_base\_no\_foxmilnor} & 3,379 & 511 (15.12\%) & 0.9838 & 0.8772 & 0.9692 \\
+\texttt{13c\_rich\_with\_foxmilnor\_torsion\_sigfn} & 3,379 & 511 (15.12\%) & \textbf{0.9902} & \textbf{0.9296} & \textbf{0.9745} \\
+\texttt{12c\_poly\_geom\_torsion\_sigfn} & 831 & 158 (19.01\%) & \textbf{0.9912} & \textbf{0.9565} & 0.9608 \\
+\bottomrule
+\end{tabular}
+\caption{Binary classification of slice ($g_4=0$) vs.\ non-slice ($g_4\ge 1$) knots when classical signature and 4D concordance bounds all vanish.}
+\end{table}
+
+\subsection{TreeSHAP Feature Attribution}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.82\textwidth]{results/shap_slice_probe_13c_rich_with_foxmilnor_torsion_sigfn.png}
+\caption{Top 15 TreeSHAP features for distinguishing slice vs.\ non-slice knots when $\sigma = s = \tau = 0$ ($N=3{,}379$). The model autonomously ranks Fox--Milnor obstructions (\texttt{det\_is\_square}, \texttt{det\_odd\_primes}, \texttt{determinant}, \texttt{tor2\_is\_square}) at the very top.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.82\textwidth]{results/shap_residual_13c_3D_rich_delta3d.png}
+\caption{Top 15 TreeSHAP features for the purely 3D residual $\Delta_{3D}(K)$ across $12{,}946$ prime knots. Tristram--Levine jump statistics and \texttt{tor5\_rank} explain the $+0.0656$ OOD Macro-F1 lift over classical invariants alone.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.82\textwidth]{results/shap_residual_12c_poly_geom_4D_delta4d.png}
+\caption{Top 15 TreeSHAP features for $\Delta_{4D}(K)$ on the rich 12-crossing dataset, highlighting \texttt{sigfn\_num\_jumps}, \texttt{chern\_simons}, \texttt{tor4\_log\_order}, \texttt{tor5\_log\_order}, \texttt{conway\_l2}, and \texttt{vol\_per\_crossing}.}
+\end{figure}
+
+\subsection{Hard Benchmark Knots (Out-of-Fold Audit)}
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{llcccc}
+\toprule
+Knot & Experiment & True $g_4$ & Lower Bound & Pred $g_4$ & Beats Bound? \\
+\midrule
+$10_{139}$ & \texttt{13c\_3D\_base} / \texttt{13c\_3D\_rich} & 4 & 3 ($|\sigma|/2$) & \textbf{4} & \textbf{Yes} \\
+$11n_9$ & \texttt{13c\_3D\_rich} (no $s,\tau$) & 3 & 2 ($|\sigma|/2$) & \textbf{3} & \textbf{Yes} \\
+$12n_{505}$ & \texttt{13c\_4D\_rich} & 2 & 1 (max) & \textbf{2} & \textbf{Yes} \\
+$12a_{908}$ & \texttt{12c\_poly\_geom\_4D} & 2 & 1 (max) & \textbf{2} & \textbf{Yes} \\
+$12a_{1185}$ & \texttt{12c\_poly\_geom\_4D} & 2 & 1 (max) & \textbf{2} & \textbf{Yes} \\
+$11n_{34}$ (Conway) & all configs & 1 & 0 (max) & 0 & No (open limit) \\
+$11n_{45}$ & all configs & 1 & 0 (max) & 0 & No (open limit) \\
+\bottomrule
+\end{tabular}
+\caption{Performance on celebrated literature benchmark knots.}
+\end{table}
+
+\section{Limitations and Future Work}
+The Conway knot $11n_{34}$ and $11n_{45}$ remain unsolved ($0$ predicted) because their Fox--Milnor and classical algebraic obstructions vanish (\texttt{det\_is\_square} $= 1$). Resolving them likely requires full polynomial factorization over $\mathbb{Z}[t,t^{-1}]$, knot Floer complex invariants, or finite-field Rasmussen invariants. Future work will extract explicit decision-tree thresholds on Tristram--Levine jump locations, cyclic branched-cover torsion, and Chern--Simons invariants to propose formal, testable conjectures.
+
+\begin{thebibliography}{9}
+\bibitem{davies2021} A. Davies et al., ``Advancing mathematics by guiding human intuition with AI,'' \textit{Nature}, 600, 70--74, 2021.
+\bibitem{foxmilnor1966} R. H. Fox and J. W. Milnor, ``Singularities of 2-spheres in 4-space and cobordism of knots,'' \textit{Osaka J. Math.}, 3, 257--267, 1966.
+\bibitem{lewark2023} L. Lewark and D. McCoy, ``On calculating the slice genera of 11- and 12-crossing knots,'' \texttt{arXiv:1508.01098v3}, 2023.
+\bibitem{knotinfo} C. Livingston and A. H. Moore, \textit{KnotInfo: Table of Knot Invariants} (\texttt{database\_knotinfo} \texttt{2026.12.16}), \url{https://knotinfo.org/}.
+\bibitem{karatzias2026a} G. Karatzias, ``Knot Theory and Artificial Intelligence: A Conceptual and Bibliographic Survey (2019--2026),'' Zenodo, DOI: \texttt{10.5281/zenodo.24989032}, 2026.
+\bibitem{karatzias2026b} G. Karatzias, ``Predicting the Four-Dimensional Smooth Slice Genus from Classical Knot Invariants,'' Zenodo, DOI: \texttt{10.5281/zenodo.24989515}, 2026.
+\end{thebibliography}
+
+\end{document}
