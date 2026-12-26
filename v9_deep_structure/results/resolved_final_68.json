@@ -1,0 +1,817 @@
+{
+  "input_count": 68,
+  "elapsed_s": 101.9,
+  "backtrack_resolved_count": 27,
+  "bfs3_resolved_count": 0,
+  "still_unresolved_count": 41,
+  "counts": {
+    "STILL_UNRESOLVED": 41,
+    "1STEP_BT_fwd | POSITIVE": 16,
+    "1STEP_BT_rev | POSITIVE": 11
+  },
+  "backtrack_resolved": [
+    {
+      "tag": "13c",
+      "pair": [
+        "13n_3925",
+        "13n_3904"
+      ],
+      "method": "1STEP_BT_fwd",
+      "hit": {
+        "try": 11,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "tag": "13c",
+      "pair": [
+        "13n_3919",
+        "13n_3932"
+      ],
+      "method": "1STEP_BT_rev",
+      "hit": {
+        "try": 11,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      }
+    },
+    {
+      "tag": "13c",
+      "pair": [
+        "13n_3937",
+        "13n_3870"
+      ],
+      "method": "1STEP_BT_rev",
+      "hit": {
+        "try": 16,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "tag": "13c",
+      "pair": [
+        "13n_3933",
+        "13n_3874"
+      ],
+      "method": "1STEP_BT_fwd",
+      "hit": {
+        "try": 0,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n2421",
+        "K14n2498"
+      ],
+      "method": "1STEP_BT_rev",
+      "hit": {
+        "try": 16,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n2420",
+        "K14n2503"
+      ],
+      "method": "1STEP_BT_rev",
+      "hit": {
+        "try": 8,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n5865",
+        "K14n6370"
+      ],
+      "method": "1STEP_BT_rev",
+      "hit": {
+        "try": 13,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n6376",
+        "K14n5827"
+      ],
+      "method": "1STEP_BT_rev",
+      "hit": {
+        "try": 5,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      }
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n6376",
+        "K14n5856"
+      ],
+      "method": "1STEP_BT_rev",
+      "hit": {
+        "try": 15,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      }
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n6385",
+        "K14n5878"
+      ],
+      "method": "1STEP_BT_rev",
+      "hit": {
+        "try": 6,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n6379",
+        "K14n6410"
+      ],
+      "method": "1STEP_BT_fwd",
+      "hit": {
+        "try": 5,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      }
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n6383",
+        "K14n6407"
+      ],
+      "method": "1STEP_BT_fwd",
+      "hit": {
+        "try": 6,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      }
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n9772",
+        "K14n18910"
+      ],
+      "method": "1STEP_BT_fwd",
+      "hit": {
+        "try": 13,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n18908",
+        "K14n9022"
+      ],
+      "method": "1STEP_BT_fwd",
+      "hit": {
+        "try": 14,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      }
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n18911",
+        "K14n11680"
+      ],
+      "method": "1STEP_BT_rev",
+      "hit": {
+        "try": 1,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n9023",
+        "K14n18909"
+      ],
+      "method": "1STEP_BT_rev",
+      "hit": {
+        "try": 17,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      }
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n11120",
+        "K14n18846"
+      ],
+      "method": "1STEP_BT_fwd",
+      "hit": {
+        "try": 2,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n19382",
+        "K14n11064"
+      ],
+      "method": "1STEP_BT_rev",
+      "hit": {
+        "try": 11,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n11681",
+        "K14n19383"
+      ],
+      "method": "1STEP_BT_fwd",
+      "hit": {
+        "try": 5,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n11626",
+        "K14n18897"
+      ],
+      "method": "1STEP_BT_fwd",
+      "hit": {
+        "try": 11,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n18856",
+        "K14n11458"
+      ],
+      "method": "1STEP_BT_fwd",
+      "hit": {
+        "try": 0,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n18859",
+        "K14n13014"
+      ],
+      "method": "1STEP_BT_fwd",
+      "hit": {
+        "try": 7,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      }
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n12280",
+        "K14n19114"
+      ],
+      "method": "1STEP_BT_fwd",
+      "hit": {
+        "try": 0,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      }
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n13438",
+        "K14n18883"
+      ],
+      "method": "1STEP_BT_fwd",
+      "hit": {
+        "try": 9,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      }
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n18889",
+        "K14n13582"
+      ],
+      "method": "1STEP_BT_fwd",
+      "hit": {
+        "try": 5,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n20340",
+        "K14n20694"
+      ],
+      "method": "1STEP_BT_fwd",
+      "hit": {
+        "try": 16,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n20866",
+        "K14n20875"
+      ],
+      "method": "1STEP_BT_fwd",
+      "hit": {
+        "try": 17,
+        "type": "POSITIVE",
+        "perm": "R_z",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ]
+      }
+    }
+  ],
+  "bfs3_resolved": [],
+  "still_unresolved": [
+    {
+      "tag": "13c",
+      "pair": [
+        "13n_3916",
+        "13n_3931"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n2502",
+        "K14n4655"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n2502",
+        "K14n2414"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n5867",
+        "K14n2498"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n2421",
+        "K14n4655"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n5867",
+        "K14n2414"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n2420",
+        "K14n5868"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n2501",
+        "K14n5868"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n2501",
+        "K14n2423"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n4659",
+        "K14n2503"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n4659",
+        "K14n2423"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n5852",
+        "K14n5828"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n5865",
+        "K14n5828"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n5852",
+        "K14n6378"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n5822",
+        "K14n6370"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n5822",
+        "K14n6378"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n5830",
+        "K14n5863"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n5830",
+        "K14n5856"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n6371",
+        "K14n5827"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n6371",
+        "K14n5863"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n6388",
+        "K14n5874"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n9150",
+        "K14n19116"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n18862",
+        "K14n8646"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n18911",
+        "K14n9773"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n11063",
+        "K14n9773"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n9023",
+        "K14n11680"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n11063",
+        "K14n18909"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n19251",
+        "K14n9474"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n9137",
+        "K14n18881"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n18896",
+        "K14n10819"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n13388",
+        "K14n18878"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n19249",
+        "K14n12983"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n18901",
+        "K14n13016"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n13395",
+        "K14n18904"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n20693",
+        "K14n20334"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n20345",
+        "K14n20581"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n20692",
+        "K14n20350"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n20842",
+        "K14n20833"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n20839",
+        "K14n20829"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n20862",
+        "K14n20872"
+      ]
+    },
+    {
+      "tag": "14c",
+      "pair": [
+        "K14n22185",
+        "K14n22589"
+      ]
+    }
+  ]
+}
