@@ -30,20 +30,20 @@ def add_page_number(canvas, doc):
 
 def build_styles():
     styles = getSampleStyleSheet()
-    styles.add(ParagraphStyle("PaperTitle", fontName="Times-Bold", fontSize=14.8, leading=18.5,
-                              alignment=TA_CENTER, spaceAfter=6, textColor=colors.HexColor("#111111")))
+    styles.add(ParagraphStyle("PaperTitle", fontName="Times-Bold", fontSize=14.6, leading=21.5,
+                              alignment=TA_CENTER, spaceAfter=7, textColor=colors.HexColor("#111111")))
     styles.add(ParagraphStyle("PaperAuthor", fontName="Times-Roman", fontSize=9.6, leading=13,
                               alignment=TA_CENTER, spaceAfter=2, textColor=colors.HexColor("#333333")))
     styles.add(ParagraphStyle("AbsHeading", fontName="Times-Bold", fontSize=9.8, leading=12.5,
                               alignment=TA_CENTER, spaceBefore=5, spaceAfter=2))
-    styles.add(ParagraphStyle("AbsBody", fontName="Times-Roman", fontSize=9.0, leading=12.2,
-                              alignment=TA_JUSTIFY, leftIndent=16, rightIndent=16, spaceAfter=5))
-    styles.add(ParagraphStyle("H1", fontName="Times-Bold", fontSize=11.4, leading=14,
-                              spaceBefore=10, spaceAfter=3, textColor=colors.HexColor("#111111")))
-    styles.add(ParagraphStyle("H2", fontName="Times-Bold", fontSize=9.9, leading=12.5,
-                              spaceBefore=7, spaceAfter=2, textColor=colors.HexColor("#222222")))
-    styles.add(ParagraphStyle("Body", fontName="Times-Roman", fontSize=9.4, leading=12.8,
-                              alignment=TA_JUSTIFY, spaceAfter=4))
+    styles.add(ParagraphStyle("AbsBody", fontName="Times-Roman", fontSize=9.0, leading=14.2,
+                              alignment=TA_JUSTIFY, leftIndent=16, rightIndent=16, spaceAfter=6))
+    styles.add(ParagraphStyle("H1", fontName="Times-Bold", fontSize=11.4, leading=15.0,
+                              spaceBefore=12, spaceAfter=6, textColor=colors.HexColor("#111111")))
+    styles.add(ParagraphStyle("H2", fontName="Times-Bold", fontSize=9.9, leading=13.5,
+                              spaceBefore=8, spaceAfter=4, textColor=colors.HexColor("#222222")))
+    styles.add(ParagraphStyle("Body", fontName="Times-Roman", fontSize=9.4, leading=14.4,
+                              alignment=TA_JUSTIFY, spaceAfter=6))
     styles.add(ParagraphStyle("BulletP", fontName="Times-Roman", fontSize=9.2, leading=12.4,
                               leftIndent=14, firstLineIndent=-8, spaceAfter=2.5, alignment=TA_JUSTIFY))
     styles.add(ParagraphStyle("Caption", fontName="Times-Italic", fontSize=8.2, leading=10.5,
@@ -71,8 +71,8 @@ def make_table(data, col_widths):
         ("LINEBELOW", (0, 0), (-1, 0), 0.6, colors.black),
         ("LINEBELOW", (0, -1), (-1, -1), 1.0, colors.black),
         ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#F2F4F8")),
-        ("TOPPADDING", (0, 0), (-1, -1), 2.8),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 2.8),
+        ("TOPPADDING", (0, 0), (-1, -1), 3.6),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 3.6),
         ("LEFTPADDING", (0, 0), (-1, -1), 3.0),
         ("RIGHTPADDING", (0, 0), (-1, -1), 3.0),
     ]))
