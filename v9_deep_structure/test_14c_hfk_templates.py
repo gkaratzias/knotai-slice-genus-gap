@@ -21,12 +21,18 @@ OUT_JSON = ROOT / "v9_deep_structure" / "results" / "hfk_templates_14c.json"
 
 def alex_diff_vec(ra: dict, rb: dict) -> tuple[tuple[int, int], ...]:
     as_ = sorted({k[0] for k in ra} | {k[0] for k in rb})
-    out = []
-    for a in as_:
-        dv = sum(v for (x, _), v in ra.items() if x == a) - sum(v for (x, _), v in rb.items() if x == a)
-        if dv != 0:
-            out.append((a, dv))
-    return tuple(out)
+    if not as_:
+        return ()
+    raw = {
+        a: sum(v for (x, _), v in ra.items() if x == a) - sum(v for (x, _), v in rb.items() if x == a)
+        for a in range(as_[0], as_[-1] + 1)
+    }
+    nz = [a for a, dv in raw.items() if dv != 0]
+    if not nz:
+        return ()
+    lo, hi = min(nz), max(nz)
+    # Preserve internal zero coefficients so printed vectors match polynomial degrees.
+    return tuple((a, raw[a]) for a in range(lo, hi + 1))
 
 
 def check_divisibility(vec: tuple[tuple[int, int], ...]) -> dict:
