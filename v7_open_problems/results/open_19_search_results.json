@@ -1,0 +1,303 @@
+{
+  "proven_count": 2,
+  "results": [
+    {
+      "name": "13a_2554",
+      "range": "[1,2]",
+      "PROVEN": false,
+      "hits": [],
+      "checked_neighbors": 117,
+      "checked_smoothings": 0
+    },
+    {
+      "name": "13a_2844",
+      "range": "[1,2]",
+      "PROVEN": false,
+      "hits": [],
+      "checked_neighbors": 117,
+      "checked_smoothings": 0
+    },
+    {
+      "name": "13a_4184",
+      "range": "[1,2]",
+      "PROVEN": false,
+      "hits": [],
+      "checked_neighbors": 117,
+      "checked_smoothings": 0
+    },
+    {
+      "name": "13n_65",
+      "range": "[0,1]",
+      "PROVEN": true,
+      "hits": [
+        {
+          "type": "1_crossing_change_to_slice",
+          "diagram": "base",
+          "crossing_idx": 7,
+          "neighbor": "0_1 (0-crossing diagram)",
+          "neighbor_g4": 0,
+          "implies": "g4(K) <= 1"
+        },
+        {
+          "type": "1_crossing_change_to_slice",
+          "diagram": "rand_0_c13",
+          "crossing_idx": 7,
+          "neighbor": "0_1 (0-crossing diagram)",
+          "neighbor_g4": 0,
+          "implies": "g4(K) <= 1"
+        },
+        {
+          "type": "1_crossing_change_to_slice",
+          "diagram": "rand_1_c13",
+          "crossing_idx": 7,
+          "neighbor": "0_1 (0-crossing diagram)",
+          "neighbor_g4": 0,
+          "implies": "g4(K) <= 1"
+        },
+        {
+          "type": "1_crossing_change_to_slice",
+          "diagram": "rand_2_c13",
+          "crossing_idx": 7,
+          "neighbor": "0_1 (0-crossing diagram)",
+          "neighbor_g4": 0,
+          "implies": "g4(K) <= 1"
+        },
+        {
+          "type": "1_crossing_change_to_slice",
+          "diagram": "rand_3_c13",
+          "crossing_idx": 7,
+          "neighbor": "0_1 (0-crossing diagram)",
+          "neighbor_g4": 0,
+          "implies": "g4(K) <= 1"
+        },
+        {
+          "type": "1_crossing_change_to_slice",
+          "diagram": "rand_4_c13",
+          "crossing_idx": 7,
+          "neighbor": "0_1 (0-crossing diagram)",
+          "neighbor_g4": 0,
+          "implies": "g4(K) <= 1"
+        },
+        {
+          "type": "1_crossing_change_to_slice",
+          "diagram": "rand_5_c13",
+          "crossing_idx": 7,
+          "neighbor": "0_1 (0-crossing diagram)",
+          "neighbor_g4": 0,
+          "implies": "g4(K) <= 1"
+        },
+        {
+          "type": "1_crossing_change_to_slice",
+          "diagram": "rand_6_c13",
+          "crossing_idx": 7,
+          "neighbor": "0_1 (0-crossing diagram)",
+          "neighbor_g4": 0,
+          "implies": "g4(K) <= 1"
+        },
+        {
+          "type": "1_crossing_change_to_slice",
+          "diagram": "rand_7_c13",
+          "crossing_idx": 7,
+          "neighbor": "0_1 (0-crossing diagram)",
+          "neighbor_g4": 0,
+          "implies": "g4(K) <= 1"
+        }
+      ],
+      "checked_neighbors": 117,
+      "checked_smoothings": 234
+    },
+    {
+      "name": "13n_459",
+      "range": "[1,2]",
+      "PROVEN": false,
+      "hits": [],
+      "checked_neighbors": 117,
+      "checked_smoothings": 0
+    },
+    {
+      "name": "13n_863",
+      "range": "[1,2]",
+      "PROVEN": false,
+      "hits": [],
+      "checked_neighbors": 117,
+      "checked_smoothings": 0
+    },
+    {
+      "name": "13n_2496",
+      "range": "[1,2]",
+      "PROVEN": false,
+      "hits": [],
+      "checked_neighbors": 117,
+      "checked_smoothings": 0
+    },
+    {
+      "name": "13n_2974",
+      "range": "[1,2]",
+      "PROVEN": false,
+      "hits": [],
+      "checked_neighbors": 117,
+      "checked_smoothings": 0
+    },
+    {
+      "name": "13n_3522",
+      "range": "[1,2]",
+      "PROVEN": false,
+      "hits": [],
+      "checked_neighbors": 117,
+      "checked_smoothings": 0
+    },
+    {
+      "name": "13n_3567",
+      "range": "[1,2]",
+      "PROVEN": false,
+      "hits": [],
+      "checked_neighbors": 117,
+      "checked_smoothings": 0
+    },
+    {
+      "name": "13n_3616",
+      "range": "[1,2]",
+      "PROVEN": false,
+      "hits": [],
+      "checked_neighbors": 117,
+      "checked_smoothings": 0
+    },
+    {
+      "name": "13n_3842",
+      "range": "[1,2]",
+      "PROVEN": false,
+      "hits": [],
+      "checked_neighbors": 117,
+      "checked_smoothings": 0
+    },
+    {
+      "name": "13n_3871",
+      "range": "[0,1]",
+      "PROVEN": false,
+      "hits": [],
+      "checked_neighbors": 117,
+      "checked_smoothings": 234
+    },
+    {
+      "name": "13n_3872",
+      "range": "[0,1]",
+      "PROVEN": false,
+      "hits": [],
+      "checked_neighbors": 117,
+      "checked_smoothings": 234
+    },
+    {
+      "name": "13n_3897",
+      "range": "[0,1]",
+      "PROVEN": false,
+      "hits": [],
+      "checked_neighbors": 117,
+      "checked_smoothings": 234
+    },
+    {
+      "name": "13n_3936",
+      "range": "[0,1]",
+      "PROVEN": false,
+      "hits": [],
+      "checked_neighbors": 117,
+      "checked_smoothings": 234
+    },
+    {
+      "name": "13n_4105",
+      "range": "[1,2]",
+      "PROVEN": false,
+      "hits": [],
+      "checked_neighbors": 117,
+      "checked_smoothings": 0
+    },
+    {
+      "name": "13n_4582",
+      "range": "[0,1]",
+      "PROVEN": true,
+      "hits": [
+        {
+          "type": "1_crossing_change_to_slice",
+          "diagram": "base",
+          "crossing_idx": 0,
+          "neighbor": "8_20",
+          "neighbor_g4": 0,
+          "implies": "g4(K) <= 1"
+        },
+        {
+          "type": "1_crossing_change_to_slice",
+          "diagram": "rand_0_c13",
+          "crossing_idx": 0,
+          "neighbor": "8_20",
+          "neighbor_g4": 0,
+          "implies": "g4(K) <= 1"
+        },
+        {
+          "type": "1_crossing_change_to_slice",
+          "diagram": "rand_1_c13",
+          "crossing_idx": 0,
+          "neighbor": "8_20",
+          "neighbor_g4": 0,
+          "implies": "g4(K) <= 1"
+        },
+        {
+          "type": "1_crossing_change_to_slice",
+          "diagram": "rand_2_c13",
+          "crossing_idx": 0,
+          "neighbor": "8_20",
+          "neighbor_g4": 0,
+          "implies": "g4(K) <= 1"
+        },
+        {
+          "type": "1_crossing_change_to_slice",
+          "diagram": "rand_3_c13",
+          "crossing_idx": 0,
+          "neighbor": "8_20",
+          "neighbor_g4": 0,
+          "implies": "g4(K) <= 1"
+        },
+        {
+          "type": "1_crossing_change_to_slice",
+          "diagram": "rand_4_c13",
+          "crossing_idx": 0,
+          "neighbor": "8_20",
+          "neighbor_g4": 0,
+          "implies": "g4(K) <= 1"
+        },
+        {
+          "type": "1_crossing_change_to_slice",
+          "diagram": "rand_5_c13",
+          "crossing_idx": 0,
+          "neighbor": "8_20",
+          "neighbor_g4": 0,
+          "implies": "g4(K) <= 1"
+        },
+        {
+          "type": "1_crossing_change_to_slice",
+          "diagram": "rand_6_c13",
+          "crossing_idx": 0,
+          "neighbor": "8_20",
+          "neighbor_g4": 0,
+          "implies": "g4(K) <= 1"
+        },
+        {
+          "type": "1_crossing_change_to_slice",
+          "diagram": "rand_7_c13",
+          "crossing_idx": 0,
+          "neighbor": "8_20",
+          "neighbor_g4": 0,
+          "implies": "g4(K) <= 1"
+        }
+      ],
+      "checked_neighbors": 117,
+      "checked_smoothings": 234
+    },
+    {
+      "name": "13n_4720",
+      "range": "[1,2]",
+      "PROVEN": false,
+      "hits": [],
+      "checked_neighbors": 117,
+      "checked_smoothings": 0
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+=== Explicit Decision-Tree Rules on Fox-Milnor-Passing LB_4D==0 Knots ===
+Train (<=12c): n=175 (slice=158, 90.29%)
+Test  (==13c): n=430 (slice=353, 82.09%)
+Held-out 13c: Acc=0.6977 | BalAcc=0.5722 | Slice Precision=0.8495 (lift=1.03x) | Slice Recall=0.7677
+
+|--- alternating <= 0.50
+|   |--- gap_g3_minus_lb3d <= 2.50
+|   |   |--- class: 1
+|   |--- gap_g3_minus_lb3d >  2.50
+|   |   |--- fibered <= 0.50
+|   |   |   |--- class: 0
+|   |   |--- fibered >  0.50
+|   |   |   |--- class: 1
+|--- alternating >  0.50
+|   |--- volume <= 13.49
+|   |   |--- class: 0
+|   |--- volume >  13.49
+|   |   |--- tor2_log_order <= 5.28
+|   |   |   |--- class: 1
+|   |   |--- tor2_log_order >  5.28
+|   |   |   |--- class: 1
+
