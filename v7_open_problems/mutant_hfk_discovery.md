@@ -2,6 +2,7 @@
 
 **Author:** George Karatzias (KnotAI Visuals)
 **Type:** Short Research Note / Empirical Conjecture
+**Published Preprint (Zenodo):** https://zenodo.org/records/25653975 — DOI: `10.5281/zenodo.25653975`
 **Data & Code:** `database_knotinfo` (`2026.12.16`) + `SnapPy 3.3.2` + `knot_floer_homology 1.2.3`
 **Repository:** https://github.com/gkaratzias/knotai-slice-genus-gap
 
