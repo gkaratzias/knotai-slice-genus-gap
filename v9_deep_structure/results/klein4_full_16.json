@@ -1,0 +1,155 @@
+{
+  "elapsed_s": 162.7,
+  "input_count": 16,
+  "resolved_count": 5,
+  "still_unresolved_count": 11,
+  "counts": {
+    "STILL_UNRESOLVED": 11,
+    "1STEP_DEFAULT_fwd | POSITIVE | R_x (3D flip #1)": 2,
+    "1STEP_DEFAULT_fwd | POSITIVE | R_y (3D flip #2)": 2,
+    "1STEP_DEFAULT_rev | POSITIVE | R_y (3D flip #2)": 1
+  },
+  "resolved": [
+    {
+      "pair": [
+        "K14n2502",
+        "K14n4655"
+      ],
+      "method": "1STEP_DEFAULT_rev",
+      "hit": {
+        "perm": "R_y (3D flip #2)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 7,
+        "total_circles": 5
+      }
+    },
+    {
+      "pair": [
+        "K14n9150",
+        "K14n19116"
+      ],
+      "method": "1STEP_DEFAULT_fwd",
+      "hit": {
+        "perm": "R_x (3D flip #1)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 8,
+        "total_circles": 5
+      }
+    },
+    {
+      "pair": [
+        "K14n18911",
+        "K14n9773"
+      ],
+      "method": "1STEP_DEFAULT_fwd",
+      "hit": {
+        "perm": "R_y (3D flip #2)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 8,
+        "total_circles": 5
+      }
+    },
+    {
+      "pair": [
+        "K14n19251",
+        "K14n9474"
+      ],
+      "method": "1STEP_DEFAULT_fwd",
+      "hit": {
+        "perm": "R_y (3D flip #2)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6,
+        "total_circles": 5
+      }
+    },
+    {
+      "pair": [
+        "K14n18901",
+        "K14n13016"
+      ],
+      "method": "1STEP_DEFAULT_fwd",
+      "hit": {
+        "perm": "R_x (3D flip #1)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 8,
+        "total_circles": 5
+      }
+    }
+  ],
+  "still_unresolved": [
+    [
+      "K14n2421",
+      "K14n4655"
+    ],
+    [
+      "K14n5867",
+      "K14n2414"
+    ],
+    [
+      "K14n2420",
+      "K14n5868"
+    ],
+    [
+      "K14n4659",
+      "K14n2423"
+    ],
+    [
+      "K14n5852",
+      "K14n5828"
+    ],
+    [
+      "K14n5822",
+      "K14n6370"
+    ],
+    [
+      "K14n5830",
+      "K14n5856"
+    ],
+    [
+      "K14n6371",
+      "K14n5827"
+    ],
+    [
+      "K14n11063",
+      "K14n9773"
+    ],
+    [
+      "K14n9023",
+      "K14n11680"
+    ],
+    [
+      "K14n22185",
+      "K14n22589"
+    ]
+  ]
+}

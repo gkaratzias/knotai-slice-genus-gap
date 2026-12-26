@@ -1,0 +1,127 @@
+{
+  "elapsed_s": 21.3,
+  "input_count": 11,
+  "resolved_count": 11,
+  "still_unresolved_count": 0,
+  "counts": {
+    "3STEP | POS(R_z)+POS(R_x)+NEG(R_x)": 4,
+    "3STEP | POS(R_z)+NEG(R_x)+POS(R_x)": 4,
+    "3STEP | POS(R_z)+NEG(R_x)+POS(R_y)": 2,
+    "6STRAND_RUBERMAN | Flip_1": 1
+  },
+  "resolved": [
+    {
+      "pair": [
+        "K14n2421",
+        "K14n4655"
+      ],
+      "hit": {
+        "steps": 3,
+        "chain": "POS(R_z)+POS(R_x)+NEG(R_x)"
+      }
+    },
+    {
+      "pair": [
+        "K14n5867",
+        "K14n2414"
+      ],
+      "hit": {
+        "steps": 3,
+        "chain": "POS(R_z)+NEG(R_x)+POS(R_x)"
+      }
+    },
+    {
+      "pair": [
+        "K14n2420",
+        "K14n5868"
+      ],
+      "hit": {
+        "steps": 3,
+        "chain": "POS(R_z)+POS(R_x)+NEG(R_x)"
+      }
+    },
+    {
+      "pair": [
+        "K14n4659",
+        "K14n2423"
+      ],
+      "hit": {
+        "steps": 3,
+        "chain": "POS(R_z)+NEG(R_x)+POS(R_x)"
+      }
+    },
+    {
+      "pair": [
+        "K14n5852",
+        "K14n5828"
+      ],
+      "hit": {
+        "steps": 3,
+        "chain": "POS(R_z)+POS(R_x)+NEG(R_x)"
+      }
+    },
+    {
+      "pair": [
+        "K14n5822",
+        "K14n6370"
+      ],
+      "hit": {
+        "steps": 3,
+        "chain": "POS(R_z)+NEG(R_x)+POS(R_x)"
+      }
+    },
+    {
+      "pair": [
+        "K14n5830",
+        "K14n5856"
+      ],
+      "hit": {
+        "steps": 3,
+        "chain": "POS(R_z)+NEG(R_x)+POS(R_x)"
+      }
+    },
+    {
+      "pair": [
+        "K14n6371",
+        "K14n5827"
+      ],
+      "hit": {
+        "steps": 3,
+        "chain": "POS(R_z)+POS(R_x)+NEG(R_x)"
+      }
+    },
+    {
+      "pair": [
+        "K14n11063",
+        "K14n9773"
+      ],
+      "hit": {
+        "steps": 3,
+        "chain": "POS(R_z)+NEG(R_x)+POS(R_y)"
+      }
+    },
+    {
+      "pair": [
+        "K14n9023",
+        "K14n11680"
+      ],
+      "hit": {
+        "steps": 3,
+        "chain": "POS(R_z)+NEG(R_x)+POS(R_y)"
+      }
+    },
+    {
+      "pair": [
+        "K14n22185",
+        "K14n22589"
+      ],
+      "hit": {
+        "diagram": "default_rev",
+        "type": "6-STRAND_RUBERMAN_MUTATION",
+        "perm": "Flip_1",
+        "inside_size": 10
+      }
+    }
+  ],
+  "still_unresolved": []
+}

@@ -1,0 +1,35 @@
+{
+  "universe_total": 542,
+  "universe_13c": 106,
+  "universe_14c": 436,
+  "conway_4strand_verified": 541,
+  "ruberman_6strand_verified": 1,
+  "unresolved": 0,
+  "conway_template_on_4strand": "541 / 541 (100.000%)",
+  "ruberman_pair_audit": {
+    "verified_isometric": true,
+    "verified_exact_hfk": true,
+    "inside_crossings": 10,
+    "outside_crossings": 4,
+    "dirs_6": [
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "perm": [
+      1,
+      0,
+      5,
+      4,
+      3,
+      2
+    ],
+    "direct_orientation": false,
+    "reverse_inside_orientation": true,
+    "mutated_g3": 2,
+    "mutated_total_rank": 17
+  }
+}
