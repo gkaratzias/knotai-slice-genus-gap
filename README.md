@@ -7,7 +7,7 @@ Reproducible code, data-audit utilities, and working-paper draft for evaluating 
 - **Phase 1 (Survey):** *Knot Theory and Artificial Intelligence: A Conceptual and Bibliographic Survey of Machine Learning in Low-Dimensional Topology (2019–2026)* — DOI: `10.5281/zenodo.24989032`
 - **Phase 2 (Preprint v1.0):** *Predicting the Four-Dimensional Smooth Slice Genus from Classical Knot Invariants: An Explainable Machine Learning Study on KnotInfo* — DOI: `10.5281/zenodo.24989515`
 - **Phase 4 (`v4_discovery`, Preprint):** *Residual Learning of the Smooth Slice-Genus Gap: Rediscovering Classical Obstructions and Outperforming Concordance Bounds on 12,946 Prime Knots* — DOI: `10.5281/zenodo.25642303` ([Zenodo](https://zenodo.org/records/25642303))
-- **Phase 7 (`v7_open_problems`, Research Note):** *An Empirical Monotonicity and HFK A=0 Collapse Pattern Across 106 Mutant Knot Pairs (≤ 13 Crossings)* — DOI: `10.5281/zenodo.25653975` ([Zenodo](https://zenodo.org/records/25653975))
+- **Phase 7–9 (`v7_open_problems`, `v8_livingston_hunt`, `v9_deep_structure`, Research Note v3.2):** *Empirical $(t+1)^4$ Divisibility of $\Delta\widehat{\mathrm{HFK}}(A)$ Under 4-Strand Conway Mutation vs. a Known Genus-2 Mutant Pair* — Concept DOI: `10.5281/zenodo.25653974` (v1: `25653975`, v2: `25662723`; [Zenodo](https://doi.org/10.5281/zenodo.25653974))
 
 ## Key Methodological Features
 
@@ -58,3 +58,23 @@ python experiment_phase3_v3.py
 ## Citation & License
 
 Code and paper draft are released under CC-BY-4.0 / MIT. Please also cite the KnotInfo database when using the underlying invariant tables.
+
+---
+
+## Author
+
+**George Karatzias** (KnotAI Visuals)
+
+### Research
+**Knot Floer homology of mutant knots** (independent research, 2026)  
+Conjecture (unproven): for Conway mutants, $(t+1)^4$ divides the difference of the Alexander-graded $\widehat{\mathrm{HFK}}$ ranks.
+- Note (always latest version): https://doi.org/10.5281/zenodo.25653974
+- Code and data: https://github.com/gkaratzias/knotai-slice-genus-gap
+
+### Education
+- Master of Computer Applications (MCA), Web Intelligence, International Hellenic University, 2021–2024
+- Degree in Informatics, Hellenic Open University, 2011–2015
+- Engineering degree, Mechanical and Electrical Engineering, 1990–1994
+
+### Languages
+Greek (native), English (C2)
