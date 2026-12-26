@@ -1,0 +1,9039 @@
+{
+  "n_pairs": 436,
+  "found_count": 345,
+  "elapsed_s": 14.5,
+  "counts": {
+    "NEGATIVE | R_z (180\u00b0 in-plane)": 299,
+    "NOT_FOUND_IN_DIAG | -": 91,
+    "POSITIVE | R_z (180\u00b0 in-plane)": 46
+  },
+  "results": [
+    {
+      "pair": [
+        "K14n16",
+        "K14n82"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "det": 11
+    },
+    {
+      "pair": [
+        "K14n81",
+        "K14n17"
+      ],
+      "found": true,
+      "cuts_checked": 6,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -8,
+      "dm0": 1,
+      "dg3": 1,
+      "det": 35
+    },
+    {
+      "pair": [
+        "K14n101",
+        "K14n318"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "det": 5
+    },
+    {
+      "pair": [
+        "K14n325",
+        "K14n110"
+      ],
+      "found": true,
+      "cuts_checked": 3,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "det": 29
+    },
+    {
+      "pair": [
+        "K14n139",
+        "K14n162"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 55
+    },
+    {
+      "pair": [
+        "K14n341",
+        "K14n162"
+      ],
+      "found": false,
+      "cuts_checked": 22,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 55
+    },
+    {
+      "pair": [
+        "K14n139",
+        "K14n356"
+      ],
+      "found": false,
+      "cuts_checked": 22,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 55
+    },
+    {
+      "pair": [
+        "K14n341",
+        "K14n356"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 55
+    },
+    {
+      "pair": [
+        "K14n363",
+        "K14n155"
+      ],
+      "found": false,
+      "cuts_checked": 22,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 161
+    },
+    {
+      "pair": [
+        "K14n169",
+        "K14n155"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 161
+    },
+    {
+      "pair": [
+        "K14n363",
+        "K14n349"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 161
+    },
+    {
+      "pair": [
+        "K14n169",
+        "K14n349"
+      ],
+      "found": false,
+      "cuts_checked": 22,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 161
+    },
+    {
+      "pair": [
+        "K14n306",
+        "K14n175"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 45
+    },
+    {
+      "pair": [
+        "K14n1204",
+        "K14n240"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 81
+    },
+    {
+      "pair": [
+        "K14n241",
+        "K14n240"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 81
+    },
+    {
+      "pair": [
+        "K14n243",
+        "K14n1205"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 15
+    },
+    {
+      "pair": [
+        "K14n300",
+        "K14n272"
+      ],
+      "found": true,
+      "cuts_checked": 17,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 43
+    },
+    {
+      "pair": [
+        "K14n303",
+        "K14n275"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "det": 7
+    },
+    {
+      "pair": [
+        "K14n285",
+        "K14n391"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 3
+    },
+    {
+      "pair": [
+        "K14n294",
+        "K14n369"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 83
+    },
+    {
+      "pair": [
+        "K14n297",
+        "K14n372"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "det": 49
+    },
+    {
+      "pair": [
+        "K14n430",
+        "K14n429"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "det": 9
+    },
+    {
+      "pair": [
+        "K14n780",
+        "K14n634"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n783",
+        "K14n642"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 103
+    },
+    {
+      "pair": [
+        "K14n838",
+        "K14n682"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "det": 9
+    },
+    {
+      "pair": [
+        "K14n881",
+        "K14n715"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 19
+    },
+    {
+      "pair": [
+        "K14n884",
+        "K14n718"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "det": 17
+    },
+    {
+      "pair": [
+        "K14n744",
+        "K14n723"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 57
+    },
+    {
+      "pair": [
+        "K14n808",
+        "K14n759"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "det": 9
+    },
+    {
+      "pair": [
+        "K14n775",
+        "K14n977"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 17
+    },
+    {
+      "pair": [
+        "K14n796",
+        "K14n968"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "det": 67
+    },
+    {
+      "pair": [
+        "K14n799",
+        "K14n971"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "det": 65
+    },
+    {
+      "pair": [
+        "K14n825",
+        "K14n955"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "det": 65
+    },
+    {
+      "pair": [
+        "K14n4287",
+        "K14n955"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 7
+      },
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "det": 65
+    },
+    {
+      "pair": [
+        "K14n954",
+        "K14n826"
+      ],
+      "found": true,
+      "cuts_checked": 17,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 95
+    },
+    {
+      "pair": [
+        "K14n4289",
+        "K14n826"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 95
+    },
+    {
+      "pair": [
+        "K14n846",
+        "K14n4367"
+      ],
+      "found": true,
+      "cuts_checked": 19,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": 2,
+      "dg3": 1,
+      "det": 145
+    },
+    {
+      "pair": [
+        "K14n988",
+        "K14n4367"
+      ],
+      "found": true,
+      "cuts_checked": 4,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 7
+      },
+      "da0": -4,
+      "dm0": 2,
+      "dg3": 1,
+      "det": 145
+    },
+    {
+      "pair": [
+        "K14n853",
+        "K14n929"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 27
+    },
+    {
+      "pair": [
+        "K14n872",
+        "K14n920"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 75
+    },
+    {
+      "pair": [
+        "K14n875",
+        "K14n923"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 107
+    },
+    {
+      "pair": [
+        "K14n917",
+        "K14n878"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 117
+    },
+    {
+      "pair": [
+        "K14n891",
+        "K14n983"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n892",
+        "K14n944"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "det": 49
+    },
+    {
+      "pair": [
+        "K14n909",
+        "K14n912"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n20212",
+        "K14n20173"
+      ],
+      "found": true,
+      "cuts_checked": 20,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n1166",
+        "K14n1101"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "det": 49
+    },
+    {
+      "pair": [
+        "K14n1135",
+        "K14n1192"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 7
+    },
+    {
+      "pair": [
+        "K14n5518",
+        "K14n1169"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 7
+      },
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "det": 5
+    },
+    {
+      "pair": [
+        "K14n1137",
+        "K14n1169"
+      ],
+      "found": true,
+      "cuts_checked": 22,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "det": 5
+    },
+    {
+      "pair": [
+        "K14n1168",
+        "K14n1138"
+      ],
+      "found": true,
+      "cuts_checked": 17,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 35
+    },
+    {
+      "pair": [
+        "K14n5520",
+        "K14n1138"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 35
+    },
+    {
+      "pair": [
+        "K14n5525",
+        "K14n1176"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 7
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "det": 41
+    },
+    {
+      "pair": [
+        "K14n1144",
+        "K14n1176"
+      ],
+      "found": true,
+      "cuts_checked": 20,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "det": 41
+    },
+    {
+      "pair": [
+        "K14n1175",
+        "K14n1145"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "det": 1
+    },
+    {
+      "pair": [
+        "K14n5527",
+        "K14n1145"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "det": 1
+    },
+    {
+      "pair": [
+        "K14n1182",
+        "K14n5548"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 7
+      },
+      "da0": -4,
+      "dm0": 2,
+      "dg3": 1,
+      "det": 85
+    },
+    {
+      "pair": [
+        "K14n1151",
+        "K14n5548"
+      ],
+      "found": true,
+      "cuts_checked": 21,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": 2,
+      "dg3": 1,
+      "det": 85
+    },
+    {
+      "pair": [
+        "K14n1154",
+        "K14n5551"
+      ],
+      "found": true,
+      "cuts_checked": 16,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -16,
+      "dm0": 2,
+      "dg3": 1,
+      "det": 71
+    },
+    {
+      "pair": [
+        "K14n1185",
+        "K14n5551"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 7
+      },
+      "da0": -16,
+      "dm0": 2,
+      "dg3": 1,
+      "det": 71
+    },
+    {
+      "pair": [
+        "K14n1249",
+        "K14n1462"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "det": 29
+    },
+    {
+      "pair": [
+        "K14n1468",
+        "K14n1257"
+      ],
+      "found": true,
+      "cuts_checked": 3,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "det": 5
+    },
+    {
+      "pair": [
+        "K14n1314",
+        "K14n1481"
+      ],
+      "found": false,
+      "cuts_checked": 22,
+      "da0": -4,
+      "dm0": 2,
+      "dg3": 1,
+      "det": 97
+    },
+    {
+      "pair": [
+        "K14n1314",
+        "K14n1279"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": 2,
+      "dg3": 1,
+      "det": 97
+    },
+    {
+      "pair": [
+        "K14n1502",
+        "K14n1481"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": 2,
+      "dg3": 1,
+      "det": 97
+    },
+    {
+      "pair": [
+        "K14n1502",
+        "K14n1279"
+      ],
+      "found": false,
+      "cuts_checked": 22,
+      "da0": -4,
+      "dm0": 2,
+      "dg3": 1,
+      "det": 97
+    },
+    {
+      "pair": [
+        "K14n1321",
+        "K14n1286"
+      ],
+      "found": true,
+      "cuts_checked": 7,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 41
+    },
+    {
+      "pair": [
+        "K14n1509",
+        "K14n1286"
+      ],
+      "found": false,
+      "cuts_checked": 22,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 41
+    },
+    {
+      "pair": [
+        "K14n1321",
+        "K14n1488"
+      ],
+      "found": false,
+      "cuts_checked": 22,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 41
+    },
+    {
+      "pair": [
+        "K14n1509",
+        "K14n1488"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 41
+    },
+    {
+      "pair": [
+        "K14n1305",
+        "K14n1323"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 71
+    },
+    {
+      "pair": [
+        "K14n1493",
+        "K14n1323"
+      ],
+      "found": false,
+      "cuts_checked": 22,
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 71
+    },
+    {
+      "pair": [
+        "K14n1305",
+        "K14n1511"
+      ],
+      "found": false,
+      "cuts_checked": 22,
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 71
+    },
+    {
+      "pair": [
+        "K14n1493",
+        "K14n1511"
+      ],
+      "found": true,
+      "cuts_checked": 1,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 71
+    },
+    {
+      "pair": [
+        "K14n1500",
+        "K14n1517"
+      ],
+      "found": true,
+      "cuts_checked": 2,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 65
+    },
+    {
+      "pair": [
+        "K14n1500",
+        "K14n1330"
+      ],
+      "found": false,
+      "cuts_checked": 22,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 65
+    },
+    {
+      "pair": [
+        "K14n1312",
+        "K14n1517"
+      ],
+      "found": false,
+      "cuts_checked": 22,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 65
+    },
+    {
+      "pair": [
+        "K14n1312",
+        "K14n1330"
+      ],
+      "found": true,
+      "cuts_checked": 7,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 65
+    },
+    {
+      "pair": [
+        "K14n3713",
+        "K14n1410"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 9
+    },
+    {
+      "pair": [
+        "K14n1409",
+        "K14n1410"
+      ],
+      "found": true,
+      "cuts_checked": 7,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 9
+    },
+    {
+      "pair": [
+        "K14n1419",
+        "K14n3850"
+      ],
+      "found": true,
+      "cuts_checked": 5,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 87
+    },
+    {
+      "pair": [
+        "K14n1675",
+        "K14n2317"
+      ],
+      "found": true,
+      "cuts_checked": 16,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 31
+    },
+    {
+      "pair": [
+        "K14n1675",
+        "K14n1929"
+      ],
+      "found": false,
+      "cuts_checked": 23,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 31
+    },
+    {
+      "pair": [
+        "K14n2171",
+        "K14n2317"
+      ],
+      "found": false,
+      "cuts_checked": 23,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 31
+    },
+    {
+      "pair": [
+        "K14n2171",
+        "K14n1929"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 31
+    },
+    {
+      "pair": [
+        "K14n1681",
+        "K14n2096"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 35
+    },
+    {
+      "pair": [
+        "K14n1684",
+        "K14n2099"
+      ],
+      "found": true,
+      "cuts_checked": 5,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 43
+    },
+    {
+      "pair": [
+        "K14n1687",
+        "K14n2090"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 131
+    },
+    {
+      "pair": [
+        "K14n1722",
+        "K14n2186"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": 1,
+      "dg3": 1,
+      "det": 19
+    },
+    {
+      "pair": [
+        "K14n1920",
+        "K14n2289"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 63
+    },
+    {
+      "pair": [
+        "K14n1907",
+        "K14n2289"
+      ],
+      "found": false,
+      "cuts_checked": 23,
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 63
+    },
+    {
+      "pair": [
+        "K14n1920",
+        "K14n1909"
+      ],
+      "found": false,
+      "cuts_checked": 23,
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 63
+    },
+    {
+      "pair": [
+        "K14n1907",
+        "K14n1909"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 63
+    },
+    {
+      "pair": [
+        "K14n2290",
+        "K14n1908"
+      ],
+      "found": false,
+      "cuts_checked": 23,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 39
+    },
+    {
+      "pair": [
+        "K14n1910",
+        "K14n1908"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 39
+    },
+    {
+      "pair": [
+        "K14n2290",
+        "K14n1916"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 39
+    },
+    {
+      "pair": [
+        "K14n1910",
+        "K14n1916"
+      ],
+      "found": false,
+      "cuts_checked": 23,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 39
+    },
+    {
+      "pair": [
+        "K14n2389",
+        "K14n2314"
+      ],
+      "found": false,
+      "cuts_checked": 23,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 57
+    },
+    {
+      "pair": [
+        "K14n2389",
+        "K14n1919"
+      ],
+      "found": true,
+      "cuts_checked": 17,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 57
+    },
+    {
+      "pair": [
+        "K14n2060",
+        "K14n2314"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 57
+    },
+    {
+      "pair": [
+        "K14n2060",
+        "K14n1919"
+      ],
+      "found": false,
+      "cuts_checked": 23,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 57
+    },
+    {
+      "pair": [
+        "K14n1935",
+        "K14n2078"
+      ],
+      "found": true,
+      "cuts_checked": 19,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 21
+    },
+    {
+      "pair": [
+        "K14n1938",
+        "K14n2081"
+      ],
+      "found": true,
+      "cuts_checked": 16,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 83
+    },
+    {
+      "pair": [
+        "K14n1941",
+        "K14n2084"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 13
+    },
+    {
+      "pair": [
+        "K14n1944",
+        "K14n2087"
+      ],
+      "found": true,
+      "cuts_checked": 18,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "det": 49
+    },
+    {
+      "pair": [
+        "K14n2383",
+        "K14n2045"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 61
+    },
+    {
+      "pair": [
+        "K14n2386",
+        "K14n2048"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 139
+    },
+    {
+      "pair": [
+        "K14n2302",
+        "K14n2051"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 51
+    },
+    {
+      "pair": [
+        "K14n2153",
+        "K14n2066"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 109
+    },
+    {
+      "pair": [
+        "K14n2156",
+        "K14n2069"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 5
+    },
+    {
+      "pair": [
+        "K14n2159",
+        "K14n2072"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 91
+    },
+    {
+      "pair": [
+        "K14n2162",
+        "K14n2075"
+      ],
+      "found": true,
+      "cuts_checked": 19,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "det": 23
+    },
+    {
+      "pair": [
+        "K14n2399",
+        "K14n4642"
+      ],
+      "found": false,
+      "cuts_checked": 23,
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 167
+    },
+    {
+      "pair": [
+        "K14n2399",
+        "K14n4649"
+      ],
+      "found": true,
+      "cuts_checked": 2,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 7
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 167
+    },
+    {
+      "pair": [
+        "K14n2392",
+        "K14n4642"
+      ],
+      "found": true,
+      "cuts_checked": 2,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 7
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 167
+    },
+    {
+      "pair": [
+        "K14n2392",
+        "K14n4649"
+      ],
+      "found": false,
+      "cuts_checked": 23,
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 167
+    },
+    {
+      "pair": [
+        "K14n2405",
+        "K14n2489"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "det": 17
+    },
+    {
+      "pair": [
+        "K14n2494",
+        "K14n2410"
+      ],
+      "found": true,
+      "cuts_checked": 7,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": 1,
+      "dg3": 1,
+      "det": 31
+    },
+    {
+      "pair": [
+        "K14n2502",
+        "K14n2498"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 23
+    },
+    {
+      "pair": [
+        "K14n2502",
+        "K14n4655"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 23
+    },
+    {
+      "pair": [
+        "K14n2502",
+        "K14n2414"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 23
+    },
+    {
+      "pair": [
+        "K14n5867",
+        "K14n2498"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 23
+    },
+    {
+      "pair": [
+        "K14n2421",
+        "K14n2498"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 23
+    },
+    {
+      "pair": [
+        "K14n5867",
+        "K14n4655"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 7
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 23
+    },
+    {
+      "pair": [
+        "K14n2421",
+        "K14n4655"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 23
+    },
+    {
+      "pair": [
+        "K14n5867",
+        "K14n2414"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 23
+    },
+    {
+      "pair": [
+        "K14n2421",
+        "K14n2414"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 23
+    },
+    {
+      "pair": [
+        "K14n2420",
+        "K14n5868"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 95
+    },
+    {
+      "pair": [
+        "K14n2420",
+        "K14n2503"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 95
+    },
+    {
+      "pair": [
+        "K14n2420",
+        "K14n2423"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 95
+    },
+    {
+      "pair": [
+        "K14n2501",
+        "K14n5868"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 95
+    },
+    {
+      "pair": [
+        "K14n2501",
+        "K14n2503"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 95
+    },
+    {
+      "pair": [
+        "K14n2501",
+        "K14n2423"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 95
+    },
+    {
+      "pair": [
+        "K14n4659",
+        "K14n5868"
+      ],
+      "found": true,
+      "cuts_checked": 2,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 7
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 95
+    },
+    {
+      "pair": [
+        "K14n4659",
+        "K14n2503"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 95
+    },
+    {
+      "pair": [
+        "K14n4659",
+        "K14n2423"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 95
+    },
+    {
+      "pair": [
+        "K14n2453",
+        "K14n2457"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 27
+    },
+    {
+      "pair": [
+        "K14n2743",
+        "K14n2839"
+      ],
+      "found": true,
+      "cuts_checked": 7,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": 1,
+      "dg3": 1,
+      "det": 47
+    },
+    {
+      "pair": [
+        "K14n3034",
+        "K14n3633"
+      ],
+      "found": true,
+      "cuts_checked": 16,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 143
+    },
+    {
+      "pair": [
+        "K14n3043",
+        "K14n3639"
+      ],
+      "found": true,
+      "cuts_checked": 16,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 15
+    },
+    {
+      "pair": [
+        "K14n3054",
+        "K14n3657"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 57
+    },
+    {
+      "pair": [
+        "K14n3082",
+        "K14n3636"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 23
+    },
+    {
+      "pair": [
+        "K14n3256",
+        "K14n3114"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 73
+    },
+    {
+      "pair": [
+        "K14n3115",
+        "K14n3255"
+      ],
+      "found": true,
+      "cuts_checked": 18,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 23
+    },
+    {
+      "pair": [
+        "K14n3187",
+        "K14n4017"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 49
+    },
+    {
+      "pair": [
+        "K14n3214",
+        "K14n4136"
+      ],
+      "found": true,
+      "cuts_checked": 16,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "det": 1
+    },
+    {
+      "pair": [
+        "K14n3286",
+        "K14n4190"
+      ],
+      "found": true,
+      "cuts_checked": 18,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 5
+    },
+    {
+      "pair": [
+        "K14n3289",
+        "K14n4193"
+      ],
+      "found": true,
+      "cuts_checked": 18,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 3
+    },
+    {
+      "pair": [
+        "K14n3315",
+        "K14n4323"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": 2,
+      "dg3": 1,
+      "det": 37
+    },
+    {
+      "pair": [
+        "K14n3951",
+        "K14n3322"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 11
+    },
+    {
+      "pair": [
+        "K14n3378",
+        "K14n3429"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 97
+    },
+    {
+      "pair": [
+        "K14n3383",
+        "K14n3882"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 73
+    },
+    {
+      "pair": [
+        "K14n3834",
+        "K14n3438"
+      ],
+      "found": true,
+      "cuts_checked": 19,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 87
+    },
+    {
+      "pair": [
+        "K14n3828",
+        "K14n3454"
+      ],
+      "found": true,
+      "cuts_checked": 7,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n4060",
+        "K14n3537"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 117
+    },
+    {
+      "pair": [
+        "K14n3950",
+        "K14n3539"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "det": 41
+    },
+    {
+      "pair": [
+        "K14n3646",
+        "K14n3552"
+      ],
+      "found": true,
+      "cuts_checked": 7,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 119
+    },
+    {
+      "pair": [
+        "K14n3557",
+        "K14n3739"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 31
+    },
+    {
+      "pair": [
+        "K14n3814",
+        "K14n3561"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 31
+    },
+    {
+      "pair": [
+        "K14n4227",
+        "K14n3614"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 39
+    },
+    {
+      "pair": [
+        "K14n4487",
+        "K14n3618"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 49
+    },
+    {
+      "pair": [
+        "K14n4456",
+        "K14n3626"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 49
+    },
+    {
+      "pair": [
+        "K14n3720",
+        "K14n4338"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 9
+    },
+    {
+      "pair": [
+        "K14n4335",
+        "K14n4338"
+      ],
+      "found": true,
+      "cuts_checked": 4,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 9
+    },
+    {
+      "pair": [
+        "K14n4419",
+        "K14n3730"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 101
+    },
+    {
+      "pair": [
+        "K14n4422",
+        "K14n3733"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 99
+    },
+    {
+      "pair": [
+        "K14n4171",
+        "K14n3792"
+      ],
+      "found": true,
+      "cuts_checked": 17,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 13
+    },
+    {
+      "pair": [
+        "K14n4174",
+        "K14n3795"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "det": 15
+    },
+    {
+      "pair": [
+        "K14n4425",
+        "K14n3798"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 1
+    },
+    {
+      "pair": [
+        "K14n3960",
+        "K14n3801"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "det": 75
+    },
+    {
+      "pair": [
+        "K14n3972",
+        "K14n3806"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 107
+    },
+    {
+      "pair": [
+        "K14n3967",
+        "K14n3811"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 5
+    },
+    {
+      "pair": [
+        "K14n4077",
+        "K14n3874"
+      ],
+      "found": true,
+      "cuts_checked": 20,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 45
+    },
+    {
+      "pair": [
+        "K14n4434",
+        "K14n3909"
+      ],
+      "found": true,
+      "cuts_checked": 18,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "det": 73
+    },
+    {
+      "pair": [
+        "K14n4033",
+        "K14n3935"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 93
+    },
+    {
+      "pair": [
+        "K14n3947",
+        "K14n4301"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 13
+    },
+    {
+      "pair": [
+        "K14n4477",
+        "K14n4001"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 151
+    },
+    {
+      "pair": [
+        "K14n4038",
+        "K14n4165"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 125
+    },
+    {
+      "pair": [
+        "K14n4041",
+        "K14n4230"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 29
+    },
+    {
+      "pair": [
+        "K14n4050",
+        "K14n4187"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 3
+    },
+    {
+      "pair": [
+        "K14n4053",
+        "K14n4184"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 109
+    },
+    {
+      "pair": [
+        "K14n4056",
+        "K14n4179"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -24,
+      "dm0": -15,
+      "dg3": 1,
+      "det": 23
+    },
+    {
+      "pair": [
+        "K14n13227",
+        "K14n18866"
+      ],
+      "found": true,
+      "cuts_checked": 4,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 27
+    },
+    {
+      "pair": [
+        "K14n4427",
+        "K14n4079"
+      ],
+      "found": true,
+      "cuts_checked": 19,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 57
+    },
+    {
+      "pair": [
+        "K14n4320",
+        "K14n4112"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 125
+    },
+    {
+      "pair": [
+        "K14n4314",
+        "K14n4115"
+      ],
+      "found": true,
+      "cuts_checked": 7,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 35
+    },
+    {
+      "pair": [
+        "K14n4168",
+        "K14n4281"
+      ],
+      "found": true,
+      "cuts_checked": 7,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 83
+    },
+    {
+      "pair": [
+        "K14n4255",
+        "K14n4222"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 75
+    },
+    {
+      "pair": [
+        "K14n4559",
+        "K14n4601"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 5
+    },
+    {
+      "pair": [
+        "K14n4591",
+        "K14n4599"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": 2,
+      "dg3": 1,
+      "det": 77
+    },
+    {
+      "pair": [
+        "K14n4592",
+        "K14n4600"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -16,
+      "dm0": 2,
+      "dg3": 1,
+      "det": 47
+    },
+    {
+      "pair": [
+        "K14n4626",
+        "K14n4594"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 43
+    },
+    {
+      "pair": [
+        "K14n4620",
+        "K14n4597"
+      ],
+      "found": true,
+      "cuts_checked": 18,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "det": 37
+    },
+    {
+      "pair": [
+        "K14n4621",
+        "K14n4598"
+      ],
+      "found": true,
+      "cuts_checked": 16,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "det": 9
+    },
+    {
+      "pair": [
+        "K14n5839",
+        "K14n4637"
+      ],
+      "found": false,
+      "cuts_checked": 23,
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "det": 113
+    },
+    {
+      "pair": [
+        "K14n5846",
+        "K14n4637"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 7
+      },
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "det": 113
+    },
+    {
+      "pair": [
+        "K14n5839",
+        "K14n4630"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 7
+      },
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "det": 113
+    },
+    {
+      "pair": [
+        "K14n5846",
+        "K14n4630"
+      ],
+      "found": false,
+      "cuts_checked": 23,
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "det": 113
+    },
+    {
+      "pair": [
+        "K14n20897",
+        "K14n20580"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 105
+    },
+    {
+      "pair": [
+        "K14n4652",
+        "K14n5866"
+      ],
+      "found": true,
+      "cuts_checked": 2,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 7
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 15
+    },
+    {
+      "pair": [
+        "K14n4666",
+        "K14n5873"
+      ],
+      "found": true,
+      "cuts_checked": 2,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 7
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 65
+    },
+    {
+      "pair": [
+        "K14n5812",
+        "K14n5799"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -8,
+      "dm0": 1,
+      "dg3": 1,
+      "det": 71
+    },
+    {
+      "pair": [
+        "K14n5098",
+        "K14n5155"
+      ],
+      "found": true,
+      "cuts_checked": 5,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "det": 13
+    },
+    {
+      "pair": [
+        "K14n4778",
+        "K14n4858"
+      ],
+      "found": true,
+      "cuts_checked": 7,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": 1,
+      "dg3": 1,
+      "det": 59
+    },
+    {
+      "pair": [
+        "K14n5136",
+        "K14n5596"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": 2,
+      "dg3": 1,
+      "det": 73
+    },
+    {
+      "pair": [
+        "K14n5597",
+        "K14n5137"
+      ],
+      "found": true,
+      "cuts_checked": 5,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 47
+    },
+    {
+      "pair": [
+        "K14n5629",
+        "K14n5272"
+      ],
+      "found": true,
+      "cuts_checked": 20,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 33
+    },
+    {
+      "pair": [
+        "K14n5558",
+        "K14n5316"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 21
+    },
+    {
+      "pair": [
+        "K14n5317",
+        "K14n5557"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 45
+    },
+    {
+      "pair": [
+        "K14n5560",
+        "K14n5557"
+      ],
+      "found": true,
+      "cuts_checked": 4,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 45
+    },
+    {
+      "pair": [
+        "K14n5565",
+        "K14n5321"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 51
+    },
+    {
+      "pair": [
+        "K14n5567",
+        "K14n5564"
+      ],
+      "found": true,
+      "cuts_checked": 4,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 27
+    },
+    {
+      "pair": [
+        "K14n5322",
+        "K14n5564"
+      ],
+      "found": true,
+      "cuts_checked": 16,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 27
+    },
+    {
+      "pair": [
+        "K14n5576",
+        "K14n5579"
+      ],
+      "found": true,
+      "cuts_checked": 4,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 27
+    },
+    {
+      "pair": [
+        "K14n5351",
+        "K14n5579"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 27
+    },
+    {
+      "pair": [
+        "K14n5586",
+        "K14n5589"
+      ],
+      "found": true,
+      "cuts_checked": 4,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "det": 9
+    },
+    {
+      "pair": [
+        "K14n5389",
+        "K14n5589"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "det": 9
+    },
+    {
+      "pair": [
+        "K14n5626",
+        "K14n5454"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 137
+    },
+    {
+      "pair": [
+        "K14n5474",
+        "K14n5477"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 23
+    },
+    {
+      "pair": [
+        "K14n5622",
+        "K14n5505"
+      ],
+      "found": true,
+      "cuts_checked": 22,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": 2,
+      "dg3": 1,
+      "det": 93
+    },
+    {
+      "pair": [
+        "K14n5649",
+        "K14n5660"
+      ],
+      "found": true,
+      "cuts_checked": 19,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -16,
+      "dm0": 2,
+      "dg3": 1,
+      "det": 63
+    },
+    {
+      "pair": [
+        "K14n5728",
+        "K14n5774"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n5730",
+        "K14n5775"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": 2,
+      "dg3": 1,
+      "det": 137
+    },
+    {
+      "pair": [
+        "K14n5753",
+        "K14n5796"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": 2,
+      "dg3": 1,
+      "det": 61
+    },
+    {
+      "pair": [
+        "K14n5754",
+        "K14n5797"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -16,
+      "dm0": 2,
+      "dg3": 1,
+      "det": 63
+    },
+    {
+      "pair": [
+        "K14n5755",
+        "K14n5759"
+      ],
+      "found": true,
+      "cuts_checked": 17,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 103
+    },
+    {
+      "pair": [
+        "K14n5766",
+        "K14n5779"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -16,
+      "dm0": 2,
+      "dg3": 1,
+      "det": 71
+    },
+    {
+      "pair": [
+        "K14n5815",
+        "K14n5772"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 63
+    },
+    {
+      "pair": [
+        "K14n5807",
+        "K14n5793"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 5
+    },
+    {
+      "pair": [
+        "K14n5808",
+        "K14n5794"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "det": 53
+    },
+    {
+      "pair": [
+        "K14n5795",
+        "K14n5806"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 43
+    },
+    {
+      "pair": [
+        "K14n5817",
+        "K14n5798"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n5852",
+        "K14n5828"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 97
+    },
+    {
+      "pair": [
+        "K14n5822",
+        "K14n5828"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 97
+    },
+    {
+      "pair": [
+        "K14n5865",
+        "K14n5828"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 97
+    },
+    {
+      "pair": [
+        "K14n5852",
+        "K14n6370"
+      ],
+      "found": true,
+      "cuts_checked": 2,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 7
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 97
+    },
+    {
+      "pair": [
+        "K14n5852",
+        "K14n6378"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 97
+    },
+    {
+      "pair": [
+        "K14n5822",
+        "K14n6370"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 97
+    },
+    {
+      "pair": [
+        "K14n5865",
+        "K14n6370"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 97
+    },
+    {
+      "pair": [
+        "K14n5822",
+        "K14n6378"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 97
+    },
+    {
+      "pair": [
+        "K14n5865",
+        "K14n6378"
+      ],
+      "found": true,
+      "cuts_checked": 2,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 7
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 97
+    },
+    {
+      "pair": [
+        "K14n6376",
+        "K14n5827"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n6376",
+        "K14n5863"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 7
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n6376",
+        "K14n5856"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n5830",
+        "K14n5827"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n5830",
+        "K14n5863"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n5830",
+        "K14n5856"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n6371",
+        "K14n5827"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n6371",
+        "K14n5863"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n6371",
+        "K14n5856"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 7
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n6369",
+        "K14n5849"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 7
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 105
+    },
+    {
+      "pair": [
+        "K14n6377",
+        "K14n5864"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 7
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 135
+    },
+    {
+      "pair": [
+        "K14n6388",
+        "K14n5878"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 7
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 57
+    },
+    {
+      "pair": [
+        "K14n6388",
+        "K14n5874"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 57
+    },
+    {
+      "pair": [
+        "K14n6385",
+        "K14n5878"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 57
+    },
+    {
+      "pair": [
+        "K14n6385",
+        "K14n5874"
+      ],
+      "found": true,
+      "cuts_checked": 3,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 7
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 57
+    },
+    {
+      "pair": [
+        "K14n6389",
+        "K14n5879"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 7
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 175
+    },
+    {
+      "pair": [
+        "K14n5907",
+        "K14n6203"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 73
+    },
+    {
+      "pair": [
+        "K14n5914",
+        "K14n5940"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 65
+    },
+    {
+      "pair": [
+        "K14n6269",
+        "K14n5921"
+      ],
+      "found": true,
+      "cuts_checked": 18,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 65
+    },
+    {
+      "pair": [
+        "K14n5952",
+        "K14n5922"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 135
+    },
+    {
+      "pair": [
+        "K14n6280",
+        "K14n5955"
+      ],
+      "found": true,
+      "cuts_checked": 5,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "det": 81
+    },
+    {
+      "pair": [
+        "K14n5965",
+        "K14n6240"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 177
+    },
+    {
+      "pair": [
+        "K14n5967",
+        "K14n6241"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 9
+    },
+    {
+      "pair": [
+        "K14n5982",
+        "K14n6183"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 39
+    },
+    {
+      "pair": [
+        "K14n6254",
+        "K14n5987"
+      ],
+      "found": true,
+      "cuts_checked": 17,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 47
+    },
+    {
+      "pair": [
+        "K14n6109",
+        "K14n5988"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 121
+    },
+    {
+      "pair": [
+        "K14n6291",
+        "K14n6105"
+      ],
+      "found": true,
+      "cuts_checked": 5,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 47
+    },
+    {
+      "pair": [
+        "K14n12519",
+        "K14n18893"
+      ],
+      "found": true,
+      "cuts_checked": 4,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 13
+    },
+    {
+      "pair": [
+        "K14n6319",
+        "K14n6334"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "det": 9
+    },
+    {
+      "pair": [
+        "K14n6336",
+        "K14n6332"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 47
+    },
+    {
+      "pair": [
+        "K14n6383",
+        "K14n6410"
+      ],
+      "found": true,
+      "cuts_checked": 2,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 7
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 17
+    },
+    {
+      "pair": [
+        "K14n6379",
+        "K14n6410"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 17
+    },
+    {
+      "pair": [
+        "K14n6383",
+        "K14n6407"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 17
+    },
+    {
+      "pair": [
+        "K14n6379",
+        "K14n6407"
+      ],
+      "found": true,
+      "cuts_checked": 2,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 7
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 17
+    },
+    {
+      "pair": [
+        "K14n6384",
+        "K14n6411"
+      ],
+      "found": true,
+      "cuts_checked": 18,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 7
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 105
+    },
+    {
+      "pair": [
+        "K14n6435",
+        "K14n6456"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 85
+    },
+    {
+      "pair": [
+        "K14n6457",
+        "K14n6440"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 19
+    },
+    {
+      "pair": [
+        "K14n6506",
+        "K14n6500"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 99
+    },
+    {
+      "pair": [
+        "K14n6642",
+        "K14n6510"
+      ],
+      "found": true,
+      "cuts_checked": 5,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -28,
+      "dm0": 1,
+      "dg3": 1,
+      "det": 59
+    },
+    {
+      "pair": [
+        "K14n17500",
+        "K14n18715"
+      ],
+      "found": true,
+      "cuts_checked": 7,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 9
+    },
+    {
+      "pair": [
+        "K14n6561",
+        "K14n6651"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 37
+    },
+    {
+      "pair": [
+        "K14n6653",
+        "K14n6652"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 11
+    },
+    {
+      "pair": [
+        "K14n6760",
+        "K14n6746"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 37
+    },
+    {
+      "pair": [
+        "K14n13002",
+        "K14n6775"
+      ],
+      "found": true,
+      "cuts_checked": 7,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 7
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 141
+    },
+    {
+      "pair": [
+        "K14n11331",
+        "K14n7004"
+      ],
+      "found": true,
+      "cuts_checked": 7,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 7
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 19
+    },
+    {
+      "pair": [
+        "K14n10651",
+        "K14n7206"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 7
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 63
+    },
+    {
+      "pair": [
+        "K14n7205",
+        "K14n7206"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 63
+    },
+    {
+      "pair": [
+        "K14n7219",
+        "K14n10660"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 7
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 33
+    },
+    {
+      "pair": [
+        "K14n7292",
+        "K14n18895"
+      ],
+      "found": true,
+      "cuts_checked": 17,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 91
+    },
+    {
+      "pair": [
+        "K14n7403",
+        "K14n18870"
+      ],
+      "found": true,
+      "cuts_checked": 1,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 19
+    },
+    {
+      "pair": [
+        "K14n12870",
+        "K14n7441"
+      ],
+      "found": true,
+      "cuts_checked": 7,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 7
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 155
+    },
+    {
+      "pair": [
+        "K14n10699",
+        "K14n10706"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": 5,
+      "dg3": 1,
+      "det": 117
+    },
+    {
+      "pair": [
+        "K14n7870",
+        "K14n7929"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 29
+    },
+    {
+      "pair": [
+        "K14n10011",
+        "K14n9882"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 1
+    },
+    {
+      "pair": [
+        "K14n10738",
+        "K14n8028"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 63
+    },
+    {
+      "pair": [
+        "K14n10740",
+        "K14n8037"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 49
+    },
+    {
+      "pair": [
+        "K14n9150",
+        "K14n8646"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 167
+    },
+    {
+      "pair": [
+        "K14n9150",
+        "K14n19116"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 167
+    },
+    {
+      "pair": [
+        "K14n18862",
+        "K14n8646"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 167
+    },
+    {
+      "pair": [
+        "K14n18862",
+        "K14n19116"
+      ],
+      "found": true,
+      "cuts_checked": 3,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 167
+    },
+    {
+      "pair": [
+        "K14n9772",
+        "K14n18910"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -28,
+      "dm0": 1,
+      "dg3": 1,
+      "det": 119
+    },
+    {
+      "pair": [
+        "K14n9772",
+        "K14n9022"
+      ],
+      "found": true,
+      "cuts_checked": 5,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -28,
+      "dm0": 1,
+      "dg3": 1,
+      "det": 119
+    },
+    {
+      "pair": [
+        "K14n18908",
+        "K14n18910"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -28,
+      "dm0": 1,
+      "dg3": 1,
+      "det": 119
+    },
+    {
+      "pair": [
+        "K14n18908",
+        "K14n9022"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -28,
+      "dm0": 1,
+      "dg3": 1,
+      "det": 119
+    },
+    {
+      "pair": [
+        "K14n18911",
+        "K14n9773"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 1
+    },
+    {
+      "pair": [
+        "K14n11063",
+        "K14n9773"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 1
+    },
+    {
+      "pair": [
+        "K14n9023",
+        "K14n9773"
+      ],
+      "found": true,
+      "cuts_checked": 5,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 1
+    },
+    {
+      "pair": [
+        "K14n18911",
+        "K14n11680"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 1
+    },
+    {
+      "pair": [
+        "K14n18911",
+        "K14n18909"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 1
+    },
+    {
+      "pair": [
+        "K14n11063",
+        "K14n11680"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 1
+    },
+    {
+      "pair": [
+        "K14n9023",
+        "K14n11680"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 1
+    },
+    {
+      "pair": [
+        "K14n11063",
+        "K14n18909"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 1
+    },
+    {
+      "pair": [
+        "K14n9023",
+        "K14n18909"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 1
+    },
+    {
+      "pair": [
+        "K14n19251",
+        "K14n18881"
+      ],
+      "found": true,
+      "cuts_checked": 1,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 49
+    },
+    {
+      "pair": [
+        "K14n19251",
+        "K14n9474"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 49
+    },
+    {
+      "pair": [
+        "K14n9137",
+        "K14n18881"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 49
+    },
+    {
+      "pair": [
+        "K14n9137",
+        "K14n9474"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 49
+    },
+    {
+      "pair": [
+        "K14n19724",
+        "K14n9167"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 101
+    },
+    {
+      "pair": [
+        "K14n18849",
+        "K14n9919"
+      ],
+      "found": true,
+      "cuts_checked": 1,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 31
+    },
+    {
+      "pair": [
+        "K14n10078",
+        "K14n18845"
+      ],
+      "found": true,
+      "cuts_checked": 1,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": 5,
+      "dg3": 1,
+      "det": 97
+    },
+    {
+      "pair": [
+        "K14n10385",
+        "K14n10382"
+      ],
+      "found": true,
+      "cuts_checked": 3,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 27
+    },
+    {
+      "pair": [
+        "K14n13245",
+        "K14n18868"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -28,
+      "dm0": 1,
+      "dg3": 1,
+      "det": 35
+    },
+    {
+      "pair": [
+        "K14n10669",
+        "K14n10668"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 2,
+      "det": 9
+    },
+    {
+      "pair": [
+        "K14n10676",
+        "K14n10679"
+      ],
+      "found": true,
+      "cuts_checked": 4,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 63
+    },
+    {
+      "pair": [
+        "K14n10721",
+        "K14n12918"
+      ],
+      "found": true,
+      "cuts_checked": 2,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": 5,
+      "dg3": 1,
+      "det": 105
+    },
+    {
+      "pair": [
+        "K14n18896",
+        "K14n18846"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n18896",
+        "K14n10819"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n11120",
+        "K14n18846"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n11120",
+        "K14n10819"
+      ],
+      "found": true,
+      "cuts_checked": 3,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n19382",
+        "K14n19383"
+      ],
+      "found": true,
+      "cuts_checked": 5,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 121
+    },
+    {
+      "pair": [
+        "K14n19382",
+        "K14n11064"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 121
+    },
+    {
+      "pair": [
+        "K14n11681",
+        "K14n19383"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 121
+    },
+    {
+      "pair": [
+        "K14n11681",
+        "K14n11064"
+      ],
+      "found": true,
+      "cuts_checked": 6,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 121
+    },
+    {
+      "pair": [
+        "K14n11375",
+        "K14n11836"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 45
+    },
+    {
+      "pair": [
+        "K14n11379",
+        "K14n18894"
+      ],
+      "found": true,
+      "cuts_checked": 1,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 93
+    },
+    {
+      "pair": [
+        "K14n11626",
+        "K14n18897"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 143
+    },
+    {
+      "pair": [
+        "K14n11626",
+        "K14n11458"
+      ],
+      "found": true,
+      "cuts_checked": 3,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 143
+    },
+    {
+      "pair": [
+        "K14n18856",
+        "K14n18897"
+      ],
+      "found": true,
+      "cuts_checked": 3,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 143
+    },
+    {
+      "pair": [
+        "K14n18856",
+        "K14n11458"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 143
+    },
+    {
+      "pair": [
+        "K14n11672",
+        "K14n11969"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": 5,
+      "dg3": 1,
+      "det": 125
+    },
+    {
+      "pair": [
+        "K14n11826",
+        "K14n11831"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 33
+    },
+    {
+      "pair": [
+        "K14n13487",
+        "K14n11831"
+      ],
+      "found": false,
+      "cuts_checked": 24,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 33
+    },
+    {
+      "pair": [
+        "K14n11826",
+        "K14n13492"
+      ],
+      "found": false,
+      "cuts_checked": 24,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 33
+    },
+    {
+      "pair": [
+        "K14n13487",
+        "K14n13492"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 33
+    },
+    {
+      "pair": [
+        "K14n11984",
+        "K14n12283"
+      ],
+      "found": true,
+      "cuts_checked": 2,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 3
+    },
+    {
+      "pair": [
+        "K14n19392",
+        "K14n12101"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 45
+    },
+    {
+      "pair": [
+        "K14n12280",
+        "K14n13014"
+      ],
+      "found": true,
+      "cuts_checked": 6,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 49
+    },
+    {
+      "pair": [
+        "K14n18859",
+        "K14n13014"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 49
+    },
+    {
+      "pair": [
+        "K14n12280",
+        "K14n19114"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 49
+    },
+    {
+      "pair": [
+        "K14n18859",
+        "K14n19114"
+      ],
+      "found": true,
+      "cuts_checked": 3,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 49
+    },
+    {
+      "pair": [
+        "K14n19388",
+        "K14n12349"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 45
+    },
+    {
+      "pair": [
+        "K14n19386",
+        "K14n12492"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 27
+    },
+    {
+      "pair": [
+        "K14n12508",
+        "K14n18875"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 7
+      },
+      "da0": -12,
+      "dm0": 5,
+      "dg3": 1,
+      "det": 109
+    },
+    {
+      "pair": [
+        "K14n12518",
+        "K14n18892"
+      ],
+      "found": true,
+      "cuts_checked": 1,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "det": 7
+    },
+    {
+      "pair": [
+        "K14n13388",
+        "K14n18878"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 73
+    },
+    {
+      "pair": [
+        "K14n13388",
+        "K14n12983"
+      ],
+      "found": true,
+      "cuts_checked": 7,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 73
+    },
+    {
+      "pair": [
+        "K14n19249",
+        "K14n18878"
+      ],
+      "found": true,
+      "cuts_checked": 1,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 73
+    },
+    {
+      "pair": [
+        "K14n19249",
+        "K14n12983"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 73
+    },
+    {
+      "pair": [
+        "K14n18901",
+        "K14n18883"
+      ],
+      "found": true,
+      "cuts_checked": 2,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 97
+    },
+    {
+      "pair": [
+        "K14n18901",
+        "K14n13016"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 97
+    },
+    {
+      "pair": [
+        "K14n13438",
+        "K14n18883"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 97
+    },
+    {
+      "pair": [
+        "K14n13438",
+        "K14n13016"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 97
+    },
+    {
+      "pair": [
+        "K14n13284",
+        "K14n17080"
+      ],
+      "found": true,
+      "cuts_checked": 3,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 27
+    },
+    {
+      "pair": [
+        "K14n13333",
+        "K14n19186"
+      ],
+      "found": true,
+      "cuts_checked": 4,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 7
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 5
+    },
+    {
+      "pair": [
+        "K14n13395",
+        "K14n18904"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n18889",
+        "K14n18904"
+      ],
+      "found": true,
+      "cuts_checked": 6,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n13395",
+        "K14n13582"
+      ],
+      "found": true,
+      "cuts_checked": 7,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n18889",
+        "K14n13582"
+      ],
+      "found": false,
+      "cuts_checked": 19,
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n13424",
+        "K14n18822"
+      ],
+      "found": true,
+      "cuts_checked": 5,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 7
+      },
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 51
+    },
+    {
+      "pair": [
+        "K14n20470",
+        "K14n20545"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 95
+    },
+    {
+      "pair": [
+        "K14n17768",
+        "K14n13818"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -28,
+      "dm0": 1,
+      "dg3": 1,
+      "det": 71
+    },
+    {
+      "pair": [
+        "K14n17677",
+        "K14n13849"
+      ],
+      "found": true,
+      "cuts_checked": 4,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 135
+    },
+    {
+      "pair": [
+        "K14n13964",
+        "K14n16451"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 7
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 57
+    },
+    {
+      "pair": [
+        "K14n14083",
+        "K14n16428"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 7
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 49
+    },
+    {
+      "pair": [
+        "K14n17860",
+        "K14n14086"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 49
+    },
+    {
+      "pair": [
+        "K14n20804",
+        "K14n20741"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 63
+    },
+    {
+      "pair": [
+        "K14n15018",
+        "K14n15090"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 81
+    },
+    {
+      "pair": [
+        "K14n16092",
+        "K14n16090"
+      ],
+      "found": true,
+      "cuts_checked": 3,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 81
+    },
+    {
+      "pair": [
+        "K14n17550",
+        "K14n15509"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 57
+    },
+    {
+      "pair": [
+        "K14n17763",
+        "K14n16051"
+      ],
+      "found": true,
+      "cuts_checked": 4,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": 5,
+      "dg3": 1,
+      "det": 113
+    },
+    {
+      "pair": [
+        "K14n16168",
+        "K14n16114"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 63
+    },
+    {
+      "pair": [
+        "K14n17414",
+        "K14n16476"
+      ],
+      "found": true,
+      "cuts_checked": 3,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": 5,
+      "dg3": 1,
+      "det": 153
+    },
+    {
+      "pair": [
+        "K14n20704",
+        "K14n20904"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 15
+    },
+    {
+      "pair": [
+        "K14n18188",
+        "K14n16784"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 41
+    },
+    {
+      "pair": [
+        "K14n17661",
+        "K14n16798"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 49
+    },
+    {
+      "pair": [
+        "K14n17360",
+        "K14n16801"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 25
+    },
+    {
+      "pair": [
+        "K14n16925",
+        "K14n16815"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 9
+    },
+    {
+      "pair": [
+        "K14n18742",
+        "K14n16851"
+      ],
+      "found": true,
+      "cuts_checked": 3,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 7
+      },
+      "da0": -12,
+      "dm0": 5,
+      "dg3": 1,
+      "det": 161
+    },
+    {
+      "pair": [
+        "K14n17728",
+        "K14n16857"
+      ],
+      "found": true,
+      "cuts_checked": 3,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 7
+      },
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 87
+    },
+    {
+      "pair": [
+        "K14n20730",
+        "K14n20722"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 151
+    },
+    {
+      "pair": [
+        "K14n20863",
+        "K14n20869"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 81
+    },
+    {
+      "pair": [
+        "K14n17839",
+        "K14n18002"
+      ],
+      "found": true,
+      "cuts_checked": 4,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 79
+    },
+    {
+      "pair": [
+        "K14n20114",
+        "K14n20111"
+      ],
+      "found": false,
+      "cuts_checked": 23,
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 55
+    },
+    {
+      "pair": [
+        "K14n20112",
+        "K14n20111"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 55
+    },
+    {
+      "pair": [
+        "K14n20114",
+        "K14n20113"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 55
+    },
+    {
+      "pair": [
+        "K14n20112",
+        "K14n20113"
+      ],
+      "found": false,
+      "cuts_checked": 23,
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 55
+    },
+    {
+      "pair": [
+        "K14n20449",
+        "K14n20550"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 49
+    },
+    {
+      "pair": [
+        "K14n20211",
+        "K14n20172"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "det": 11
+    },
+    {
+      "pair": [
+        "K14n20209",
+        "K14n20226"
+      ],
+      "found": true,
+      "cuts_checked": 19,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": 2,
+      "dg3": 1,
+      "det": 77
+    },
+    {
+      "pair": [
+        "K14n20210",
+        "K14n20227"
+      ],
+      "found": true,
+      "cuts_checked": 21,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -16,
+      "dm0": 2,
+      "dg3": 1,
+      "det": 47
+    },
+    {
+      "pair": [
+        "K14n20344",
+        "K14n20333"
+      ],
+      "found": true,
+      "cuts_checked": 4,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 9
+    },
+    {
+      "pair": [
+        "K14n20693",
+        "K14n20581"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 9
+    },
+    {
+      "pair": [
+        "K14n20693",
+        "K14n20334"
+      ],
+      "found": false,
+      "cuts_checked": 17,
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 9
+    },
+    {
+      "pair": [
+        "K14n20345",
+        "K14n20581"
+      ],
+      "found": false,
+      "cuts_checked": 17,
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 9
+    },
+    {
+      "pair": [
+        "K14n20345",
+        "K14n20334"
+      ],
+      "found": true,
+      "cuts_checked": 4,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 9
+    },
+    {
+      "pair": [
+        "K14n20339",
+        "K14n20349"
+      ],
+      "found": true,
+      "cuts_checked": 4,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 63
+    },
+    {
+      "pair": [
+        "K14n20340",
+        "K14n20694"
+      ],
+      "found": false,
+      "cuts_checked": 17,
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 129
+    },
+    {
+      "pair": [
+        "K14n20692",
+        "K14n20694"
+      ],
+      "found": true,
+      "cuts_checked": 7,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 129
+    },
+    {
+      "pair": [
+        "K14n20340",
+        "K14n20350"
+      ],
+      "found": true,
+      "cuts_checked": 4,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 129
+    },
+    {
+      "pair": [
+        "K14n20692",
+        "K14n20350"
+      ],
+      "found": false,
+      "cuts_checked": 17,
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 129
+    },
+    {
+      "pair": [
+        "K14n20411",
+        "K14n20474"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 119
+    },
+    {
+      "pair": [
+        "K14n20429",
+        "K14n20496"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 21
+    },
+    {
+      "pair": [
+        "K14n20471",
+        "K14n20486"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 27
+    },
+    {
+      "pair": [
+        "K14n20472",
+        "K14n20487"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 11
+    },
+    {
+      "pair": [
+        "K14n20524",
+        "K14n20484"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -28,
+      "dm0": -19,
+      "dg3": 1,
+      "det": 109
+    },
+    {
+      "pair": [
+        "K14n20515",
+        "K14n20492"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 115
+    },
+    {
+      "pair": [
+        "K14n20509",
+        "K14n20494"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 99
+    },
+    {
+      "pair": [
+        "K14n20507",
+        "K14n20495"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -24,
+      "dm0": 3,
+      "dg3": 1,
+      "det": 71
+    },
+    {
+      "pair": [
+        "K14n20895",
+        "K14n20589"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 135
+    },
+    {
+      "pair": [
+        "K14n20696",
+        "K14n20906"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 33
+    },
+    {
+      "pair": [
+        "K14n20791",
+        "K14n20718"
+      ],
+      "found": true,
+      "cuts_checked": 16,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 49
+    },
+    {
+      "pair": [
+        "K14n20723",
+        "K14n20814"
+      ],
+      "found": true,
+      "cuts_checked": 16,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "det": 41
+    },
+    {
+      "pair": [
+        "K14n20803",
+        "K14n20739"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 39
+    },
+    {
+      "pair": [
+        "K14n20785",
+        "K14n20745"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 63
+    },
+    {
+      "pair": [
+        "K14n20746",
+        "K14n20808"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -20,
+      "dm0": 0,
+      "dg3": 1,
+      "det": 71
+    },
+    {
+      "pair": [
+        "K14n20839",
+        "K14n20833"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 57
+    },
+    {
+      "pair": [
+        "K14n20842",
+        "K14n20833"
+      ],
+      "found": false,
+      "cuts_checked": 17,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 57
+    },
+    {
+      "pair": [
+        "K14n20839",
+        "K14n20829"
+      ],
+      "found": false,
+      "cuts_checked": 17,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 57
+    },
+    {
+      "pair": [
+        "K14n20842",
+        "K14n20829"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 57
+    },
+    {
+      "pair": [
+        "K14n20836",
+        "K14n20830"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "det": 135
+    },
+    {
+      "pair": [
+        "K14n20866",
+        "K14n20872"
+      ],
+      "found": true,
+      "cuts_checked": 4,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 81
+    },
+    {
+      "pair": [
+        "K14n20866",
+        "K14n20875"
+      ],
+      "found": false,
+      "cuts_checked": 17,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 81
+    },
+    {
+      "pair": [
+        "K14n20862",
+        "K14n20872"
+      ],
+      "found": false,
+      "cuts_checked": 17,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 81
+    },
+    {
+      "pair": [
+        "K14n20862",
+        "K14n20875"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "det": 81
+    },
+    {
+      "pair": [
+        "K14n22185",
+        "K14n22589"
+      ],
+      "found": false,
+      "cuts_checked": 17,
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "det": 1
+    }
+  ]
+}
