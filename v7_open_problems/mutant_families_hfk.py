@@ -24,13 +24,15 @@ def main():
             L = snappy.Link(nm.replace("_", ""))
             h = L.knot_floer_homology()
             ranks = h["ranks"]
-            a0 = sum(v for (m, a), v in ranks.items() if a == 0)
-            ms = max(k[0] for k in ranks) - min(k[0] for k in ranks)
+            # TRUE knot_floer_homology key order: (alexander_grading, maslov_grading)
+            a0 = sum(v for (a, m), v in ranks.items() if int(a) == 0)
+            m0 = sum(v for (a, m), v in ranks.items() if int(m) == 0)
+            ms = max(int(k[1]) for k in ranks) - min(int(k[1]) for k in ranks)
             g4s = r["smooth_four_genus"]
             g3s = r["three_genus"]
             det = r["determinant"]
             rk = h["total_rank"]
-            print(f"  {nm:10s} | g4={g4s:6s} | g3={g3s} | det={det:>3s} | HFK_rk={rk:>3d} | a0={a0:>2d} | #gr={len(ranks):>2d} | Msp={ms}")
+            print(f"  {nm:10s} | g4={g4s:6s} | g3={g3s} | det={det:>3s} | HFK_rk={rk:>3d} | a0={a0:>2d} | m0={m0:>2d} | #gr={len(ranks):>2d} | Msp={ms}")
 
 
 if __name__ == "__main__":

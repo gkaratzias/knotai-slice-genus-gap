@@ -90,12 +90,13 @@ def extract_one(ki_name: str) -> dict[str, float]:
         out["hfk_epsilon"] = float(hfk.get("epsilon", float("nan")))
         ranks = hfk.get("ranks", {})
         if ranks:
-            m_vals = [k[0] for k in ranks.keys()]
-            a_vals = [k[1] for k in ranks.keys()]
-            d_vals = [k[0] - k[1] for k in ranks.keys()]
+            # TRUE knot_floer_homology key order: (alexander_grading, maslov_grading)
+            a_vals = [int(k[0]) for k in ranks.keys()]
+            m_vals = [int(k[1]) for k in ranks.keys()]
+            d_vals = [int(k[1]) - int(k[0]) for k in ranks.keys()]
             max_a = max(a_vals)
-            out["hfk_top_rank"] = float(sum(v for (m, a), v in ranks.items() if a == max_a))
-            out["hfk_alex0_rank"] = float(sum(v for (m, a), v in ranks.items() if a == 0))
+            out["hfk_top_rank"] = float(sum(v for (a, m), v in ranks.items() if int(a) == max_a))
+            out["hfk_alex0_rank"] = float(sum(v for (a, m), v in ranks.items() if int(a) == 0))
             out["hfk_maslov_span"] = float(max(m_vals) - min(m_vals))
             out["hfk_delta_thickness"] = float(max(d_vals) - min(d_vals))
             out["hfk_num_gradings"] = float(len(ranks))

@@ -43,8 +43,9 @@ def main():
         L = snappy.Link(sn)
         hfk = L.knot_floer_homology()
         ranks = hfk.get("ranks", {})
-        a0 = sum(v for (m, a), v in ranks.items() if a == 0)
-        m_vals = [k[0] for k in ranks.keys()]
+        # TRUE knot_floer_homology key order: (alexander_grading, maslov_grading)
+        a0 = sum(v for (a, m), v in ranks.items() if int(a) == 0)
+        m_vals = [int(k[1]) for k in ranks.keys()]
         mspan = max(m_vals) - min(m_vals) if m_vals else -1
         M = snappy.Manifold(sn)
         M0 = M.copy()

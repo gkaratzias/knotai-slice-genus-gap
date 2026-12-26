@@ -1,0 +1,114 @@
+[
+  {
+    "pair": [
+      "K14n11313",
+      "K14n11642"
+    ],
+    "is_isometric": false,
+    "same_vol": false,
+    "same_vol0": false,
+    "same_det": false,
+    "same_alex": false,
+    "same_total_rank": true,
+    "knots": {
+      "K14n11313": {
+        "name": "K14n11313",
+        "volume": 18.2884424612,
+        "vol_0surgery": 17.9809603534,
+        "sol_0surgery": "all tetrahedra positively oriented",
+        "cusp_shape": "[-13.81736834 + 7.84121044*I]",
+        "homology": "Z",
+        "symmetry_group": "0",
+        "det": 67,
+        "dbc_homology": "Z/67",
+        "dbc_order": 67,
+        "alexander_polynomial": "1*t^5 -4*t^4 +2*t^3 +8*t^2 -20*t +25 -20*t^-1 +8*t^-2 +2*t^-3 -4*t^-4 +1*t^-5",
+        "seifert_genus": 5,
+        "tau": 4,
+        "nu": 4,
+        "epsilon": 1,
+        "total_rank": 107,
+        "a0_rank": 25,
+        "fibered": true,
+        "L_space_knot": false
+      },
+      "K14n11642": {
+        "name": "K14n11642",
+        "volume": 18.2884399096,
+        "vol_0surgery": 17.057694868,
+        "sol_0surgery": "all tetrahedra positively oriented",
+        "cusp_shape": "[0.512821849 + 7.859742656*I]",
+        "homology": "Z",
+        "symmetry_group": "0",
+        "det": 101,
+        "dbc_homology": "Z/101",
+        "dbc_order": 101,
+        "alexander_polynomial": "2*t^3 -10*t^2 +23*t -31 +23*t^-1 -10*t^-2 +2*t^-3",
+        "seifert_genus": 3,
+        "tau": -1,
+        "nu": 0,
+        "epsilon": -1,
+        "total_rank": 107,
+        "a0_rank": 33,
+        "fibered": false,
+        "L_space_knot": false
+      }
+    }
+  },
+  {
+    "pair": [
+      "K14n21238",
+      "K14n7882"
+    ],
+    "is_isometric": false,
+    "same_vol": false,
+    "same_vol0": false,
+    "same_det": false,
+    "same_alex": false,
+    "same_total_rank": true,
+    "knots": {
+      "K14n21238": {
+        "name": "K14n21238",
+        "volume": 16.6554165693,
+        "vol_0surgery": 16.2037098057,
+        "sol_0surgery": "all tetrahedra positively oriented",
+        "cusp_shape": "[10.133246882 + 6.746283662*I]",
+        "homology": "Z",
+        "symmetry_group": "0",
+        "det": 109,
+        "dbc_homology": "Z/109",
+        "dbc_order": 109,
+        "alexander_polynomial": "2*t^4 -7*t^3 +14*t^2 -20*t +23 -20*t^-1 +14*t^-2 -7*t^-3 +2*t^-4",
+        "seifert_genus": 4,
+        "tau": -2,
+        "nu": -1,
+        "epsilon": -1,
+        "total_rank": 109,
+        "a0_rank": 23,
+        "fibered": false,
+        "L_space_knot": false
+      },
+      "K14n7882": {
+        "name": "K14n7882",
+        "volume": 16.6554073165,
+        "vol_0surgery": 15.3469847714,
+        "sol_0surgery": "all tetrahedra positively oriented",
+        "cusp_shape": "[0.751136303 + 7.363300595*I]",
+        "homology": "Z",
+        "symmetry_group": "0",
+        "det": 29,
+        "dbc_homology": "Z/29",
+        "dbc_order": 29,
+        "alexander_polynomial": "1*t^4 -3*t^3 +1*t^2 +10*t -19 +10*t^-1 +1*t^-2 -3*t^-3 +1*t^-4",
+        "seifert_genus": 4,
+        "tau": 0,
+        "nu": 0,
+        "epsilon": 0,
+        "total_rank": 109,
+        "a0_rank": 27,
+        "fibered": true,
+        "L_space_knot": false
+      }
+    }
+  }
+]

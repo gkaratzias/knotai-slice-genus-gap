@@ -1,0 +1,32 @@
+{
+  "scanned_14c": 91616,
+  "unique_hfk": 9018,
+  "checked_pairs": 4526,
+  "dg3_pos_count": 440,
+  "da0_neg_count": 370,
+  "mean_da0": -7.9,
+  "dg3_pos_dtau_pos_count": 1,
+  "tau_counter_count": 0,
+  "tau_same_g3_diff_count": 1,
+  "tau_counters": [],
+  "dg3_pos_dtau_pos": [
+    {
+      "hi": "K14n11313",
+      "lo": "K14n11642",
+      "dg3": 2,
+      "dtau": 3,
+      "da0": -27,
+      "dgr": 5,
+      "dms": 4
+    }
+  ],
+  "tau_same_g3_diff": [
+    [
+      "K14n21238",
+      "K14n7882",
+      4,
+      -2,
+      0
+    ]
+  ]
+}
