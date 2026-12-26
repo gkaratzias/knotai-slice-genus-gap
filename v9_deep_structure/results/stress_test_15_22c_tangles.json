@@ -1,0 +1,23 @@
+{
+  "elapsed_s": 104.7,
+  "checked_pairs": 675,
+  "crossings_dist": {
+    "15": 264,
+    "16": 187,
+    "17": 126,
+    "18": 59,
+    "19": 29,
+    "20": 7,
+    "21": 3
+  },
+  "nonzero_D": 11,
+  "dg3_dist": {
+    "0": 7,
+    "1": 4
+  },
+  "mult_t_plus_1_dist": {
+    "4": 11
+  },
+  "passed_pow4": 11,
+  "counterexamples": []
+}
