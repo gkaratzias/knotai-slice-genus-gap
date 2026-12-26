@@ -1,0 +1,22 @@
+{
+  "test_a_13c_dg3_zero": {
+    "checked_dg3_zero": 1006,
+    "nonzero_D": 66,
+    "mult_t_plus_1_dist": {
+      "4": 66
+    },
+    "passed_pow4": 66,
+    "counterexamples": []
+  },
+  "test_b_random_large": {
+    "checked_random": 23,
+    "crossings_range": [
+      10,
+      17
+    ],
+    "nonzero_D": 0,
+    "mult_t_plus_1_dist": {},
+    "passed_pow4": 0,
+    "counterexamples": []
+  }
+}

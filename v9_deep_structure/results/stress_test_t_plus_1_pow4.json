@@ -1,0 +1,24 @@
+{
+  "test_1_14c_dg3_zero": {
+    "n_knots_14c": 27436,
+    "checked_dg3_zero": 4080,
+    "nonzero_D": 471,
+    "mult_t_plus_1_dist": {
+      "4": 447,
+      "6": 24
+    },
+    "passed_pow4": 471,
+    "counterexamples": [],
+    "elapsed_s": 239.8
+  },
+  "test_2_15c_mutations": {
+    "knots_sampled": 0,
+    "checked_mutations": 0,
+    "nonzero_D": 0,
+    "dg3_dist": {},
+    "mult_t_plus_1_dist": {},
+    "passed_pow4": 0,
+    "counterexamples": [],
+    "elapsed_s": 1.9
+  }
+}
