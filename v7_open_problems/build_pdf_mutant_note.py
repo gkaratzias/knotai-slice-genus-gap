@@ -1,15 +1,14 @@
-"""Builds a peer-review-hardened, publication-style PDF research note (v3.1) for Zenodo:
+"""Builds the final, peer-review-hardened Version 3.2 PDF research note for Zenodo:
 KnotAI_Mutant_HFK_Note.pdf
 
-Fixes from v3.0 -> v3.1:
-  - Corrected 14c prime knot count: 27,436 non-alternating 14c knots (not 91,616;
-    SnapPy HTLinkExteriors(knots=True) returns 27,436 knots + 64,180 links; 0 links in our 436 pairs).
-    Total knots scanned: 12,965 + 27,436 = 40,401.
-  - Restored the two omitted internal zeros in Table 2, row 3: +2 +4 0 -4 -4 -4 0 +4 +2.
-  - Explicitly separated automatic algebraic consequences (even coeffs, D(1)=0, (t-1)^2, a0=0 mod 4)
-    from the non-trivial empirical factor (t+1)^4 on 541/541 4-strand Conway mutants.
-  - Added citations: Zibrowius (arXiv:1909.04267), Dunfield-Garoufalidis-Shumakovitch-Thistlethwaite
-    (arXiv:math/0607258), Moore-Starkston (arXiv:1204.2524), and Herald-Kirk-Livingston (2010).
+Clean 3-tier reporting of (t+1)^4 | D(t):
+  - Tier 1: 541/541 constructively verified <=14c 4-strand Conway mutants (dg3 > 0)
+  - Tier 2: 11/11 newly constructed algebraic-tangle Conway mutants (15-21c diagrams
+            after simplification, out of 675 pairs; non-isometric verified) -> mult(t+1) = 4
+  - Tier 3: 537/537 additional <=14c dg3 = 0 candidate pairs with D(t) != 0 matching
+            vol/Alex/rank/g3 (66 <=13c mult=4; 471 14c: 447 mult=4, 24 mult=6),
+            explicitly flagged as NOT constructively verified as mutants
+  - Contrast: known genus-2 mutant pair 14n22185/14n22589 -> mult(t+1) = 2
 """
 from pathlib import Path
 
@@ -21,6 +20,7 @@ from reportlab.lib.units import cm
 from reportlab.platypus import (
     HRFlowable,
     KeepTogether,
+    PageBreak,
     Paragraph,
     SimpleDocTemplate,
     Spacer,
@@ -42,35 +42,35 @@ def add_page_number(canvas, doc):
 
 def build_styles():
     styles = getSampleStyleSheet()
-    styles.add(ParagraphStyle("PaperTitle", fontName="Times-Bold", fontSize=13.0, leading=18.2,
-                              alignment=TA_CENTER, spaceAfter=4.5, textColor=colors.HexColor("#111111")))
-    styles.add(ParagraphStyle("PaperAuthor", fontName="Times-Roman", fontSize=8.8, leading=11.8,
-                              alignment=TA_CENTER, spaceAfter=1.5, textColor=colors.HexColor("#333333")))
-    styles.add(ParagraphStyle("ErratumBox", fontName="Times-Roman", fontSize=7.9, leading=11.0,
-                              alignment=TA_JUSTIFY, leftIndent=9, rightIndent=9, spaceBefore=3.5, spaceAfter=4.5,
-                              backColor=colors.HexColor("#F5F7FA"), borderPadding=4.5))
-    styles.add(ParagraphStyle("AbsHeading", fontName="Times-Bold", fontSize=9.2, leading=11.4,
-                              alignment=TA_CENTER, spaceBefore=3.5, spaceAfter=1.8))
-    styles.add(ParagraphStyle("AbsBody", fontName="Times-Roman", fontSize=8.4, leading=12.4,
-                              alignment=TA_JUSTIFY, leftIndent=11, rightIndent=11, spaceAfter=3.5))
-    styles.add(ParagraphStyle("H1", fontName="Times-Bold", fontSize=10.1, leading=13.2,
-                              spaceBefore=7.5, spaceAfter=3.2, textColor=colors.HexColor("#111111")))
-    styles.add(ParagraphStyle("Body", fontName="Times-Roman", fontSize=8.6, leading=12.4,
-                              alignment=TA_JUSTIFY, spaceAfter=3.8))
-    styles.add(ParagraphStyle("Caption", fontName="Times-Italic", fontSize=7.5, leading=9.5,
-                              alignment=TA_CENTER, spaceBefore=1.8, spaceAfter=4.8, textColor=colors.HexColor("#444444")))
-    styles.add(ParagraphStyle("RefText", fontName="Times-Roman", fontSize=7.8, leading=10.6,
-                              leftIndent=12, firstLineIndent=-12, spaceAfter=2.0, alignment=TA_JUSTIFY))
-    styles.add(ParagraphStyle("CodeBox", fontName="Courier", fontSize=7.5, leading=9.8,
-                              leftIndent=10, spaceBefore=2, spaceAfter=3, textColor=colors.HexColor("#222222")))
+    styles.add(ParagraphStyle("PaperTitle", fontName="Times-Bold", fontSize=12.8, leading=18.0,
+                              alignment=TA_CENTER, spaceAfter=4.0, textColor=colors.HexColor("#111111")))
+    styles.add(ParagraphStyle("PaperAuthor", fontName="Times-Roman", fontSize=8.7, leading=11.6,
+                              alignment=TA_CENTER, spaceAfter=1.4, textColor=colors.HexColor("#333333")))
+    styles.add(ParagraphStyle("ErratumBox", fontName="Times-Roman", fontSize=7.7, leading=10.6,
+                              alignment=TA_JUSTIFY, leftIndent=8, rightIndent=8, spaceBefore=3.0, spaceAfter=4.0,
+                              backColor=colors.HexColor("#F5F7FA"), borderPadding=4.0))
+    styles.add(ParagraphStyle("AbsHeading", fontName="Times-Bold", fontSize=9.1, leading=11.2,
+                              alignment=TA_CENTER, spaceBefore=3.0, spaceAfter=1.5))
+    styles.add(ParagraphStyle("AbsBody", fontName="Times-Roman", fontSize=8.25, leading=12.0,
+                              alignment=TA_JUSTIFY, leftIndent=10, rightIndent=10, spaceAfter=3.2))
+    styles.add(ParagraphStyle("H1", fontName="Times-Bold", fontSize=9.9, leading=12.8,
+                              spaceBefore=7.0, spaceAfter=3.0, textColor=colors.HexColor("#111111")))
+    styles.add(ParagraphStyle("Body", fontName="Times-Roman", fontSize=8.45, leading=12.1,
+                              alignment=TA_JUSTIFY, spaceAfter=3.5))
+    styles.add(ParagraphStyle("Caption", fontName="Times-Italic", fontSize=7.4, leading=9.3,
+                              alignment=TA_CENTER, spaceBefore=1.6, spaceAfter=4.2, textColor=colors.HexColor("#444444")))
+    styles.add(ParagraphStyle("RefText", fontName="Times-Roman", fontSize=7.65, leading=10.2,
+                              leftIndent=12, firstLineIndent=-12, spaceAfter=1.8, alignment=TA_JUSTIFY))
+    styles.add(ParagraphStyle("CodeBox", fontName="Courier", fontSize=7.35, leading=9.5,
+                              leftIndent=10, spaceBefore=1.8, spaceAfter=2.5, textColor=colors.HexColor("#222222")))
     return styles
 
 
 def make_table(data, col_widths):
-    cs = ParagraphStyle("TC", fontName="Times-Roman", fontSize=7.2, leading=9.1, alignment=TA_CENTER)
-    cl = ParagraphStyle("TL", fontName="Times-Roman", fontSize=7.2, leading=9.1)
-    hs = ParagraphStyle("TH", fontName="Times-Bold", fontSize=7.2, leading=9.1, alignment=TA_CENTER)
-    hl = ParagraphStyle("THL", fontName="Times-Bold", fontSize=7.2, leading=9.1)
+    cs = ParagraphStyle("TC", fontName="Times-Roman", fontSize=7.1, leading=8.9, alignment=TA_CENTER)
+    cl = ParagraphStyle("TL", fontName="Times-Roman", fontSize=7.1, leading=8.9)
+    hs = ParagraphStyle("TH", fontName="Times-Bold", fontSize=7.1, leading=8.9, alignment=TA_CENTER)
+    hl = ParagraphStyle("THL", fontName="Times-Bold", fontSize=7.1, leading=8.9)
     rows = []
     for ri, row in enumerate(data):
         rows.append([
@@ -84,10 +84,10 @@ def make_table(data, col_widths):
         ("LINEBELOW", (0, 0), (-1, 0), 0.6, colors.black),
         ("LINEBELOW", (0, -1), (-1, -1), 1.0, colors.black),
         ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#F2F4F8")),
-        ("TOPPADDING", (0, 0), (-1, -1), 2.5),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 2.5),
-        ("LEFTPADDING", (0, 0), (-1, -1), 2.4),
-        ("RIGHTPADDING", (0, 0), (-1, -1), 2.4),
+        ("TOPPADDING", (0, 0), (-1, -1), 2.3),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 2.3),
+        ("LEFTPADDING", (0, 0), (-1, -1), 2.3),
+        ("RIGHTPADDING", (0, 0), (-1, -1), 2.3),
     ]))
     return t
 
@@ -95,70 +95,67 @@ def make_table(data, col_widths):
 def build_pdf():
     doc = SimpleDocTemplate(
         str(OUT_PDF), pagesize=A4,
-        leftMargin=1.55 * cm, rightMargin=1.55 * cm,
-        topMargin=1.4 * cm, bottomMargin=1.4 * cm,
-        title="Empirical (t+1)^4 Divisibility of Delta-HFK Across 541 4-Strand Conway Mutants (<=14 Crossings) - v3.1",
+        leftMargin=1.5 * cm, rightMargin=1.5 * cm,
+        topMargin=1.35 * cm, bottomMargin=1.35 * cm,
+        title="Empirical (t+1)^4 Divisibility of Delta-HFK(A) Under Conway Mutation - v3.2",
         author="George Karatzias",
     )
     st = build_styles()
     story = []
 
     story.append(Paragraph(
-        "Empirical (t+1)<sup>4</sup> Divisibility of ΔHFK(A) Across 541 4-Strand Conway Mutants "
-        "vs. a Known Genus-2 Mutant Pair (≤ 14 Crossings) — v3.1",
+        "Empirical (t+1)<sup>4</sup> Divisibility of ΔHFK(A) Under 4-Strand Conway Mutation "
+        "vs. a Known Genus-2 Mutant Pair — v3.2",
         st["PaperTitle"]))
-    story.append(Paragraph("<b>George Karatzias</b> — KnotAI Visuals (Independent Research Note, Version 3.1)", st["PaperAuthor"]))
+    story.append(Paragraph("<b>George Karatzias</b> — KnotAI Visuals (Independent Research Note, Version 3.2)", st["PaperAuthor"]))
     story.append(Paragraph("Data: database_knotinfo (2026.12.16), SnapPy 3.3.2, knot_floer_homology 1.2.3  |  December 2026", st["PaperAuthor"]))
-    story.append(Paragraph("Concept DOI: 10.5281/zenodo.25653974 (v1: 25653975, v2: 25662723)  |  GitHub: gkaratzias/knotai-slice-genus-gap", st["PaperAuthor"]))
-    story.append(Spacer(1, 2.5))
+    story.append(Paragraph("Concept DOI: 10.5281/zenodo.25653974  |  GitHub: gkaratzias/knotai-slice-genus-gap/tree/main/v9_deep_structure", st["PaperAuthor"]))
+    story.append(Spacer(1, 2.2))
     story.append(HRFlowable(width="100%", thickness=0.6, color=colors.HexColor("#CCCCCC")))
 
     story.append(Paragraph(
-        "<b>Errata &amp; Version History:</b> <b>v1 → v2</b> corrected an (m,a)→(a,m) tuple swap in "
-        "<i>knot_floer_homology()[\"ranks\"]</i>. <b>v2 → v3</b> added constructive mutation verification for all 542/542 "
-        "Δg<sub>3</sub>&gt;0 pairs. <b>v3 → v3.1</b> corrects two reporting errors: (1) SnapPy's "
-        "<i>HTLinkExteriors(knots=True, crossings=14, alternating=False)</i> returns <b>91,616</b> manifolds = "
-        "<b>27,436 knots</b> + 64,180 links (0 links entered our 436 pairs), so total prime knots scanned is "
-        "<b>40,401</b> (12,965 + 27,436); (2) Table 2, row 3 now includes its two internal zeros at A = ±2 "
-        "(<b>+2 +4 0 −4 −4 −4 0 +4 +2</b>). We also isolate the non-trivial <b>(t+1)<sup>4</sup></b> factor and add "
-        "citations to Zibrowius (2019), Dunfield et al. (2006), and Moore–Starkston (2015).",
+        "<b>Version History:</b> <b>v1 → v2</b> fixed an (m,a)→(a,m) swap in <i>knot_floer_homology()[\"ranks\"]</i>. "
+        "<b>v2 → v3</b> added constructive mutation verification for all 542/542 Δg<sub>3</sub>&gt;0 pairs. "
+        "<b>v3 → v3.1</b> corrected the 14c knot count (27,436 knots + 64,180 links = 91,616; <b>40,401 total knots</b>), "
+        "restored two omitted zeros in Table 2 row 3, isolated (t+1)<sup>4</sup>, and cited [1–3]. "
+        "<b>v3.1 → v3.2</b> adds the <b>537 Δg<sub>3</sub>=0</b> candidate pairs (clearly marked as unverified for mutation) "
+        "and <b>11</b> newly constructed algebraic-tangle Conway mutants (diagrams of 15–21 crossings after simplification).",
         st["ErratumBox"]))
 
     story.append(Paragraph("Abstract", st["AbsHeading"]))
     story.append(Paragraph(
-        "Across <b>40,401 prime knots</b> (12,965 ≤ 13c knots in database_knotinfo 2026.12.16 plus 27,436 non-alternating 14c knots in "
-        "SnapPy's HTLinkExteriors; 0 links in any pair), we examine all <b>542 verified mutant pairs with Δg<sub>3</sub> &gt; 0</b> "
-        "(106 at ≤ 13c, 436 at 14c). Constructive planar mutation search with the full Klein-4 group verifies <b>542/542 (100.0%)</b> "
-        "pairs via <i>Manifold.is_isometric_to()</i>: <b>541</b> are 4-strand Conway mutants (1-, 2-, or 3-step) and <b>1</b> "
-        "(14n<sub>22185</sub> vs. 14n<sub>22589</sub>, a known genus-2 mutant pair from Dunfield et al., 2006) is a 6-strand Ruberman "
-        "mutation. For any difference polynomial D(t) = ΔHFK(A), matching Alexander polynomials, matching total rank (our filter), "
-        "and symmetry t ↔ t<sup>−1</sup> <i>automatically</i> force even coefficients, D(1) = 0, (t−1)<sup>2</sup> | D(t), and "
-        "a<sub>0</sub> ≡ 0 (mod 4). The <b>non-trivial empirical observation</b> is that <b>(t+1)<sup>4</sup> | D(t)</b> in Z[t] "
-        "holds for all <b>541/541 (100.00%)</b> 4-strand Conway mutants with Δg<sub>3</sub> &gt; 0, whereas the known genus-2 mutant "
-        "14n<sub>22185</sub>/14n<sub>22589</sub> gives 2(t<sup>2</sup>−1)<sup>2</sup> (not divisible by (t+1)<sup>4</sup>). "
-        "At ≤ 13c, g<sub>4</sub>(K<sub>1</sub>) ≥ g<sub>4</sub>(K<sub>2</sub>) holds in 106/106 pairs, and all 4/4 "
-        "Δg<sub>3</sub> = 0, Δg<sub>4</sub> = +1 pairs with nonzero D(t) share the Conway/KT matrix 2(t<sup>2</sup>−1)<sup>2</sup>(t+1)<sup>2</sup>.",
+        "Let D(t) = Σ<sub>m</sub>(rk HFK(K<sub>1</sub>,A,m) − rk HFK(K<sub>2</sub>,A,m)) t<sup>A</sup> be the difference "
+        "of Alexander-collapsed Poincaré polynomials of knot Floer homology. <b>Lemma (elementary):</b> whenever K<sub>1</sub>, K<sub>2</sub> "
+        "share the same Alexander polynomial and total HFK rank, symmetry t ↔ t<sup>−1</sup> automatically forces "
+        "<b>D(t) = 2(t−1)<sup>2</sup> R(t)</b> in Z[t<sup>±1</sup>] (and a<sub>0</sub> ≡ 0 mod 4). "
+        "<b>Empirical observation:</b> across <b>40,401 prime knots</b> (12,965 ≤ 13c + 27,436 non-alternating 14c; 0 links in any pair), "
+        "all <b>541/541</b> constructively verified 4-strand Conway mutant pairs with Δg<sub>3</sub> &gt; 0 satisfy "
+        "<b>(t+1)<sup>4</sup> | D(t)</b> in Z[t]. In addition, among <b>675</b> newly constructed algebraic-tangle Conway mutant pairs "
+        "(diagrams of 15–21 crossings after simplification; non-isometric complements checked), all <b>11/11</b> pairs with D(t) ≠ 0 "
+        "(7 with Δg<sub>3</sub>=0, 4 with |Δg<sub>3</sub>|=1) have (t+1)-multiplicity <b>exactly 4</b>. "
+        "A further <b>537</b> ≤14c Δg<sub>3</sub>=0 candidate pairs with D(t) ≠ 0 matching volume, Alexander polynomial, total rank, "
+        "and Seifert genus also satisfy (t+1)<sup>4</sup> | D(t) (513 with mult. 4, 24 with mult. 6), though we have not yet "
+        "constructively verified that these 537 pairs are mutants. By contrast, the known genus-2 mutant pair "
+        "<b>14n<sub>22185</sub>/14n<sub>22589</sub></b> [2,3] yields D(t) = 2(t<sup>2</sup>−1)<sup>2</sup> (multiplicity <b>2</b>).",
         st["AbsBody"]))
     story.append(HRFlowable(width="100%", thickness=0.6, color=colors.HexColor("#CCCCCC")))
 
     t0 = [
-        ["Constructive Mutation Class (≤ 14c, Δg<sub>3</sub> &gt; 0)", "Pairs", "Δa<sub>0</sub> &lt; 0", "Non-trivial: (t+1)<sup>4</sup> | D(t)"],
-        ["<b>4-strand Conway mutants</b> (1-, 2-, or 3-step Klein-4)", "<b>541 / 541</b>", "541 / 541 (100%)", "<b>541 / 541 (100.00%)</b>"],
-        ["<b>Known genus-2 mutant</b> (14n<sub>22185</sub> vs. 14n<sub>22589</sub>, [2,3])", "<b>1 / 1</b>", "1 / 1 (Δa<sub>0</sub> = −4)", "<b>0 / 1</b> (gives 2(t<sup>2</sup>−1)<sup>2</sup>)"],
-        ["Unresolved pairs (<i>audit_542_of_542_VERIFIED.json</i>)", "<b>0 / 542</b>", "—", "—"],
+        ["Dataset / Pair Class", "D(t) ≠ 0", "Mutation Verified?", "(t+1)-multiplicity", "(t+1)<sup>4</sup> | D(t)"],
+        ["<b>≤ 14c, Δg<sub>3</sub> &gt; 0</b> (4-strand Conway)", "<b>541</b>", "<b>Yes</b> (is_isometric_to)", "≥ 4 (all 541)", "<b>541 / 541 (100%)</b>"],
+        ["<b>Algebraic tangles</b> (15–21c diagrams*)", "<b>11</b>", "<b>Yes</b> (by construction)", "<b>{4: 11}</b>", "<b>11 / 11 (100%)</b>"],
+        ["≤ 13c, Δg<sub>3</sub> = 0 (vol/Alex/rank/g<sub>3</sub> match)", "66", "No (candidate only)", "{4: 66}", "66 / 66 (100%)"],
+        ["14c, Δg<sub>3</sub> = 0 (vol/Alex/rank/g<sub>3</sub> match)", "471", "No (candidate only)", "{4: 447, 6: 24}", "471 / 471 (100%)"],
+        ["<b>Known genus-2 mutant</b> (14n<sub>22185</sub>/14n<sub>22589</sub> [2,3])", "<b>1</b>", "<b>Yes</b> (6-strand Flip<sub>1</sub>)", "<b>{2: 1}</b>", "<b>0 / 1 (mult. 2)</b>"],
     ]
     story.append(KeepTogether([
-        Paragraph("1. Main Observation: Non-Trivial (t+1)<sup>4</sup> Divisibility &amp; 542/542 Resolution", st["H1"]),
-        Paragraph("<b>What is automatic vs. non-trivial:</b> Identical Alexander polynomial implies every coefficient of "
-                  "D(t) = Σ<sub>m</sub>(rk HFK(K<sub>1</sub>,A,m) − rk HFK(K<sub>2</sub>,A,m)) t<sup>A</sup> is even. "
-                  "Identical total rank (enforced by our filter) gives D(1) = 0; combined with symmetry t ↔ t<sup>−1</sup>, "
-                  "this automatically implies <b>(t−1)<sup>2</sup> | D(t)</b> and <b>a<sub>0</sub> ≡ 0 (mod 4)</b>. "
-                  "In contrast, the factor <b>(t+1)<sup>4</sup></b> (so C(t) = (t−1)<sup>2</sup>(t+1)<sup>4</sup> = (t<sup>2</sup>−1)<sup>2</sup>(t+1)<sup>2</sup>) "
-                  "is <i>not</i> forced by those conditions alone (as shown by 14n<sub>22185</sub>/14n<sub>22589</sub>, which gives 2(t<sup>2</sup>−1)<sup>2</sup>). "
-                  "Note that Zibrowius [1] proved δ-graded link Floer homology is invariant under Conway mutation; "
-                  "checking whether (t+1)<sup>4</sup> | D(t) follows from [1] remains open.", st["Body"]),
-        make_table(t0, [7.9*cm, 2.1*cm, 2.9*cm, 4.9*cm]),
-        Paragraph("Table 1: Constructive classification of all 542 Δg<sub>3</sub> &gt; 0 mutant pairs across 40,401 prime knots (≤ 14c).", st["Caption"]),
+        Paragraph("1. Summary of (t+1)<sup>4</sup> Divisibility Tests", st["H1"]),
+        Paragraph("<i>*Crossing counts for the 11 algebraic-tangle pairs are diagram crossings after basic simplification; "
+                  "minimal crossing numbers may be smaller. Only algebraic tangles (sums and products of rational tangles) "
+                  "were tested in that batch; non-isometric complements were verified for all 11 pairs.</i>", st["Body"]),
+        make_table(t0, [6.2*cm, 1.5*cm, 3.3*cm, 3.0*cm, 3.9*cm]),
+        Paragraph("Table 1: Strict separation between constructively verified 4-strand Conway mutants (rows 1–2), "
+                  "unverified Δg<sub>3</sub>=0 candidate pairs (rows 3–4), and the known genus-2 mutant pair (row 5).", st["Caption"]),
     ]))
 
     t_prof = [
@@ -173,10 +170,11 @@ def build_pdf():
         ["<b>1</b>", "[−2, 2]", "<b>+2  0  −4  0  +2</b>", "<b>No</b>", "<b>14n<sub>22185</sub>/14n<sub>22589</sub> [2,3]</b>"],
     ]
     story.append(KeepTogether([
-        Paragraph("2. Corrected Catalogue of All 8 ΔHFK(A) Vectors (≤ 14 Crossings)", st["H1"]),
-        make_table(t_prof, [2.7*cm, 1.4*cm, 6.2*cm, 1.9*cm, 5.6*cm]),
-        Paragraph("Table 2: Corrected vectors (row 3 internal zeros restored at A = ±2). For 4 Δg<sub>3</sub>=0, Δg<sub>4</sub>=+1 pairs at ≤13c with nonzero D(t) "
-                  "(incl. 13n<sub>743</sub>/13n<sub>955</sub>), D(t) equals the Conway/KT row (+2 +4 −2 −8 −2 +4 +2).", st["Caption"]),
+        Paragraph("2. Complete Catalogue of ΔHFK(A) Vectors (542 Verified Δg<sub>3</sub> &gt; 0 Pairs)", st["H1"]),
+        make_table(t_prof, [2.7*cm, 1.4*cm, 6.2*cm, 1.9*cm, 5.7*cm]),
+        Paragraph("Table 2: All 8 D(t) vectors observed across 436 verified 14c Δg<sub>3</sub>&gt;0 pairs (with ≤13c counts in parentheses). "
+                  "Row 3 includes its two internal zeros at A = ±2. For 4 ≤13c Δg<sub>3</sub>=0, Δg<sub>4</sub>=+1 pairs with D(t)≠0 "
+                  "(incl. 13n<sub>743</sub>/13n<sub>955</sub>), D(t) equals the Conway/KT row.", st["Caption"]),
     ]))
 
     t1 = [
@@ -188,24 +186,25 @@ def build_pdf():
     story.append(KeepTogether([
         Paragraph("3. Slice-Genus Monotonicity &amp; Middle-Grading Summary (≤ 13c &amp; 14c)", st["H1"]),
         Paragraph("At ≤ 13c, Mann–Whitney U (Δg<sub>4</sub>&gt;0 vs. Δg<sub>4</sub>=0): true Δa<sub>0</sub>: U=503.5, p=0.00630 | "
-                  "true Δm<sub>0</sub>: U=352.0, <b>p=8.169×10<sup>−5</sup></b>. Across all 4,516 verified 14c pairs (4,080 Δg<sub>3</sub>=0, "
-                  "436 Δg<sub>3</sub>&gt;0), |τ| never differed (0 diffs). Among the 436 Δg<sub>3</sub>&gt;0 pairs, mean Δa<sub>0</sub> = −15.13 "
-                  "and Δm<sub>0</sub> &lt; 0 in 366/436 (83.9%, mean −7.84). For 5 unsolved 13c mutant families: 13n<sub>65</sub> "
-                  "(Δa<sub>0</sub>=−8, Δm<sub>0</sub>=−5), 13n<sub>3871/3872/3897</sub> (−12, −9), 13n<sub>3936</sub> (0, 0), "
-                  "13n<sub>459</sub> (−4, −2), 13n<sub>863</sub> (−4, −2), and 13n<sub>3842</sub> (−12, −1).", st["Body"]),
+                  "true Δm<sub>0</sub>: U=352.0, <b>p=8.169×10<sup>−5</sup></b>. Across all 4,516 ≤14c Δg<sub>3</sub>≥0 candidate pairs, "
+                  "|τ| never differed (0 diffs). For the 5 unsolved 13c mutant families: 13n<sub>65</sub> (Δa<sub>0</sub>=−8, Δm<sub>0</sub>=−5), "
+                  "13n<sub>3871/3872/3897</sub> (−12, −9), 13n<sub>3936</sub> (0, 0), 13n<sub>459</sub> (−4, −2), "
+                  "13n<sub>863</sub> (−4, −2), and 13n<sub>3842</sub> (−12, −1).", st["Body"]),
         make_table(t1, [4.8*cm, 1.3*cm, 2.5*cm, 2.0*cm, 2.5*cm, 2.0*cm, 2.0*cm]),
         Paragraph("Table 3: Corrected ≤ 13c monotonicity and middle-grading summary (mutant_hfk_law_corrected.json).", st["Caption"]),
     ]))
 
-    story.append(Paragraph("4. Conjecture, Resolution Summary &amp; Livingston Pretzel Check", st["H1"]))
+    story.append(PageBreak())
+    story.append(Paragraph("4. Conjecture, Resolution Breakdown &amp; Livingston Pretzel Check", st["H1"]))
     story.append(Paragraph(
         "<b>Conjecture ((t+1)<sup>4</sup> Divisibility):</b> For any two prime knots K<sub>1</sub>, K<sub>2</sub> related by "
-        "4-strand Conway mutation with ΔHFK(A) ≠ 0, the difference polynomial D(t) = Σ<sub>m</sub>(rk HFK(K<sub>1</sub>,A,m) − "
-        "rk HFK(K<sub>2</sub>,A,m)) t<sup>A</sup> is divisible in Z[t] by <b>(t+1)<sup>4</sup></b> (and hence by (t−1)<sup>2</sup>(t+1)<sup>4</sup>).<br/>"
-        "<b>Constructive Resolution (542/542):</b> 439 1-step default R<sub>z</sub> (377 NEGATIVE, 62 POSITIVE), "
-        "55 1-step backtrack POSITIVE, 5 1-step 3D turnovers R<sub>x</sub>/R<sub>y</sub> ([a,b,c,d]→[b,a,d,c]), "
-        "32 2-step chains, 10 3-step chains, and 1 6-strand Ruberman Flip<sub>1</sub> (14n<sub>22589</sub>→14n<sub>22185</sub>; "
-        "hyperbolic Σ<sub>2</sub> vol = 5.218362).<br/>"
+        "4-strand Conway mutation with D(t) ≠ 0, we have <b>(t+1)<sup>4</sup> | D(t)</b> in Z[t]. By symmetry t ↔ t<sup>−1</sup>, "
+        "this is equivalent to two vanishing identities: <b>Σ<sub>A</sub>(−1)<sup>A</sup> D<sub>A</sub> = 0</b> and "
+        "<b>Σ<sub>A</sub>(−1)<sup>A</sup> A<sup>2</sup> D<sub>A</sub> = 0</b>. Whether this follows from Zibrowius's peculiar modules [1] "
+        "remains an open question.<br/>"
+        "<b>Constructive Resolution (542/542 Δg<sub>3</sub>&gt;0):</b> 439 1-step default R<sub>z</sub> (377 NEG, 62 POS), "
+        "55 1-step backtrack POS, 5 1-step 3D turnovers R<sub>x</sub>/R<sub>y</sub> ([a,b,c,d]→[b,a,d,c]), 32 2-step chains, "
+        "10 3-step chains, and 1 6-strand Ruberman Flip<sub>1</sub> (14n<sub>22589</sub>→14n<sub>22185</sub>; hyperbolic Σ<sub>2</sub> vol = 5.218362).<br/>"
         "<b>Livingston Pretzel Check:</b> All 12 distinct cyclic/reversal permutations of P(3,−3,7,5,−5) (incl. P(3,5,−3,−5,7)) "
         "are non-isometric yet share vol = 25.26596393, det = 225, and identical HFK (g<sub>3</sub>=2, τ=ν=ε=0, rank 609, "
         "a<sub>0</sub>=233, m<sub>0</sub>=209); distinguishing them requires Casson–Gordon / twisted Alexander invariants [4].",
@@ -216,10 +215,12 @@ def build_pdf():
     story.append(Paragraph("[2] N. M. Dunfield, S. Garoufalidis, A. Shumakovitch, and M. Thistlethwaite, <i>Behavior of knot invariants under genus 2 mutation</i>, arXiv:math/0607258 (2006).", st["RefText"]))
     story.append(Paragraph("[3] A. H. Moore and L. Starkston, <i>Genus two mutant knots with the same dimension in knot Floer and Khovanov homologies</i>, Algebr. Geom. Topol. 15 (2015), arXiv:1204.2524.", st["RefText"]))
     story.append(Paragraph("[4] C. Herald, P. Kirk, and C. Livingston, <i>Metabelian representations, twisted Alexander polynomials, knot slicing, and mutation</i>, Math. Z. 265 (2010).", st["RefText"]))
-    story.append(Paragraph("<b>Acknowledgments:</b> We thank Prof. Charles Livingston (Indiana University) for insightful correspondence and pointing out P(3,−3,7,5,−5), >13 crossings, and positive vs. negative mutation.", st["Body"]))
+    story.append(Paragraph("<b>Acknowledgments:</b> We thank Prof. Charles Livingston (Indiana University) for insightful correspondence and pointing out P(3,−3,7,5,−5), &gt;13 crossings, and positive vs. negative mutation.", st["Body"]))
     story.append(Paragraph(
-        "python v7_open_problems/test_mutant_hfk_law.py &nbsp;|&nbsp; python v8_livingston_hunt/hunt_14c_verified_mutants.py<br/>"
-        "python v9_deep_structure/test_14c_hfk_templates.py &nbsp;|&nbsp; python v9_deep_structure/verify_542_of_542_audit.py",
+        "python v9_deep_structure/test_14c_hfk_templates.py<br/>"
+        "python v9_deep_structure/verify_542_of_542_audit.py<br/>"
+        "python v9_deep_structure/stress_test_t_plus_1_pow4.py<br/>"
+        "python v9_deep_structure/stress_test_15_22c_tangles.py",
         st["CodeBox"]))
 
     doc.build(story, onFirstPage=add_page_number, onLaterPages=add_page_number)
