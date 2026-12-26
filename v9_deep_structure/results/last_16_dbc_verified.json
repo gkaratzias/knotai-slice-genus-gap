@@ -1,0 +1,231 @@
+{
+  "n_pairs": 16,
+  "same_dbc_vol_count": 3,
+  "dbc_isom_count": 0,
+  "records": [
+    {
+      "pair": [
+        "K14n2502",
+        "K14n4655"
+      ],
+      "dbc_vol": [
+        1e-06,
+        5.30826
+      ],
+      "same_dbc_vol": false,
+      "dbc_isom": "ERR:The SnapPea kernel was not able to determine if the manifolds are isometric.",
+      "sol_a": "contains degenerate tetrahedra",
+      "sol_b": "contains degenerate tetrahedra"
+    },
+    {
+      "pair": [
+        "K14n2421",
+        "K14n4655"
+      ],
+      "dbc_vol": [
+        0.033692,
+        0.007312
+      ],
+      "same_dbc_vol": false,
+      "dbc_isom": "ERR:The SnapPea kernel was not able to determine if the manifolds are isometric.",
+      "sol_a": "contains degenerate tetrahedra",
+      "sol_b": "contains degenerate tetrahedra"
+    },
+    {
+      "pair": [
+        "K14n5867",
+        "K14n2414"
+      ],
+      "dbc_vol": [
+        0.0,
+        9.6e-05
+      ],
+      "same_dbc_vol": true,
+      "dbc_isom": "ERR:The SnapPea kernel was not able to determine if the manifolds are isometric.",
+      "sol_a": "contains degenerate tetrahedra",
+      "sol_b": "contains degenerate tetrahedra"
+    },
+    {
+      "pair": [
+        "K14n2420",
+        "K14n5868"
+      ],
+      "dbc_vol": [
+        0.000114,
+        0.00013
+      ],
+      "same_dbc_vol": true,
+      "dbc_isom": "ERR:The SnapPea kernel was not able to determine if the manifolds are isometric.",
+      "sol_a": "contains degenerate tetrahedra",
+      "sol_b": "contains degenerate tetrahedra"
+    },
+    {
+      "pair": [
+        "K14n4659",
+        "K14n2423"
+      ],
+      "dbc_vol": [
+        0.007579,
+        -0.000742
+      ],
+      "same_dbc_vol": false,
+      "dbc_isom": "ERR:The SnapPea kernel was not able to determine if the manifolds are isometric.",
+      "sol_a": "contains degenerate tetrahedra",
+      "sol_b": "contains degenerate tetrahedra"
+    },
+    {
+      "pair": [
+        "K14n5852",
+        "K14n5828"
+      ],
+      "dbc_vol": [
+        0.821801,
+        0.003236
+      ],
+      "same_dbc_vol": false,
+      "dbc_isom": "ERR:The SnapPea kernel was not able to determine if the manifolds are isometric.",
+      "sol_a": "contains degenerate tetrahedra",
+      "sol_b": "contains degenerate tetrahedra"
+    },
+    {
+      "pair": [
+        "K14n5822",
+        "K14n6370"
+      ],
+      "dbc_vol": [
+        0.002722,
+        0.000329
+      ],
+      "same_dbc_vol": false,
+      "dbc_isom": "ERR:The SnapPea kernel was not able to determine if the manifolds are isometric.",
+      "sol_a": "contains degenerate tetrahedra",
+      "sol_b": "contains degenerate tetrahedra"
+    },
+    {
+      "pair": [
+        "K14n5830",
+        "K14n5856"
+      ],
+      "dbc_vol": [
+        8.1e-05,
+        -0.414178
+      ],
+      "same_dbc_vol": false,
+      "dbc_isom": "ERR:The SnapPea kernel was not able to determine if the manifolds are isometric.",
+      "sol_a": "contains degenerate tetrahedra",
+      "sol_b": "contains degenerate tetrahedra"
+    },
+    {
+      "pair": [
+        "K14n6371",
+        "K14n5827"
+      ],
+      "dbc_vol": [
+        2.579147,
+        0.000124
+      ],
+      "same_dbc_vol": false,
+      "dbc_isom": "ERR:The SnapPea kernel was not able to determine if the manifolds are isometric.",
+      "sol_a": "contains degenerate tetrahedra",
+      "sol_b": "contains degenerate tetrahedra"
+    },
+    {
+      "pair": [
+        "K14n9150",
+        "K14n19116"
+      ],
+      "dbc_vol": [
+        3.608865,
+        3.664884
+      ],
+      "same_dbc_vol": false,
+      "dbc_isom": "ERR:The SnapPea kernel was not able to determine if the manifolds are isometric.",
+      "sol_a": "contains degenerate tetrahedra",
+      "sol_b": "contains degenerate tetrahedra"
+    },
+    {
+      "pair": [
+        "K14n18911",
+        "K14n9773"
+      ],
+      "dbc_vol": [
+        4.1e-05,
+        3.495239
+      ],
+      "same_dbc_vol": false,
+      "dbc_isom": "ERR:The SnapPea kernel was not able to determine if the manifolds are isometric.",
+      "sol_a": "contains degenerate tetrahedra",
+      "sol_b": "contains degenerate tetrahedra"
+    },
+    {
+      "pair": [
+        "K14n11063",
+        "K14n9773"
+      ],
+      "dbc_vol": [
+        0.507924,
+        0.0
+      ],
+      "same_dbc_vol": false,
+      "dbc_isom": "ERR:The SnapPea kernel was not able to determine if the manifolds are isometric.",
+      "sol_a": "contains degenerate tetrahedra",
+      "sol_b": "contains degenerate tetrahedra"
+    },
+    {
+      "pair": [
+        "K14n9023",
+        "K14n11680"
+      ],
+      "dbc_vol": [
+        2.570528,
+        4.9e-05
+      ],
+      "same_dbc_vol": false,
+      "dbc_isom": "ERR:The SnapPea kernel was not able to determine if the manifolds are isometric.",
+      "sol_a": "contains degenerate tetrahedra",
+      "sol_b": "contains degenerate tetrahedra"
+    },
+    {
+      "pair": [
+        "K14n19251",
+        "K14n9474"
+      ],
+      "dbc_vol": [
+        3.608781,
+        4.752203
+      ],
+      "same_dbc_vol": false,
+      "dbc_isom": "ERR:The SnapPea kernel was not able to determine if the manifolds are isometric.",
+      "sol_a": "contains degenerate tetrahedra",
+      "sol_b": "contains degenerate tetrahedra"
+    },
+    {
+      "pair": [
+        "K14n18901",
+        "K14n13016"
+      ],
+      "dbc_vol": [
+        3.362178,
+        3.860269
+      ],
+      "same_dbc_vol": false,
+      "dbc_isom": "ERR:The SnapPea kernel was not able to determine if the manifolds are isometric.",
+      "sol_a": "contains degenerate tetrahedra",
+      "sol_b": "contains degenerate tetrahedra"
+    },
+    {
+      "pair": [
+        "K14n22185",
+        "K14n22589"
+      ],
+      "dbc_vol": [
+        5.218362,
+        5.218362
+      ],
+      "same_dbc_vol": true,
+      "dbc_isom": "ERR:The SnapPea kernel was not able to determine if the manifolds are isometric.",
+      "sol_a": "all tetrahedra positively oriented",
+      "sol_b": "all tetrahedra positively oriented"
+    }
+  ]
+}
