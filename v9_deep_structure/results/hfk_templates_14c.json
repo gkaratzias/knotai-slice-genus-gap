@@ -1,0 +1,197 @@
+{
+  "n_pairs_14c": 436,
+  "da0_mod4": {
+    "0": 436
+  },
+  "thk_stats": {
+    "(1, 1)": 436
+  },
+  "div_stats": {
+    "all_even": 436,
+    "div_t_minus_1_sq": 436,
+    "div_t_plus_1_sq": 436,
+    "div_t2_minus_1_sq": 436,
+    "div_conway_template": 435
+  },
+  "n_distinct_vectors": 8,
+  "top_vectors": [
+    {
+      "count": 159,
+      "range": [
+        -4,
+        4
+      ],
+      "vec": [
+        2,
+        6,
+        4,
+        -6,
+        -12,
+        -6,
+        4,
+        6,
+        2
+      ],
+      "all_even": true,
+      "div_t_minus_1_sq": true,
+      "div_t_plus_1_sq": true,
+      "div_t2_minus_1_sq": true,
+      "div_conway_template": true,
+      "quot_after_t2_minus_1_sq": "2*t**4 + 6*t**3 + 8*t**2 + 6*t + 2"
+    },
+    {
+      "count": 116,
+      "range": [
+        -4,
+        4
+      ],
+      "vec": [
+        2,
+        8,
+        8,
+        -8,
+        -20,
+        -8,
+        8,
+        8,
+        2
+      ],
+      "all_even": true,
+      "div_t_minus_1_sq": true,
+      "div_t_plus_1_sq": true,
+      "div_t2_minus_1_sq": true,
+      "div_conway_template": true,
+      "quot_after_t2_minus_1_sq": "2*t**4 + 8*t**3 + 12*t**2 + 8*t + 2"
+    },
+    {
+      "count": 57,
+      "range": [
+        -4,
+        4
+      ],
+      "vec": [
+        2,
+        4,
+        -4,
+        -4,
+        -4,
+        4,
+        2
+      ],
+      "all_even": true,
+      "div_t_minus_1_sq": true,
+      "div_t_plus_1_sq": true,
+      "div_t2_minus_1_sq": true,
+      "div_conway_template": true,
+      "quot_after_t2_minus_1_sq": "2*t**4 + 4*t**3 + 4*t**2 + 4*t + 2"
+    },
+    {
+      "count": 54,
+      "range": [
+        -4,
+        4
+      ],
+      "vec": [
+        2,
+        10,
+        12,
+        -10,
+        -28,
+        -10,
+        12,
+        10,
+        2
+      ],
+      "all_even": true,
+      "div_t_minus_1_sq": true,
+      "div_t_plus_1_sq": true,
+      "div_t2_minus_1_sq": true,
+      "div_conway_template": true,
+      "quot_after_t2_minus_1_sq": "2*t**4 + 10*t**3 + 16*t**2 + 10*t + 2"
+    },
+    {
+      "count": 25,
+      "range": [
+        -3,
+        3
+      ],
+      "vec": [
+        4,
+        8,
+        -4,
+        -16,
+        -4,
+        8,
+        4
+      ],
+      "all_even": true,
+      "div_t_minus_1_sq": true,
+      "div_t_plus_1_sq": true,
+      "div_t2_minus_1_sq": true,
+      "div_conway_template": true,
+      "quot_after_t2_minus_1_sq": "4*t**2 + 8*t + 4"
+    },
+    {
+      "count": 22,
+      "range": [
+        -3,
+        3
+      ],
+      "vec": [
+        2,
+        4,
+        -2,
+        -8,
+        -2,
+        4,
+        2
+      ],
+      "all_even": true,
+      "div_t_minus_1_sq": true,
+      "div_t_plus_1_sq": true,
+      "div_t2_minus_1_sq": true,
+      "div_conway_template": true,
+      "quot_after_t2_minus_1_sq": "2*t**2 + 4*t + 2"
+    },
+    {
+      "count": 2,
+      "range": [
+        -3,
+        3
+      ],
+      "vec": [
+        6,
+        12,
+        -6,
+        -24,
+        -6,
+        12,
+        6
+      ],
+      "all_even": true,
+      "div_t_minus_1_sq": true,
+      "div_t_plus_1_sq": true,
+      "div_t2_minus_1_sq": true,
+      "div_conway_template": true,
+      "quot_after_t2_minus_1_sq": "6*t**2 + 12*t + 6"
+    },
+    {
+      "count": 1,
+      "range": [
+        -2,
+        2
+      ],
+      "vec": [
+        2,
+        -4,
+        2
+      ],
+      "all_even": true,
+      "div_t_minus_1_sq": true,
+      "div_t_plus_1_sq": true,
+      "div_t2_minus_1_sq": true,
+      "div_conway_template": false,
+      "quot_after_t2_minus_1_sq": "2"
+    }
+  ]
+}
