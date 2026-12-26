@@ -1,0 +1,2313 @@
+{
+  "note": "POSITIVE = direct orientation match (dirs[k] == dirs[perm[k]]) without reversing the inside tangle; NEGATIVE = dirs[k] == -dirs[perm[k]], requiring orientation reversal of the inside tangle.",
+  "dg4_pos": [
+    {
+      "pair": [
+        "11n_34",
+        "11n_42"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "dg4": 1
+    },
+    {
+      "pair": [
+        "11n_45",
+        "11n_39"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "dg4": 1
+    },
+    {
+      "pair": [
+        "12n_31",
+        "12n_23"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "dg4": 1
+    },
+    {
+      "pair": [
+        "12n_221",
+        "12n_57"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "dg4": 1
+    },
+    {
+      "pair": [
+        "13n_176",
+        "13n_164"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "dg4": 1
+    },
+    {
+      "pair": [
+        "13n_866",
+        "13n_1019"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "dg4": 1
+    },
+    {
+      "pair": [
+        "13n_871",
+        "13n_886"
+      ],
+      "found": true,
+      "cuts_checked": 18,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "dg4": 1
+    },
+    {
+      "pair": [
+        "13n_1096",
+        "13n_917"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "dg4": 1
+    },
+    {
+      "pair": [
+        "13n_1090",
+        "13n_939"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "dg4": 1
+    },
+    {
+      "pair": [
+        "13n_1071",
+        "13n_1027"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "dg4": 1
+    },
+    {
+      "pair": [
+        "13n_1287",
+        "13n_1313"
+      ],
+      "found": true,
+      "cuts_checked": 19,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "dg4": 1
+    },
+    {
+      "pair": [
+        "13n_3723",
+        "13n_3726"
+      ],
+      "found": true,
+      "cuts_checked": 7,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "dg4": 1
+    },
+    {
+      "pair": [
+        "13n_3727",
+        "13n_3725"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "dg4": 1
+    },
+    {
+      "pair": [
+        "13n_3940",
+        "13n_3900"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "dg4": 1
+    },
+    {
+      "pair": [
+        "13n_3924",
+        "13n_3904"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "dg4": 1
+    },
+    {
+      "pair": [
+        "13n_3925",
+        "13n_3904"
+      ],
+      "found": false,
+      "cuts_checked": 17,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "dg4": 1
+    },
+    {
+      "pair": [
+        "13n_3921",
+        "13n_3905"
+      ],
+      "found": true,
+      "cuts_checked": 7,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "dg4": 1
+    },
+    {
+      "pair": [
+        "13n_3916",
+        "13n_3932"
+      ],
+      "found": true,
+      "cuts_checked": 4,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "dg4": 1
+    },
+    {
+      "pair": [
+        "13n_3919",
+        "13n_3932"
+      ],
+      "found": false,
+      "cuts_checked": 17,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "dg4": 1
+    }
+  ],
+  "dg4_zero": [
+    {
+      "pair": [
+        "11n_73",
+        "11n_74"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "11n_152",
+        "11n_151"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": 1,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "12n_28",
+        "12n_34"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "12n_56",
+        "12n_57"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "12n_63",
+        "12n_225"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": 1,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "12n_129",
+        "12n_124"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "12n_231",
+        "12n_232"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -8,
+      "dm0": 1,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_68",
+        "13n_40"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_161",
+        "13n_164"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_168",
+        "13n_180"
+      ],
+      "found": true,
+      "cuts_checked": 5,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -8,
+      "dm0": 1,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_293",
+        "13n_233"
+      ],
+      "found": true,
+      "cuts_checked": 5,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_234",
+        "13n_292"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": 1,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_307",
+        "13n_501"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_366",
+        "13n_493"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_462",
+        "13n_490"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_554",
+        "13n_472"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_539",
+        "13n_481"
+      ],
+      "found": true,
+      "cuts_checked": 17,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_542",
+        "13n_484"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_611",
+        "13n_612"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_795",
+        "13n_922"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_803",
+        "13n_925"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_835",
+        "13n_973"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_901",
+        "13n_948"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_1087",
+        "13n_936"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_1074",
+        "13n_963"
+      ],
+      "found": true,
+      "cuts_checked": 16,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_964",
+        "13n_1073"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_1076",
+        "13n_1073"
+      ],
+      "found": true,
+      "cuts_checked": 4,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_1057",
+        "13n_988"
+      ],
+      "found": true,
+      "cuts_checked": 18,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_1048",
+        "13n_1007"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_1051",
+        "13n_1010"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_1013",
+        "13n_1045"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_1102",
+        "13n_1026"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_1124",
+        "13n_1123"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -8,
+      "dm0": 1,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_1245",
+        "13n_1304"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_1330",
+        "13n_1279"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_1307",
+        "13n_1281"
+      ],
+      "found": true,
+      "cuts_checked": 16,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_1282",
+        "13n_1306"
+      ],
+      "found": true,
+      "cuts_checked": 16,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_1309",
+        "13n_1306"
+      ],
+      "found": true,
+      "cuts_checked": 4,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_1314",
+        "13n_1286"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_1316",
+        "13n_1313"
+      ],
+      "found": true,
+      "cuts_checked": 4,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_1743",
+        "13n_1774"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_2401",
+        "13n_2400"
+      ],
+      "found": true,
+      "cuts_checked": 16,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "POSITIVE",
+        "dirs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 2,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_2513",
+        "13n_3646"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_2757",
+        "13n_3658"
+      ],
+      "found": true,
+      "cuts_checked": 4,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_2812",
+        "13n_3641"
+      ],
+      "found": true,
+      "cuts_checked": 5,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3610",
+        "13n_3264"
+      ],
+      "found": true,
+      "cuts_checked": 1,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3457",
+        "13n_3272"
+      ],
+      "found": true,
+      "cuts_checked": 1,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 2,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3741",
+        "13n_3747"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3741",
+        "13n_3778"
+      ],
+      "found": false,
+      "cuts_checked": 21,
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3772",
+        "13n_3747"
+      ],
+      "found": false,
+      "cuts_checked": 21,
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3772",
+        "13n_3778"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3750",
+        "13n_3744"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3781",
+        "13n_3744"
+      ],
+      "found": false,
+      "cuts_checked": 21,
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3750",
+        "13n_3775"
+      ],
+      "found": false,
+      "cuts_checked": 21,
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3781",
+        "13n_3775"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -4,
+      "dm0": -2,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3768",
+        "13n_3751"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3766",
+        "13n_3761"
+      ],
+      "found": true,
+      "cuts_checked": 18,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": 2,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3767",
+        "13n_3762"
+      ],
+      "found": true,
+      "cuts_checked": 16,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -16,
+      "dm0": 2,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3764",
+        "13n_3782"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3765",
+        "13n_3783"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3830",
+        "13n_3803"
+      ],
+      "found": true,
+      "cuts_checked": 11,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3831",
+        "13n_3805"
+      ],
+      "found": true,
+      "cuts_checked": 16,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": 2,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3845",
+        "13n_3818"
+      ],
+      "found": true,
+      "cuts_checked": 16,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": 2,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3846",
+        "13n_3819"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -16,
+      "dm0": 2,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3821",
+        "13n_3820"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3834",
+        "13n_3825"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -16,
+      "dm0": 2,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3828",
+        "13n_3863"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3843",
+        "13n_3857"
+      ],
+      "found": true,
+      "cuts_checked": 15,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -4,
+      "dm0": -4,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3855",
+        "13n_3844"
+      ],
+      "found": true,
+      "cuts_checked": 13,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3847",
+        "13n_3865"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -16,
+      "dm0": -10,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3848",
+        "13n_3861"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": 1,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3933",
+        "13n_3870"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3937",
+        "13n_3870"
+      ],
+      "found": false,
+      "cuts_checked": 17,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3933",
+        "13n_3874"
+      ],
+      "found": false,
+      "cuts_checked": 17,
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3937",
+        "13n_3874"
+      ],
+      "found": true,
+      "cuts_checked": 3,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -9,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3873",
+        "13n_3935"
+      ],
+      "found": true,
+      "cuts_checked": 9,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3894",
+        "13n_3887"
+      ],
+      "found": true,
+      "cuts_checked": 12,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 5
+      },
+      "da0": -8,
+      "dm0": -5,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3892",
+        "13n_3896"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "inside_size": 5
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3939",
+        "13n_3898"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3941",
+        "13n_3898"
+      ],
+      "found": false,
+      "cuts_checked": 17,
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3939",
+        "13n_3899"
+      ],
+      "found": false,
+      "cuts_checked": 17,
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3941",
+        "13n_3899"
+      ],
+      "found": true,
+      "cuts_checked": 10,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3924",
+        "13n_3901"
+      ],
+      "found": false,
+      "cuts_checked": 17,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3925",
+        "13n_3901"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3916",
+        "13n_3931"
+      ],
+      "found": false,
+      "cuts_checked": 17,
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3919",
+        "13n_3931"
+      ],
+      "found": true,
+      "cuts_checked": 8,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -20,
+      "dm0": -14,
+      "dg3": 1,
+      "dg4": 0
+    },
+    {
+      "pair": [
+        "13n_3920",
+        "13n_3928"
+      ],
+      "found": true,
+      "cuts_checked": 14,
+      "hit": {
+        "perm": "R_z (180\u00b0 in-plane)",
+        "type": "NEGATIVE",
+        "dirs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "inside_size": 6
+      },
+      "da0": -12,
+      "dm0": -1,
+      "dg3": 1,
+      "dg4": 0
+    }
+  ]
+}
