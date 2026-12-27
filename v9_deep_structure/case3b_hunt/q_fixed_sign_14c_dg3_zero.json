@@ -1,0 +1,64 @@
+{
+  "n_knots_14c": 27436,
+  "checked_dg3_zero": 4080,
+  "nonzero_D": 471,
+  "aligned_direct": 3792,
+  "aligned_mirror": 288,
+  "not_delta_invariant": 0,
+  "summed_D_mult_t_plus_1": {
+    "4": 447,
+    "6": 24
+  },
+  "Q_all_even": 471,
+  "Q_palindromic": 471,
+  "Q_fixed_sign": 471,
+  "Q_sign_change_count": 0,
+  "Q_sign_change_sample": [],
+  "Q_distinct_count": 5,
+  "Q_top_15": [
+    {
+      "Q": [
+        2
+      ],
+      "count": 376
+    },
+    {
+      "Q": [
+        2,
+        2,
+        2
+      ],
+      "count": 52
+    },
+    {
+      "Q": [
+        2,
+        4,
+        2
+      ],
+      "count": 24
+    },
+    {
+      "Q": [
+        2,
+        0,
+        2
+      ],
+      "count": 17
+    },
+    {
+      "Q": [
+        4
+      ],
+      "count": 2
+    }
+  ],
+  "per_delta_slice_total": 942,
+  "per_delta_slice_mult_t_plus_1": {
+    "4": 894,
+    "6": 48
+  },
+  "per_delta_slice_Q_fixed_sign": 942,
+  "per_delta_slice_sign_change_sample": [],
+  "elapsed_s": 242.8
+}

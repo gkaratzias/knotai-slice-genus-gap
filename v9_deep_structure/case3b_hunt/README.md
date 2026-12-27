@@ -72,10 +72,22 @@ Across all `760` unique chirality-aligned pairs (`1,568` total active $\delta$-s
 
 Data: `deep_760_structure.json`.
 
+## Fixed-Sign `Q(t)` Check on `14c` `Δg3 = 0` (`check_Q_fixed_sign_14c.py`, exit code `0`)
+Across all `4,080` matching-volume/Alexander/rank/genus `14c` non-alternating knot pairs (`471` with `D(t) != 0`, `942` active $\delta$-slices; `not_delta_invariant = 0`):
+- `summed D(t) mult(t+1)`: `{4: 447, 6: 24}`
+- `Q(t)` all even: **`471 / 471`**, palindromic: **`471 / 471`**, **fixed sign: `471 / 471`** (`5` distinct forms: `[2]`×376, `[2,2,2]`×52, `[2,4,2]`×24, `[2,0,2]`×17, `[4]`×2)
+- Per-$\delta$-slice (`942` slices): `mult(t+1) = {4: 894, 6: 48}`, **`Q_d(t)` fixed sign: `942 / 942`**
+
+Combined fixed-sign `Q(t)` observation (note: `760` set not yet deduplicated by isometry against `541` + `471`, and `471` set is not constructively verified as Conway mutants):
+- `541 / 541` (`≤14c` `Δg3 > 0` verified Conway mutants, `algebraic_factor_hunt.json`)
+- `471 / 471` (`14c` `Δg3 = 0`, `q_fixed_sign_14c_dg3_zero.json`)
+- `760 / 760` (`D`-tangle / `V–D` / control hunt up to `26c`, `deep_760_structure.json`)
+
 ## Reproduction
 ```bash
 python -u v9_deep_structure/case3b_hunt/verify_hits_local.py
 python -u v9_deep_structure/case3b_hunt/reproduce_5_h_slope_examples.py
 python -u v9_deep_structure/case3b_hunt/slopes_local.py
 python -u v9_deep_structure/case3b_hunt/analyze_760_deep.py
+python -u v9_deep_structure/case3b_hunt/check_Q_fixed_sign_14c.py
 ```
