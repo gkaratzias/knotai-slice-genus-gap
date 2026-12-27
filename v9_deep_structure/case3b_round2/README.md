@@ -6,9 +6,10 @@ Numerical evidence only. No proof. Needs ../lemma_d_hunt/.
    The {0: 34, 2: 48} in proof_blueprint.md come from not normalizing mirrors.
 2. falsify_sum.py -> mixed_sign_Q_composite.json: fixed sign of Q fails for mutation-equivalent COMPOSITE knots
    (two mutations): Q = [2,4,2,-4,-4,-4,2,4,2]. Checked by direct HFK of the connected sums.
-3. falsify_single.py, verify_mixed_slice.py -> mixed_slice_single_mutation.json: one mutation, 29-crossing diagrams,
-   hyperbolic, non-isometric; delta=2 slice has Q_d = [-1,1,-4,1,-1]. Per-slice fixed sign is false.
-   Total Q keeps one sign there.
+3. falsify_single.py, verify_mixed_slice.py -> mixed_slice_single_mutation.json: one mutation, 29-crossing diagrams.
+   CORRECTION: the delta=2 slice is NOT a sign counterexample. [-1,1,-4,1,-1] is D/((t-1)^2 (t+1)^6);
+   the quotient by (t+1)^4 is [-1,-1,-3,-6,-3,-1,-1], of one sign. Fixed sign per slice and in total
+   remains open for a single mutation. (The json file name is historical.)
 4. pure3b_general.py -> pure3b_general.json: V x D pairs whose only parallel slopes are H-class:
    1114 tangle pairs, 3342 mutant pairs, D = 0 (bigraded) in all. About 1/3 of a sample are distinct knots.
    Conjecture (unproven): parallel H-class curves do not contribute to the difference.

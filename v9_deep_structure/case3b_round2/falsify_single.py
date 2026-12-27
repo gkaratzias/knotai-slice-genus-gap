@@ -12,13 +12,14 @@ def div(c,r):
 def analyse(d):
     d={k:v for k,v in d.items() if v}
     if not d: return None
-    c=[d.get(a,0) for a in range(min(d),max(d)+1)]; k=0
-    while len(c)>1:
-        q,rem=div(c,-1)
+    c=[d.get(a,0) for a in range(min(d),max(d)+1)]; k=0; m=c
+    while len(m)>1:
+        q,rem=div(m,-1)
         if rem: break
-        c=q;k+=1
+        m=q;k+=1
     if k<4: return k,None
-    for r in (1,1): c,rem=div(c,r); assert rem==0
+    # Q is D/((t-1)^2 (t+1)^4): divide by exactly (t+1)^4, never by the higher powers
+    for r in (1,1,-1,-1,-1,-1): c,rem=div(c,r); assert rem==0
     return k,c
 def big(rng):
     while True:
