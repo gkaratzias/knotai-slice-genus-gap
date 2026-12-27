@@ -38,15 +38,27 @@ All 5 explicit `V–D` examples reported from Claude's slope classification were
 | 4 | `R_y` | `(V, D)` | `[19, 19]` | `['D', 'H']` | `(t+1)^4 (t-1)^2 · [2, 2, 4, 2, 4, 2, 2]` |
 | 5 | `R_y` | `(V, D)` | `[20, 20]` | `['D', 'H']` | `(t+1)^4 (t-1)^2 · [4, 4, 4, 4, 4]` |
 
-Data: `verified_5_h_slope_examples.json`.
+Data: `verified_5_h_slope_examples.json`, `slopes_5_examples.json`.
+
+## Local Rational-Closure HFK Rank Probe (`slopes_local.py`, exit code `0`)
+Using `numerator_glue(T, rational_tangle(p, q))`, all 10 tangles in the 5 examples show strong `rk(HFK-hat)` minima at `0/1` (`H`) consistent with Claude's reported shared `H` slope:
+- `Ex#1`: `t1` `0/1: 9, -1/1: 9` (vs `1/1: 27, 2/1: 45`); `t2` `0/1: 27` (vs `2/1: 63, 1/2: 99, -1/2: 189`)
+- `Ex#2`: `t1` `0/1: 5` (vs `1/1: 15, -1/1: 21`); `t2` `0/1: 9` (vs `1/2: 43, -2/1: 81, 2/1: 99, -1/2: 117`)
+- `Ex#3`: `t1` `0/1: 9` (vs `-1/1: 43, 1/1: 45`); `t2` `0/1: 9` (vs `2/1: 25, 1/2: 27, -2/1: 27, -1/2: 45`)
+- `Ex#4`: `t1` `0/1: 9, 1/1: 9` (vs `-1/1: 27, -2/1: 45`); `t2` `0/1: 9` (vs `1/2: 43, -2/1: 81, 2/1: 99, -1/2: 117`)
+- `Ex#5`: `t1` `0/1: 9` (vs `-1/1: 27, 1/1: 45`); `t2` `0/1: 27` (vs `2/1: 63, 1/2: 99, -1/2: 189`)
+
+Raw crossing buckets across all `760` unique pairs in `mutant_hits.jsonl`:
+- `<=14`: `10`, `15-19`: `194`, `>=20`: `556` (raw diagram crossings, not minimal crossing number).
 
 ## What This Does NOT Prove / Still Open
-1. **Local slope measurement not yet re-run on all `250` `V–D` pairs:** The shared-slope labels in the table above are taken from Claude's output; we have not yet independently re-computed `vd_slopes.json` or `pure3b.json` across all `250` pairs (nor received Claude's `case3b_hunt.zip`).
-2. **Not deduplicated against earlier sets:** The smallest `V–D` hits have `13` simplified crossings (e.g., `B3[-1, 2, 1, -2, -2, 1] | B3[2, -1, -1, -1, 2, 2]`), so do **not** add these `760` pairs onto the earlier `541 + 11` count until deduplicated.
+1. **No exact `PQM.m` immersed-curve decomposition yet:** `slopes_local.py` provides consistent rational-closure `rk(HFK-hat)` profiles (minima at `0/1`), not exact fitted peculiar-module weights across all `250` `V–D` pairs.
+2. **Not deduplicated by isometry against earlier sets:** Although `750/760` pairs have raw crossing count `>=15`, minimal crossing number could be lower; do **not** add these `760` pairs onto `541 + 11` until deduplicated by knot identity.
 3. **Empirical evidence only:** This rules out no theoretical possibility by itself; the proof of `(t+1)^4 | D(t)` remains open.
 
 ## Reproduction
 ```bash
 python -u v9_deep_structure/case3b_hunt/verify_hits_local.py
 python -u v9_deep_structure/case3b_hunt/reproduce_5_h_slope_examples.py
+python -u v9_deep_structure/case3b_hunt/slopes_local.py
 ```

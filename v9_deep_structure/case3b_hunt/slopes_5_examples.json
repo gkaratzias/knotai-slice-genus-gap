@@ -1,0 +1,696 @@
+{
+  "probes": [
+    "0/1",
+    "1/0",
+    "1/1",
+    "-1/1",
+    "1/2",
+    "-1/2",
+    "2/1",
+    "-2/1",
+    "1/3",
+    "-1/3"
+  ],
+  "examples": [
+    {
+      "id": 1,
+      "t1_desc": "pretzel_tangle(-3, 3, -2)",
+      "t2_desc": "make_d_pool(random.Random(500))['B3P[-1, 2, -1, 2]']",
+      "reported_shared_slopes": [
+        "D",
+        "H"
+      ],
+      "t1_matching": "V",
+      "t2_matching": "D",
+      "t1_closures": [
+        {
+          "slope": "0/1",
+          "components": 1,
+          "rk_hfk": 9,
+          "crossings": 8
+        },
+        {
+          "slope": "1/0",
+          "components": -1,
+          "rk_hfk": null,
+          "crossings": -1
+        },
+        {
+          "slope": "1/1",
+          "components": 1,
+          "rk_hfk": 27,
+          "crossings": 9
+        },
+        {
+          "slope": "-1/1",
+          "components": 1,
+          "rk_hfk": 9,
+          "crossings": 8
+        },
+        {
+          "slope": "1/2",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 10
+        },
+        {
+          "slope": "-1/2",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 11
+        },
+        {
+          "slope": "2/1",
+          "components": 1,
+          "rk_hfk": 45,
+          "crossings": 10
+        },
+        {
+          "slope": "-2/1",
+          "components": 1,
+          "rk_hfk": 27,
+          "crossings": 8
+        },
+        {
+          "slope": "1/3",
+          "components": 1,
+          "rk_hfk": 25,
+          "crossings": 11
+        },
+        {
+          "slope": "-1/3",
+          "components": 1,
+          "rk_hfk": 45,
+          "crossings": 9
+        }
+      ],
+      "t2_closures": [
+        {
+          "slope": "0/1",
+          "components": 1,
+          "rk_hfk": 27,
+          "crossings": 10
+        },
+        {
+          "slope": "1/0",
+          "components": -1,
+          "rk_hfk": null,
+          "crossings": -1
+        },
+        {
+          "slope": "1/1",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 11
+        },
+        {
+          "slope": "-1/1",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 11
+        },
+        {
+          "slope": "1/2",
+          "components": 1,
+          "rk_hfk": 99,
+          "crossings": 12
+        },
+        {
+          "slope": "-1/2",
+          "components": 1,
+          "rk_hfk": 189,
+          "crossings": 13
+        },
+        {
+          "slope": "2/1",
+          "components": 1,
+          "rk_hfk": 63,
+          "crossings": 10
+        },
+        {
+          "slope": "-2/1",
+          "components": 1,
+          "rk_hfk": 117,
+          "crossings": 12
+        },
+        {
+          "slope": "1/3",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 13
+        },
+        {
+          "slope": "-1/3",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 14
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "t1_desc": "pretzel_tangle(-2, 3, 3)",
+      "t2_desc": "make_d_pool(random.Random(500))['B3P[-2, -2, -1, -2]']",
+      "reported_shared_slopes": [
+        "D",
+        "H"
+      ],
+      "t1_matching": "V",
+      "t2_matching": "D",
+      "t1_closures": [
+        {
+          "slope": "0/1",
+          "components": 1,
+          "rk_hfk": 5,
+          "crossings": 8
+        },
+        {
+          "slope": "1/0",
+          "components": -1,
+          "rk_hfk": null,
+          "crossings": -1
+        },
+        {
+          "slope": "1/1",
+          "components": 1,
+          "rk_hfk": 15,
+          "crossings": 8
+        },
+        {
+          "slope": "-1/1",
+          "components": 1,
+          "rk_hfk": 21,
+          "crossings": 8
+        },
+        {
+          "slope": "1/2",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 10
+        },
+        {
+          "slope": "-1/2",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 11
+        },
+        {
+          "slope": "2/1",
+          "components": 1,
+          "rk_hfk": 33,
+          "crossings": 9
+        },
+        {
+          "slope": "-2/1",
+          "components": 1,
+          "rk_hfk": 39,
+          "crossings": 9
+        },
+        {
+          "slope": "1/3",
+          "components": 1,
+          "rk_hfk": 29,
+          "crossings": 11
+        },
+        {
+          "slope": "-1/3",
+          "components": 1,
+          "rk_hfk": 57,
+          "crossings": 10
+        }
+      ],
+      "t2_closures": [
+        {
+          "slope": "0/1",
+          "components": 1,
+          "rk_hfk": 9,
+          "crossings": 11
+        },
+        {
+          "slope": "1/0",
+          "components": -1,
+          "rk_hfk": null,
+          "crossings": -1
+        },
+        {
+          "slope": "1/1",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 13
+        },
+        {
+          "slope": "-1/1",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 13
+        },
+        {
+          "slope": "1/2",
+          "components": 1,
+          "rk_hfk": 43,
+          "crossings": 13
+        },
+        {
+          "slope": "-1/2",
+          "components": 1,
+          "rk_hfk": 117,
+          "crossings": 13
+        },
+        {
+          "slope": "2/1",
+          "components": 1,
+          "rk_hfk": 99,
+          "crossings": 13
+        },
+        {
+          "slope": "-2/1",
+          "components": 1,
+          "rk_hfk": 81,
+          "crossings": 11
+        },
+        {
+          "slope": "1/3",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 15
+        },
+        {
+          "slope": "-1/3",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 16
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "t1_desc": "vsum(pretzel_tangle(-3, -5, 3), vtwist(1))",
+      "t2_desc": "make_d_pool(random.Random(500))['(P(3,-3)+P(-2,1))*v-1']",
+      "reported_shared_slopes": [
+        "H",
+        "V"
+      ],
+      "t1_matching": "V",
+      "t2_matching": "D",
+      "t1_closures": [
+        {
+          "slope": "0/1",
+          "components": 1,
+          "rk_hfk": 9,
+          "crossings": 11
+        },
+        {
+          "slope": "1/0",
+          "components": -1,
+          "rk_hfk": null,
+          "crossings": -1
+        },
+        {
+          "slope": "1/1",
+          "components": 1,
+          "rk_hfk": 45,
+          "crossings": 11
+        },
+        {
+          "slope": "-1/1",
+          "components": 1,
+          "rk_hfk": 43,
+          "crossings": 13
+        },
+        {
+          "slope": "1/2",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 14
+        },
+        {
+          "slope": "-1/2",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 15
+        },
+        {
+          "slope": "2/1",
+          "components": 1,
+          "rk_hfk": 81,
+          "crossings": 12
+        },
+        {
+          "slope": "-2/1",
+          "components": 1,
+          "rk_hfk": 79,
+          "crossings": 14
+        },
+        {
+          "slope": "1/3",
+          "components": 1,
+          "rk_hfk": 57,
+          "crossings": 15
+        },
+        {
+          "slope": "-1/3",
+          "components": 1,
+          "rk_hfk": 115,
+          "crossings": 15
+        }
+      ],
+      "t2_closures": [
+        {
+          "slope": "0/1",
+          "components": 1,
+          "rk_hfk": 9,
+          "crossings": 8
+        },
+        {
+          "slope": "1/0",
+          "components": -1,
+          "rk_hfk": null,
+          "crossings": -1
+        },
+        {
+          "slope": "1/1",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 11
+        },
+        {
+          "slope": "-1/1",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 11
+        },
+        {
+          "slope": "1/2",
+          "components": 1,
+          "rk_hfk": 27,
+          "crossings": 9
+        },
+        {
+          "slope": "-1/2",
+          "components": 1,
+          "rk_hfk": 45,
+          "crossings": 9
+        },
+        {
+          "slope": "2/1",
+          "components": 1,
+          "rk_hfk": 25,
+          "crossings": 11
+        },
+        {
+          "slope": "-2/1",
+          "components": 1,
+          "rk_hfk": 27,
+          "crossings": 8
+        },
+        {
+          "slope": "1/3",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 13
+        },
+        {
+          "slope": "-1/3",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 14
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "t1_desc": "pretzel_tangle(-3, 3, 2)",
+      "t2_desc": "make_d_pool(random.Random(501))['B3P[2, 1, 2, 1]']",
+      "reported_shared_slopes": [
+        "D",
+        "H"
+      ],
+      "t1_matching": "V",
+      "t2_matching": "D",
+      "t1_closures": [
+        {
+          "slope": "0/1",
+          "components": 1,
+          "rk_hfk": 9,
+          "crossings": 8
+        },
+        {
+          "slope": "1/0",
+          "components": -1,
+          "rk_hfk": null,
+          "crossings": -1
+        },
+        {
+          "slope": "1/1",
+          "components": 1,
+          "rk_hfk": 9,
+          "crossings": 8
+        },
+        {
+          "slope": "-1/1",
+          "components": 1,
+          "rk_hfk": 27,
+          "crossings": 8
+        },
+        {
+          "slope": "1/2",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 10
+        },
+        {
+          "slope": "-1/2",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 11
+        },
+        {
+          "slope": "2/1",
+          "components": 1,
+          "rk_hfk": 27,
+          "crossings": 9
+        },
+        {
+          "slope": "-2/1",
+          "components": 1,
+          "rk_hfk": 45,
+          "crossings": 9
+        },
+        {
+          "slope": "1/3",
+          "components": 1,
+          "rk_hfk": 45,
+          "crossings": 11
+        },
+        {
+          "slope": "-1/3",
+          "components": 1,
+          "rk_hfk": 63,
+          "crossings": 10
+        }
+      ],
+      "t2_closures": [
+        {
+          "slope": "0/1",
+          "components": 1,
+          "rk_hfk": 9,
+          "crossings": 11
+        },
+        {
+          "slope": "1/0",
+          "components": -1,
+          "rk_hfk": null,
+          "crossings": -1
+        },
+        {
+          "slope": "1/1",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 13
+        },
+        {
+          "slope": "-1/1",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 13
+        },
+        {
+          "slope": "1/2",
+          "components": 1,
+          "rk_hfk": 43,
+          "crossings": 13
+        },
+        {
+          "slope": "-1/2",
+          "components": 1,
+          "rk_hfk": 117,
+          "crossings": 13
+        },
+        {
+          "slope": "2/1",
+          "components": 1,
+          "rk_hfk": 99,
+          "crossings": 12
+        },
+        {
+          "slope": "-2/1",
+          "components": 1,
+          "rk_hfk": 81,
+          "crossings": 12
+        },
+        {
+          "slope": "1/3",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 15
+        },
+        {
+          "slope": "-1/3",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 16
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "t1_desc": "hsum(b3_tangle([1, -2, 1, 1], close_strand=2), pretzel_tangle(-4, -3))",
+      "t2_desc": "make_d_pool(random.Random(500))['B3P[-1, 2, -1, 2]']",
+      "reported_shared_slopes": [
+        "D",
+        "H"
+      ],
+      "t1_matching": "V",
+      "t2_matching": "D",
+      "t1_closures": [
+        {
+          "slope": "0/1",
+          "components": 1,
+          "rk_hfk": 9,
+          "crossings": 10
+        },
+        {
+          "slope": "1/0",
+          "components": -1,
+          "rk_hfk": null,
+          "crossings": -1
+        },
+        {
+          "slope": "1/1",
+          "components": 1,
+          "rk_hfk": 45,
+          "crossings": 10
+        },
+        {
+          "slope": "-1/1",
+          "components": 1,
+          "rk_hfk": 27,
+          "crossings": 10
+        },
+        {
+          "slope": "1/2",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 13
+        },
+        {
+          "slope": "-1/2",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 14
+        },
+        {
+          "slope": "2/1",
+          "components": 1,
+          "rk_hfk": 81,
+          "crossings": 11
+        },
+        {
+          "slope": "-2/1",
+          "components": 1,
+          "rk_hfk": 63,
+          "crossings": 11
+        },
+        {
+          "slope": "1/3",
+          "components": 1,
+          "rk_hfk": 41,
+          "crossings": 13
+        },
+        {
+          "slope": "-1/3",
+          "components": 1,
+          "rk_hfk": 99,
+          "crossings": 12
+        }
+      ],
+      "t2_closures": [
+        {
+          "slope": "0/1",
+          "components": 1,
+          "rk_hfk": 27,
+          "crossings": 10
+        },
+        {
+          "slope": "1/0",
+          "components": -1,
+          "rk_hfk": null,
+          "crossings": -1
+        },
+        {
+          "slope": "1/1",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 11
+        },
+        {
+          "slope": "-1/1",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 11
+        },
+        {
+          "slope": "1/2",
+          "components": 1,
+          "rk_hfk": 99,
+          "crossings": 12
+        },
+        {
+          "slope": "-1/2",
+          "components": 1,
+          "rk_hfk": 189,
+          "crossings": 13
+        },
+        {
+          "slope": "2/1",
+          "components": 1,
+          "rk_hfk": 63,
+          "crossings": 10
+        },
+        {
+          "slope": "-2/1",
+          "components": 1,
+          "rk_hfk": 117,
+          "crossings": 12
+        },
+        {
+          "slope": "1/3",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 13
+        },
+        {
+          "slope": "-1/3",
+          "components": 2,
+          "rk_hfk": null,
+          "crossings": 14
+        }
+      ]
+    }
+  ],
+  "raw_crossing_buckets_760": {
+    "15-19": 194,
+    "<=14": 10,
+    ">=20": 556
+  }
+}
