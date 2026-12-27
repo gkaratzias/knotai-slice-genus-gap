@@ -56,9 +56,26 @@ Raw crossing buckets across all `760` unique pairs in `mutant_hits.jsonl`:
 2. **Not deduplicated by isometry against earlier sets:** Although `750/760` pairs have raw crossing count `>=15`, minimal crossing number could be lower; do **not** add these `760` pairs onto `541 + 11` until deduplicated by knot identity.
 3. **Empirical evidence only:** This rules out no theoretical possibility by itself; the proof of `(t+1)^4 | D(t)` remains open.
 
+## Deep 2-Variable `Delta P(t, d)` & Quotient `Q(t)` Analysis (`analyze_760_deep.py`, exit code `0`)
+Across all `760` unique chirality-aligned pairs (`1,568` total active $\delta$-slices):
+- `(d + 1) | Delta P(t, d)`: **`760 / 760`** (expected from equal Alexander polynomial)
+- Active $\delta$-slices per pair: **`{2: 712, 3: 48}`** (`712/760` are two identical adjacent slices; `48/760` have **3 active $\delta$-slices**, thickness $\ge 2$)
+- Per-$\delta$-slice `(t+1)`-multiplicity (across all **`1,568`** individual slices!): **`{4: 1484, 6: 84}`** (**`0`** slices below `4`)
+- Summed `D(t)` `(t+1)`-multiplicity: **`{4: 742, 6: 18}`** (**`0`** pairs below `4`)
+- `|Delta g3|` distribution: **`{0: 466, 1: 182, 2: 106, 3: 6}`**
+- `min(simp_crossings) <= 14`: **`40 / 760`** (`720 / 760` have simplified crossing count `>= 15`)
+- **Quotient `Q(t) = D(t) / ((t - 1)^2 (t + 1)^4)` (`98` distinct polynomials):**
+  - all even: **`760 / 760`**
+  - palindromic: **`760 / 760`**
+  - **fixed sign (all `>= 0` or all `<= 0`): `760 / 760`** (`0` sign-changing quotients!)
+  - Top quotients: `[2, 2, 4, 2, 2]` (`80`), `[2, 0, 2]` (`68`), `[2]` (`48`), `[2, 2, 2]` (`48`), `[2, 0, 4, 0, 2]` (`42`).
+
+Data: `deep_760_structure.json`.
+
 ## Reproduction
 ```bash
 python -u v9_deep_structure/case3b_hunt/verify_hits_local.py
 python -u v9_deep_structure/case3b_hunt/reproduce_5_h_slope_examples.py
 python -u v9_deep_structure/case3b_hunt/slopes_local.py
+python -u v9_deep_structure/case3b_hunt/analyze_760_deep.py
 ```
