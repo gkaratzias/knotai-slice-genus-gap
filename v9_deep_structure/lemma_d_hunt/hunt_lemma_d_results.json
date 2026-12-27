@@ -1,0 +1,42 @@
+{
+  "elapsed_s": 59.0,
+  "checked_mutations": 4827,
+  "checked_by_matching_pair": {
+    "DH": 1446,
+    "DV": 2193,
+    "HV": 1188
+  },
+  "nonzero_D": 30,
+  "bad_zibrowius_delta": 0,
+  "bad_alex": 0,
+  "mult_t_plus_1_dist": {
+    "4": 30
+  },
+  "mult_by_matching_pair": {
+    "DV": {
+      "4": 2
+    },
+    "HV": {
+      "4": 28
+    }
+  },
+  "mult_by_mut": {
+    "R_y": {
+      "4": 15
+    },
+    "R_z": {
+      "4": 15
+    }
+  },
+  "th_dist_on_nonzero": {
+    "1": 30
+  },
+  "th_mult_on_nonzero": {
+    "1": {
+      "4": 30
+    }
+  },
+  "counterexamples_count": 0,
+  "counterexamples": [],
+  "sample_th_ge_2_nonzero": []
+}

@@ -1,0 +1,12 @@
+{
+  "elapsed_s": 10.5,
+  "pool_size": 247,
+  "checked": 310,
+  "hits_count": 0,
+  "bad_zib": 0,
+  "mult_dist": {},
+  "th_dist": {},
+  "counterexamples_count": 0,
+  "counterexamples": [],
+  "hits": []
+}

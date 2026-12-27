@@ -1,0 +1,807 @@
+{
+  "elapsed_s": 253.9,
+  "table_13c_14c_2var": {
+    "checked": 139,
+    "th_dist": {
+      "1": 139
+    },
+    "div_stats": {
+      "1pd=True|tp1_2=False|tp1_4=False|m=4": 10,
+      "1pd=True|tp1_2=True|tp1_4=False|m=4": 4,
+      "1pd=True|tp1_2=True|tp1_4=True|m=4": 108,
+      "1pd=True|tp1_2=True|tp1_4=True|m=6": 17
+    },
+    "th2_examples": [],
+    "counterexamples": []
+  },
+  "checked_mutations": 5352,
+  "checked_by_matching_pair": {
+    "DH": 1766,
+    "DV": 1849,
+    "HV": 1737
+  },
+  "nonzero_D": 200,
+  "nonzero_by_matching_pair": {
+    "DH": 16,
+    "DV": 14,
+    "HV": 170
+  },
+  "bad_zibrowius_delta": 0,
+  "bad_alex": 0,
+  "mult_t_plus_1_dist": {
+    "4": 200
+  },
+  "mult_by_matching_pair": {
+    "DH": {
+      "4": 16
+    },
+    "DV": {
+      "4": 14
+    },
+    "HV": {
+      "4": 170
+    }
+  },
+  "mult_by_mut": {
+    "R_x": {
+      "4": 34
+    },
+    "R_y": {
+      "4": 70
+    },
+    "R_z": {
+      "4": 96
+    }
+  },
+  "th_dist_on_nonzero": {
+    "1": 192,
+    "2": 8
+  },
+  "th_mult_on_nonzero": {
+    "1": {
+      "4": 192
+    },
+    "2": {
+      "4": 8
+    }
+  },
+  "div_2var_stats": {
+    "1pd=True|tp1_2=True|tp1_4=True": 200
+  },
+  "counterexamples_count": 0,
+  "counterexamples": [],
+  "interesting_samples": [
+    {
+      "t1": "P(-3,3)*P(3,-2)",
+      "t2": "P(2,-3)r",
+      "m1": "V",
+      "m2": "H",
+      "pair": "HV",
+      "mut": "R_z",
+      "cr": 16,
+      "range": [
+        -3,
+        3
+      ],
+      "vec": [
+        2,
+        4,
+        -2,
+        -8,
+        -2,
+        4,
+        2
+      ],
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "div_2var_1pd": true,
+      "div_2var_tp1_2": true,
+      "div_2var_tp1_4": true,
+      "factor_2var": "(d + 1)*(t - 1)**2*(t + 1)**4",
+      "th": 2,
+      "zib_raw": true,
+      "zib_mir": true,
+      "same_alex": true,
+      "total_rank": 73
+    },
+    {
+      "t1": "P(-3,3)*P(3,-2)",
+      "t2": "P(2,-3)r",
+      "m1": "V",
+      "m2": "H",
+      "pair": "HV",
+      "mut": "R_x",
+      "cr": 16,
+      "range": [
+        -3,
+        3
+      ],
+      "vec": [
+        2,
+        4,
+        -2,
+        -8,
+        -2,
+        4,
+        2
+      ],
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "div_2var_1pd": true,
+      "div_2var_tp1_2": true,
+      "div_2var_tp1_4": true,
+      "factor_2var": "(d + 1)*(t - 1)**2*(t + 1)**4",
+      "th": 2,
+      "zib_raw": true,
+      "zib_mir": true,
+      "same_alex": true,
+      "total_rank": 73
+    },
+    {
+      "t1": "P(2,-5)*P(3,-3)",
+      "t2": "P(2,-3)r",
+      "m1": "V",
+      "m2": "H",
+      "pair": "HV",
+      "mut": "R_z",
+      "cr": 18,
+      "range": [
+        -5,
+        5
+      ],
+      "vec": [
+        4,
+        10,
+        6,
+        -4,
+        -10,
+        -12,
+        -10,
+        -4,
+        6,
+        10,
+        4
+      ],
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "div_2var_1pd": true,
+      "div_2var_tp1_2": true,
+      "div_2var_tp1_4": true,
+      "factor_2var": "(d + 1)*(t - 1)**2*(t + 1)**4*(t**2 + t + 1)*(d*t**2 + d + t**2 - t + 1)",
+      "th": 2,
+      "zib_raw": true,
+      "zib_mir": false,
+      "same_alex": true,
+      "total_rank": 123
+    },
+    {
+      "t1": "P(2,-5)*P(3,-3)",
+      "t2": "P(2,-3)r",
+      "m1": "V",
+      "m2": "H",
+      "pair": "HV",
+      "mut": "R_x",
+      "cr": 18,
+      "range": [
+        -5,
+        5
+      ],
+      "vec": [
+        4,
+        10,
+        6,
+        -4,
+        -10,
+        -12,
+        -10,
+        -4,
+        6,
+        10,
+        4
+      ],
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "div_2var_1pd": true,
+      "div_2var_tp1_2": true,
+      "div_2var_tp1_4": true,
+      "factor_2var": "(d + 1)*(t - 1)**2*(t + 1)**4*(t**2 + t + 1)*(d*t**2 + d + t**2 - t + 1)",
+      "th": 2,
+      "zib_raw": true,
+      "zib_mir": false,
+      "same_alex": true,
+      "total_rank": 123
+    },
+    {
+      "t1": "B3[1, 2, 1, 1]+P",
+      "t2": "B3[2, 1, -2, 2, 2]*T",
+      "m1": "D",
+      "m2": "H",
+      "pair": "DH",
+      "mut": "R_z",
+      "cr": 18,
+      "range": [
+        -5,
+        5
+      ],
+      "vec": [
+        -2,
+        -4,
+        0,
+        4,
+        2,
+        0,
+        2,
+        4,
+        0,
+        -4,
+        -2
+      ],
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "div_2var_1pd": true,
+      "div_2var_tp1_2": true,
+      "div_2var_tp1_4": true,
+      "factor_2var": "-(d + 1)*(t - 1)**2*(t + 1)**4*(t**2 - t + 1)*(t**2 + t + 1)",
+      "th": 1,
+      "zib_raw": true,
+      "zib_mir": false,
+      "same_alex": true,
+      "total_rank": 203
+    },
+    {
+      "t1": "B3[1, 2, 1, 1]+P",
+      "t2": "B3[2, 1, -2, 2, 2]*T",
+      "m1": "D",
+      "m2": "H",
+      "pair": "DH",
+      "mut": "R_x",
+      "cr": 18,
+      "range": [
+        -5,
+        5
+      ],
+      "vec": [
+        -2,
+        -4,
+        0,
+        4,
+        2,
+        0,
+        2,
+        4,
+        0,
+        -4,
+        -2
+      ],
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "div_2var_1pd": true,
+      "div_2var_tp1_2": true,
+      "div_2var_tp1_4": true,
+      "factor_2var": "-(d + 1)*(t - 1)**2*(t + 1)**4*(t**2 - t + 1)*(t**2 + t + 1)",
+      "th": 1,
+      "zib_raw": true,
+      "zib_mir": false,
+      "same_alex": true,
+      "total_rank": 203
+    },
+    {
+      "t1": "B3[1, 2, 1, 1]+P",
+      "t2": "B3[2, 1, -2, 2, 2]*T",
+      "m1": "D",
+      "m2": "H",
+      "pair": "DH",
+      "mut": "R_z",
+      "cr": 18,
+      "range": [
+        -5,
+        5
+      ],
+      "vec": [
+        -2,
+        -4,
+        0,
+        4,
+        2,
+        0,
+        2,
+        4,
+        0,
+        -4,
+        -2
+      ],
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "div_2var_1pd": true,
+      "div_2var_tp1_2": true,
+      "div_2var_tp1_4": true,
+      "factor_2var": "-(d + 1)*(t - 1)**2*(t + 1)**4*(t**2 - t + 1)*(t**2 + t + 1)",
+      "th": 1,
+      "zib_raw": true,
+      "zib_mir": false,
+      "same_alex": true,
+      "total_rank": 203
+    },
+    {
+      "t1": "B3[1, 2, 1, 1]+P",
+      "t2": "B3[2, 1, -2, 2, 2]*T",
+      "m1": "D",
+      "m2": "H",
+      "pair": "DH",
+      "mut": "R_x",
+      "cr": 18,
+      "range": [
+        -5,
+        5
+      ],
+      "vec": [
+        -2,
+        -4,
+        0,
+        4,
+        2,
+        0,
+        2,
+        4,
+        0,
+        -4,
+        -2
+      ],
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "div_2var_1pd": true,
+      "div_2var_tp1_2": true,
+      "div_2var_tp1_4": true,
+      "factor_2var": "-(d + 1)*(t - 1)**2*(t + 1)**4*(t**2 - t + 1)*(t**2 + t + 1)",
+      "th": 1,
+      "zib_raw": true,
+      "zib_mir": false,
+      "same_alex": true,
+      "total_rank": 203
+    },
+    {
+      "t1": "P3(5,-3,3)",
+      "t2": "P3(3,-3,-2)",
+      "m1": "D",
+      "m2": "H",
+      "pair": "DH",
+      "mut": "R_z",
+      "cr": 19,
+      "range": [
+        -4,
+        4
+      ],
+      "vec": [
+        -2,
+        -6,
+        -4,
+        6,
+        12,
+        6,
+        -4,
+        -6,
+        -2
+      ],
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "div_2var_1pd": true,
+      "div_2var_tp1_2": true,
+      "div_2var_tp1_4": true,
+      "factor_2var": "-(d + 1)*(t - 1)**2*(t + 1)**4*(t**2 + t + 1)",
+      "th": 1,
+      "zib_raw": true,
+      "zib_mir": false,
+      "same_alex": true,
+      "total_rank": 563
+    },
+    {
+      "t1": "P3(5,-3,3)",
+      "t2": "P3(3,-3,-2)",
+      "m1": "D",
+      "m2": "H",
+      "pair": "DH",
+      "mut": "R_x",
+      "cr": 19,
+      "range": [
+        -4,
+        4
+      ],
+      "vec": [
+        -2,
+        -6,
+        -4,
+        6,
+        12,
+        6,
+        -4,
+        -6,
+        -2
+      ],
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "div_2var_1pd": true,
+      "div_2var_tp1_2": true,
+      "div_2var_tp1_4": true,
+      "factor_2var": "-(d + 1)*(t - 1)**2*(t + 1)**4*(t**2 + t + 1)",
+      "th": 1,
+      "zib_raw": true,
+      "zib_mir": false,
+      "same_alex": true,
+      "total_rank": 563
+    },
+    {
+      "t1": "B3[-1, -1, -1, -1, 1, 2]+P",
+      "t2": "P3(3,-3,-2)",
+      "m1": "D",
+      "m2": "H",
+      "pair": "DH",
+      "mut": "R_z",
+      "cr": 20,
+      "range": [
+        -6,
+        6
+      ],
+      "vec": [
+        2,
+        8,
+        14,
+        12,
+        -2,
+        -20,
+        -28,
+        -20,
+        -2,
+        12,
+        14,
+        8,
+        2
+      ],
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "div_2var_1pd": true,
+      "div_2var_tp1_2": true,
+      "div_2var_tp1_4": true,
+      "factor_2var": "(d + 1)*(t - 1)**2*(t + 1)**4*(t**2 + 1)*(t**2 + t + 1)**2",
+      "th": 1,
+      "zib_raw": true,
+      "zib_mir": false,
+      "same_alex": true,
+      "total_rank": 489
+    },
+    {
+      "t1": "B3[-1, -1, -1, -1, 1, 2]+P",
+      "t2": "P3(3,-3,-2)",
+      "m1": "D",
+      "m2": "H",
+      "pair": "DH",
+      "mut": "R_x",
+      "cr": 20,
+      "range": [
+        -6,
+        6
+      ],
+      "vec": [
+        2,
+        8,
+        14,
+        12,
+        -2,
+        -20,
+        -28,
+        -20,
+        -2,
+        12,
+        14,
+        8,
+        2
+      ],
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "div_2var_1pd": true,
+      "div_2var_tp1_2": true,
+      "div_2var_tp1_4": true,
+      "factor_2var": "(d + 1)*(t - 1)**2*(t + 1)**4*(t**2 + 1)*(t**2 + t + 1)**2",
+      "th": 1,
+      "zib_raw": true,
+      "zib_mir": false,
+      "same_alex": true,
+      "total_rank": 489
+    },
+    {
+      "t1": "P(3,-5)+H(3)",
+      "t2": "P(2,-5)+H(-3)",
+      "m1": "D",
+      "m2": "H",
+      "pair": "DH",
+      "mut": "R_z",
+      "cr": 21,
+      "range": [
+        -5,
+        5
+      ],
+      "vec": [
+        -2,
+        -4,
+        -2,
+        0,
+        4,
+        8,
+        4,
+        0,
+        -2,
+        -4,
+        -2
+      ],
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "div_2var_1pd": true,
+      "div_2var_tp1_2": true,
+      "div_2var_tp1_4": true,
+      "factor_2var": "-(d + 1)*(t - 1)**2*(t + 1)**4*(t**2 + 1)**2",
+      "th": 1,
+      "zib_raw": true,
+      "zib_mir": false,
+      "same_alex": true,
+      "total_rank": 81
+    },
+    {
+      "t1": "P(3,-5)+H(3)",
+      "t2": "P(2,-5)+H(-3)",
+      "m1": "D",
+      "m2": "H",
+      "pair": "DH",
+      "mut": "R_x",
+      "cr": 21,
+      "range": [
+        -5,
+        5
+      ],
+      "vec": [
+        -2,
+        -4,
+        -2,
+        0,
+        4,
+        8,
+        4,
+        0,
+        -2,
+        -4,
+        -2
+      ],
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "div_2var_1pd": true,
+      "div_2var_tp1_2": true,
+      "div_2var_tp1_4": true,
+      "factor_2var": "-(d + 1)*(t - 1)**2*(t + 1)**4*(t**2 + 1)**2",
+      "th": 1,
+      "zib_raw": true,
+      "zib_mir": false,
+      "same_alex": true,
+      "total_rank": 81
+    },
+    {
+      "t1": "P3(3,3,-3)",
+      "t2": "B3[-1, 2, -1, -2, -2]*T",
+      "m1": "D",
+      "m2": "V",
+      "pair": "DV",
+      "mut": "R_z",
+      "cr": 17,
+      "range": [
+        -5,
+        5
+      ],
+      "vec": [
+        2,
+        6,
+        6,
+        0,
+        -8,
+        -12,
+        -8,
+        0,
+        6,
+        6,
+        2
+      ],
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "div_2var_1pd": true,
+      "div_2var_tp1_2": true,
+      "div_2var_tp1_4": true,
+      "factor_2var": "(d + 1)*(t - 1)**2*(t + 1)**4*(t**2 + 1)*(t**2 + t + 1)",
+      "th": 1,
+      "zib_raw": true,
+      "zib_mir": false,
+      "same_alex": true,
+      "total_rank": 275
+    },
+    {
+      "t1": "P3(3,3,-3)",
+      "t2": "B3[-1, 2, -1, -2, -2]*T",
+      "m1": "D",
+      "m2": "V",
+      "pair": "DV",
+      "mut": "R_y",
+      "cr": 17,
+      "range": [
+        -5,
+        5
+      ],
+      "vec": [
+        2,
+        6,
+        6,
+        0,
+        -8,
+        -12,
+        -8,
+        0,
+        6,
+        6,
+        2
+      ],
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "div_2var_1pd": true,
+      "div_2var_tp1_2": true,
+      "div_2var_tp1_4": true,
+      "factor_2var": "(d + 1)*(t - 1)**2*(t + 1)**4*(t**2 + 1)*(t**2 + t + 1)",
+      "th": 1,
+      "zib_raw": true,
+      "zib_mir": false,
+      "same_alex": true,
+      "total_rank": 275
+    },
+    {
+      "t1": "B3[1, -2, 1, -2]+P",
+      "t2": "B3[2, -1, -2, -1, 1, -2]+P",
+      "m1": "D",
+      "m2": "V",
+      "pair": "DV",
+      "mut": "R_x",
+      "cr": 18,
+      "range": [
+        -5,
+        5
+      ],
+      "vec": [
+        -2,
+        -6,
+        -6,
+        0,
+        8,
+        12,
+        8,
+        0,
+        -6,
+        -6,
+        -2
+      ],
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "div_2var_1pd": true,
+      "div_2var_tp1_2": true,
+      "div_2var_tp1_4": true,
+      "factor_2var": "-(d + 1)*(t - 1)**2*(t + 1)**4*(t**2 + 1)*(t**2 + t + 1)",
+      "th": 1,
+      "zib_raw": true,
+      "zib_mir": false,
+      "same_alex": true,
+      "total_rank": 129
+    },
+    {
+      "t1": "B3[1, -2, 1, -2]+P",
+      "t2": "B3[2, -1, -2, -1, 1, -2]+P",
+      "m1": "D",
+      "m2": "V",
+      "pair": "DV",
+      "mut": "R_y",
+      "cr": 18,
+      "range": [
+        -5,
+        5
+      ],
+      "vec": [
+        -2,
+        -6,
+        -6,
+        0,
+        8,
+        12,
+        8,
+        0,
+        -6,
+        -6,
+        -2
+      ],
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "div_2var_1pd": true,
+      "div_2var_tp1_2": true,
+      "div_2var_tp1_4": true,
+      "factor_2var": "-(d + 1)*(t - 1)**2*(t + 1)**4*(t**2 + 1)*(t**2 + t + 1)",
+      "th": 1,
+      "zib_raw": true,
+      "zib_mir": false,
+      "same_alex": true,
+      "total_rank": 129
+    },
+    {
+      "t1": "B3[-2, 1, 1, -1, 1]*T",
+      "t2": "P(2,-5)*P(3,-3)",
+      "m1": "H",
+      "m2": "V",
+      "pair": "HV",
+      "mut": "R_z",
+      "cr": 18,
+      "range": [
+        -5,
+        5
+      ],
+      "vec": [
+        4,
+        10,
+        6,
+        -4,
+        -10,
+        -12,
+        -10,
+        -4,
+        6,
+        10,
+        4
+      ],
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "div_2var_1pd": true,
+      "div_2var_tp1_2": true,
+      "div_2var_tp1_4": true,
+      "factor_2var": "(d + 1)*(t - 1)**2*(t + 1)**4*(t**2 + t + 1)*(d*t**2 + d + t**2 - t + 1)",
+      "th": 2,
+      "zib_raw": true,
+      "zib_mir": false,
+      "same_alex": true,
+      "total_rank": 123
+    },
+    {
+      "t1": "B3[-2, 1, 1, -1, 1]*T",
+      "t2": "P(2,-5)*P(3,-3)",
+      "m1": "H",
+      "m2": "V",
+      "pair": "HV",
+      "mut": "R_x",
+      "cr": 18,
+      "range": [
+        -5,
+        5
+      ],
+      "vec": [
+        4,
+        10,
+        6,
+        -4,
+        -10,
+        -12,
+        -10,
+        -4,
+        6,
+        10,
+        4
+      ],
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "div_2var_1pd": true,
+      "div_2var_tp1_2": true,
+      "div_2var_tp1_4": true,
+      "factor_2var": "(d + 1)*(t - 1)**2*(t + 1)**4*(t**2 + t + 1)*(d*t**2 + d + t**2 - t + 1)",
+      "th": 2,
+      "zib_raw": true,
+      "zib_mir": false,
+      "same_alex": true,
+      "total_rank": 123
+    }
+  ]
+}
