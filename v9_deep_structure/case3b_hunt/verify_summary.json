@@ -1,0 +1,235 @@
+{
+  "total_lines": 778,
+  "unique_pairs": 760,
+  "delta_invariance_violations": 0,
+  "mult_mismatches_vs_original": 0,
+  "counts_by_group_and_mult": {
+    "D HD | mult=4": 376,
+    "D HD | mult=6": 10,
+    "D VD | mult=4": 244,
+    "D VD | mult=6": 6,
+    "control DH | mult=4": 16,
+    "control DV | mult=4": 12,
+    "control HV | mult=4": 32,
+    "control VH | mult=4": 62,
+    "control VH | mult=6": 2
+  },
+  "distinct_diff_polys_by_group": {
+    "D HD": 142,
+    "D VD": 101,
+    "control DH": 7,
+    "control DV": 6,
+    "control HV": 16,
+    "control VH": 29
+  },
+  "distinct_t2_names_by_group": {
+    "D HD": 86,
+    "D VD": 57,
+    "control DH": 2,
+    "control DV": 4,
+    "control HV": 4,
+    "control VH": 6
+  },
+  "smallest_10_vd_pairs": [
+    {
+      "raw_crossings": 13,
+      "simplified_crossings_A": 13,
+      "simplified_crossings_B": 13,
+      "kind": "R_y",
+      "mult": 4,
+      "t1_name": "B3[-1, 2, 1, -2, -2, 1]",
+      "t2_name": "B3[2, -1, -1, -1, 2, 2]",
+      "g3_A": 3,
+      "g3_B": 2,
+      "D_of_t": {
+        "-3": 2,
+        "-2": 4,
+        "-1": -2,
+        "0": -8,
+        "1": -2,
+        "2": 4,
+        "3": 2
+      }
+    },
+    {
+      "raw_crossings": 13,
+      "simplified_crossings_A": 13,
+      "simplified_crossings_B": 13,
+      "kind": "R_z",
+      "mult": 4,
+      "t1_name": "B3[-1, 2, 1, -2, -2, 1]",
+      "t2_name": "B3[2, -1, -1, -1, 2, 2]",
+      "g3_A": 3,
+      "g3_B": 2,
+      "D_of_t": {
+        "-3": 2,
+        "-2": 4,
+        "-1": -2,
+        "0": -8,
+        "1": -2,
+        "2": 4,
+        "3": 2
+      }
+    },
+    {
+      "raw_crossings": 13,
+      "simplified_crossings_A": 13,
+      "simplified_crossings_B": 13,
+      "kind": "R_y",
+      "mult": 4,
+      "t1_name": "pretz",
+      "t2_name": "B3[2, 2, -1, -2, -2, 1, -2]*v-1",
+      "g3_A": 3,
+      "g3_B": 2,
+      "D_of_t": {
+        "-3": 2,
+        "-2": 4,
+        "-1": -2,
+        "0": -8,
+        "1": -2,
+        "2": 4,
+        "3": 2
+      }
+    },
+    {
+      "raw_crossings": 13,
+      "simplified_crossings_A": 13,
+      "simplified_crossings_B": 13,
+      "kind": "R_z",
+      "mult": 4,
+      "t1_name": "pretz",
+      "t2_name": "B3[2, 2, -1, -2, -2, 1, -2]*v-1",
+      "g3_A": 3,
+      "g3_B": 2,
+      "D_of_t": {
+        "-3": 2,
+        "-2": 4,
+        "-1": -2,
+        "0": -8,
+        "1": -2,
+        "2": 4,
+        "3": 2
+      }
+    },
+    {
+      "raw_crossings": 13,
+      "simplified_crossings_A": 13,
+      "simplified_crossings_B": 13,
+      "kind": "R_y",
+      "mult": 4,
+      "t1_name": "pretz",
+      "t2_name": "B3[2, -1, 2, -1, 2, 2]",
+      "g3_A": 3,
+      "g3_B": 4,
+      "D_of_t": {
+        "-4": -2,
+        "-3": -4,
+        "-1": 4,
+        "0": 4,
+        "1": 4,
+        "3": -4,
+        "4": -2
+      }
+    },
+    {
+      "raw_crossings": 13,
+      "simplified_crossings_A": 13,
+      "simplified_crossings_B": 13,
+      "kind": "R_z",
+      "mult": 4,
+      "t1_name": "pretz",
+      "t2_name": "B3[2, -1, 2, -1, 2, 2]",
+      "g3_A": 3,
+      "g3_B": 4,
+      "D_of_t": {
+        "-4": -2,
+        "-3": -4,
+        "-1": 4,
+        "0": 4,
+        "1": 4,
+        "3": -4,
+        "4": -2
+      }
+    },
+    {
+      "raw_crossings": 14,
+      "simplified_crossings_A": 14,
+      "simplified_crossings_B": 14,
+      "kind": "R_y",
+      "mult": 4,
+      "t1_name": "pretz3",
+      "t2_name": "B3[2, -1, 2, -1, 2, 2]",
+      "g3_A": 4,
+      "g3_B": 4,
+      "D_of_t": {
+        "-4": -2,
+        "-3": -4,
+        "-1": 4,
+        "0": 4,
+        "1": 4,
+        "3": -4,
+        "4": -2
+      }
+    },
+    {
+      "raw_crossings": 14,
+      "simplified_crossings_A": 14,
+      "simplified_crossings_B": 14,
+      "kind": "R_z",
+      "mult": 4,
+      "t1_name": "pretz3",
+      "t2_name": "B3[2, -1, 2, -1, 2, 2]",
+      "g3_A": 4,
+      "g3_B": 4,
+      "D_of_t": {
+        "-4": -2,
+        "-3": -4,
+        "-1": 4,
+        "0": 4,
+        "1": 4,
+        "3": -4,
+        "4": -2
+      }
+    },
+    {
+      "raw_crossings": 15,
+      "simplified_crossings_A": 13,
+      "simplified_crossings_B": 13,
+      "kind": "R_y",
+      "mult": 4,
+      "t1_name": "pretz",
+      "t2_name": "B3[-1, 2, -1, 2, -1, 2, 2, 1]",
+      "g3_A": 3,
+      "g3_B": 3,
+      "D_of_t": {
+        "-3": -2,
+        "-2": -4,
+        "-1": 2,
+        "0": 8,
+        "1": 2,
+        "2": -4,
+        "3": -2
+      }
+    },
+    {
+      "raw_crossings": 15,
+      "simplified_crossings_A": 13,
+      "simplified_crossings_B": 13,
+      "kind": "R_z",
+      "mult": 4,
+      "t1_name": "pretz",
+      "t2_name": "B3[-1, 2, -1, 2, -1, 2, 2, 1]",
+      "g3_A": 3,
+      "g3_B": 3,
+      "D_of_t": {
+        "-3": -2,
+        "-2": -4,
+        "-1": 2,
+        "0": 8,
+        "1": 2,
+        "2": -4,
+        "3": -2
+      }
+    }
+  ]
+}
