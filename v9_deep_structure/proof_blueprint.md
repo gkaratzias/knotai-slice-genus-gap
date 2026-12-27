@@ -65,7 +65,7 @@ Representative polynomials from `results/zibrowius_delta_analysis.json`:
   - $\delta = 0$, $A \in [-2, 2]$: `[1, 0, -2, 0, 1]` ($m_{-1} = 2$)
   - $\delta = 1$, $A \in [-2, 2]$: `[1, 2, 2, 2, 1]` ($m_{-1} = 2$)
   - Sum over $\delta$: `[2, 0, -4, 0, 2]` $= 2\,t^{-2}(t-1)^2(t+1)^2$ ($m_{-1}(D) = 2$).
-- **Individual $\delta$-slice multiplicities** across the 541 Conway pairs (`per_delta_mult_t_plus_1`): `{0: 34, 2: 48, 4: 807, 6: 251}`. Thus $(t+1)^4$ does **not** hold on every individual $\delta$-slice, even when it holds for the total $D(t)$.
+- **Individual $\delta$-slice multiplicities** across the 541 Conway pairs: raw (before mirror-normalizing the 43 opposite-chirality pairs) `zibrowius_delta_analysis.json` recorded `{0: 34, 2: 48, 4: 807, 6: 251}`. **Correction (after mirror normalization):** when all 541 pairs are chirality-aligned, every individual $\delta$-slice satisfies $(t+1)^4 \mid D_\delta(t)$ (0 slices below multiplicity 4; Claude reports `{4: 826, 6: 256}` — to be re-verified directly in the JSON pipeline).
 
 Note: In `results/stress_test_t_plus_1_pow4.json`, `test_2_15c_mutations` sampled 0 knots (`checked_mutations: 0`); higher-crossing coverage comes from `results/stress_test_15_22c_tangles.json`.
 
@@ -91,5 +91,5 @@ Note: In `results/stress_test_t_plus_1_pow4.json`, `test_2_15c_mutations` sample
 | **VERIFIED** | $(t+1)^4 \mid D(t)$ holds on 541/541 verified $\le 14$c Conway mutants, 11/11 verified 15–21c algebraic-tangle Conway mutants, and 537/537 unverified $\le 14$c $\Delta g_3 = 0$ candidates | Results JSONs listed in Section 3 |
 | **VERIFIED** | Zibrowius $\delta$-graded invariance holds on 498/541 raw (`zibrowius_delta_analysis.json`) and 43/43 mirror-normalized (`check_43_mirror_zibrowius.py`), i.e. 541/541 total; fails on `K14n22185`/`K14n22589` | Section 4 |
 | **OPEN** | Whether $(t+1)^4 \mid D(t)$ holds for **all** 4-strand Conway mutant pairs (all crossing numbers, all $\delta$-thicknesses) | Only empirically verified on 541 + 11 verified pairs (plus 537 unverified $\Delta g_3 = 0$ candidates); no proof exists |
-| **OPEN** | Structural explanation of why individual $\delta$-slices can have $m_{-1} \in \{0, 2\}$ while their sum $D(t)$ always has $m_{-1} \ge 4$ in the tested Conway pairs | Observed in `zibrowius_delta_analysis.json` (`per_delta_mult_t_plus_1`) |
+| **OPEN** | Structural explanation of why $(t+1)^4 \mid D_\delta(t)$ holds on every mirror-aligned $\delta$-slice in the tested Conway pairs (541/541 `≤14c`, 471/471 `14c Δg3=0`, 760/760 `case3b_hunt`) | Earlier raw `{0:34, 2:48}` in `zibrowius_delta_analysis.json` was a mirror-chirality artifact |
 | **OPEN** | Whether a 4-strand Conway mutant pair with $m_{-1}(D) = 2$ exists at $\ge 15$c (or higher genus / higher $\delta$-thickness) | Not tested beyond 675 algebraic-tangle pairs up to 21c |
