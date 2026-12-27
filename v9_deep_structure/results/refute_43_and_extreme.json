@@ -1,0 +1,1168 @@
+{
+  "elapsed_s": 258.2,
+  "conway_count": 541,
+  "dg3_dist_c13": {
+    "1": 104,
+    "2": 2
+  },
+  "dg3_dist_c14_pos": {
+    "1": 435,
+    "2": 1
+  },
+  "norm_counts": {
+    "exact": 498,
+    "mirror": 43
+  },
+  "shift_vals": {},
+  "genuine_fails": [],
+  "sample_mismatches": [
+    {
+      "pair": [
+        "12n_221",
+        "12n_57"
+      ],
+      "kind": "mirror",
+      "mirror": true,
+      "shift": 0,
+      "tau": [
+        0,
+        0
+      ],
+      "nu": [
+        0,
+        0
+      ],
+      "eps": [
+        0,
+        0
+      ],
+      "da": {
+        "-1": 16,
+        "0": 25
+      },
+      "db": {
+        "0": 25,
+        "1": 16
+      }
+    },
+    {
+      "pair": [
+        "13n_176",
+        "13n_164"
+      ],
+      "kind": "mirror",
+      "mirror": true,
+      "shift": 0,
+      "tau": [
+        0,
+        0
+      ],
+      "nu": [
+        0,
+        0
+      ],
+      "eps": [
+        0,
+        0
+      ],
+      "da": {
+        "0": 49,
+        "1": 24
+      },
+      "db": {
+        "-1": 24,
+        "0": 49
+      }
+    },
+    {
+      "pair": [
+        "12n_63",
+        "12n_225"
+      ],
+      "kind": "mirror",
+      "mirror": true,
+      "shift": 0,
+      "tau": [
+        -1,
+        1
+      ],
+      "nu": [
+        0,
+        1
+      ],
+      "eps": [
+        -1,
+        1
+      ],
+      "da": {
+        "1": 47,
+        "2": 8
+      },
+      "db": {
+        "-2": 8,
+        "-1": 47
+      }
+    },
+    {
+      "pair": [
+        "13n_161",
+        "13n_164"
+      ],
+      "kind": "mirror",
+      "mirror": true,
+      "shift": 0,
+      "tau": [
+        0,
+        0
+      ],
+      "nu": [
+        0,
+        0
+      ],
+      "eps": [
+        0,
+        0
+      ],
+      "da": {
+        "0": 49,
+        "1": 24
+      },
+      "db": {
+        "-1": 24,
+        "0": 49
+      }
+    },
+    {
+      "pair": [
+        "13n_1076",
+        "13n_1073"
+      ],
+      "kind": "mirror",
+      "mirror": true,
+      "shift": 0,
+      "tau": [
+        -1,
+        1
+      ],
+      "nu": [
+        0,
+        1
+      ],
+      "eps": [
+        -1,
+        1
+      ],
+      "da": {
+        "1": 71,
+        "2": 8
+      },
+      "db": {
+        "-2": 8,
+        "-1": 71
+      }
+    },
+    {
+      "pair": [
+        "13n_1309",
+        "13n_1306"
+      ],
+      "kind": "mirror",
+      "mirror": true,
+      "shift": 0,
+      "tau": [
+        -1,
+        1
+      ],
+      "nu": [
+        0,
+        1
+      ],
+      "eps": [
+        -1,
+        1
+      ],
+      "da": {
+        "1": 35,
+        "2": 8
+      },
+      "db": {
+        "-2": 8,
+        "-1": 35
+      }
+    },
+    {
+      "pair": [
+        "13n_1316",
+        "13n_1313"
+      ],
+      "kind": "mirror",
+      "mirror": true,
+      "shift": 0,
+      "tau": [
+        0,
+        0
+      ],
+      "nu": [
+        0,
+        0
+      ],
+      "eps": [
+        0,
+        0
+      ],
+      "da": {
+        "0": 33,
+        "1": 24
+      },
+      "db": {
+        "-1": 24,
+        "0": 33
+      }
+    },
+    {
+      "pair": [
+        "K14n4287",
+        "K14n955"
+      ],
+      "kind": "mirror",
+      "mirror": true,
+      "shift": 0,
+      "tau": [
+        0,
+        0
+      ],
+      "nu": [
+        0,
+        0
+      ],
+      "eps": [
+        0,
+        0
+      ],
+      "da": {
+        "0": 89,
+        "1": 24
+      },
+      "db": {
+        "-1": 24,
+        "0": 89
+      }
+    },
+    {
+      "pair": [
+        "K14n846",
+        "K14n4367"
+      ],
+      "kind": "mirror",
+      "mirror": true,
+      "shift": 0,
+      "tau": [
+        -2,
+        2
+      ],
+      "nu": [
+        -1,
+        2
+      ],
+      "eps": [
+        -1,
+        1
+      ],
+      "da": {
+        "2": 153,
+        "3": 8
+      },
+      "db": {
+        "-3": 8,
+        "-2": 153
+      }
+    },
+    {
+      "pair": [
+        "K14n988",
+        "K14n4367"
+      ],
+      "kind": "mirror",
+      "mirror": true,
+      "shift": 0,
+      "tau": [
+        -2,
+        2
+      ],
+      "nu": [
+        -1,
+        2
+      ],
+      "eps": [
+        -1,
+        1
+      ],
+      "da": {
+        "2": 153,
+        "3": 8
+      },
+      "db": {
+        "-3": 8,
+        "-2": 153
+      }
+    }
+  ],
+  "norm_slice_mults": {
+    "4": 826,
+    "6": 256
+  },
+  "norm_distinct_slice_vectors": 7,
+  "norm_top_slice_vectors": [
+    {
+      "vec": [
+        1,
+        3,
+        2,
+        -3,
+        -6,
+        -3,
+        2,
+        3,
+        1
+      ],
+      "count": 382
+    },
+    {
+      "vec": [
+        1,
+        4,
+        4,
+        -4,
+        -10,
+        -4,
+        4,
+        4,
+        1
+      ],
+      "count": 256
+    },
+    {
+      "vec": [
+        1,
+        2,
+        0,
+        -2,
+        -2,
+        -2,
+        0,
+        2,
+        1
+      ],
+      "count": 160
+    },
+    {
+      "vec": [
+        1,
+        5,
+        6,
+        -5,
+        -14,
+        -5,
+        6,
+        5,
+        1
+      ],
+      "count": 108
+    },
+    {
+      "vec": [
+        1,
+        2,
+        -1,
+        -4,
+        -1,
+        2,
+        1
+      ],
+      "count": 94
+    },
+    {
+      "vec": [
+        2,
+        4,
+        -2,
+        -8,
+        -2,
+        4,
+        2
+      ],
+      "count": 78
+    },
+    {
+      "vec": [
+        3,
+        6,
+        -3,
+        -12,
+        -3,
+        6,
+        3
+      ],
+      "count": 4
+    }
+  ],
+  "d_poly_mults_541": {
+    "4": 413,
+    "6": 128
+  },
+  "tau_nonzero_count": 219,
+  "tau_nonzero_d_mults": {
+    "4": 185,
+    "6": 34
+  },
+  "tau_nonzero_norms": {
+    "exact": 202,
+    "mirror": 17
+  },
+  "extremes": {
+    "K14n20507_vs_K14n20495": {
+      "kind": "exact",
+      "mirror": false,
+      "shift": 0,
+      "meta_a": {
+        "tau": 1,
+        "nu": 1,
+        "epsilon": 1,
+        "seifert_genus": 3,
+        "total_rank": 151
+      },
+      "meta_b": {
+        "tau": 1,
+        "nu": 1,
+        "epsilon": 1,
+        "seifert_genus": 2,
+        "total_rank": 151
+      },
+      "d_poly": {
+        "zero": false,
+        "range": [
+          -3,
+          3
+        ],
+        "vec": [
+          6,
+          12,
+          -6,
+          -24,
+          -6,
+          12,
+          6
+        ],
+        "mult_t_plus_1": 4,
+        "mult_t_minus_1": 2
+      },
+      "delta_diff": {
+        "invariant": true,
+        "per_delta": {
+          "-2": {
+            "range": [
+              -3,
+              3
+            ],
+            "vec": [
+              3,
+              6,
+              -3,
+              -12,
+              -3,
+              6,
+              3
+            ],
+            "mult_t_plus_1": 4,
+            "mult_t_minus_1": 2
+          },
+          "-1": {
+            "range": [
+              -3,
+              3
+            ],
+            "vec": [
+              3,
+              6,
+              -3,
+              -12,
+              -3,
+              6,
+              3
+            ],
+            "mult_t_plus_1": 4,
+            "mult_t_minus_1": 2
+          }
+        }
+      }
+    },
+    "K14n4056_vs_K14n4179": {
+      "kind": "exact",
+      "mirror": false,
+      "shift": 0,
+      "meta_a": {
+        "tau": 0,
+        "nu": 0,
+        "epsilon": 0,
+        "seifert_genus": 3,
+        "total_rank": 137
+      },
+      "meta_b": {
+        "tau": 0,
+        "nu": 0,
+        "epsilon": 0,
+        "seifert_genus": 2,
+        "total_rank": 137
+      },
+      "d_poly": {
+        "zero": false,
+        "range": [
+          -3,
+          3
+        ],
+        "vec": [
+          6,
+          12,
+          -6,
+          -24,
+          -6,
+          12,
+          6
+        ],
+        "mult_t_plus_1": 4,
+        "mult_t_minus_1": 2
+      },
+      "delta_diff": {
+        "invariant": true,
+        "per_delta": {
+          "0": {
+            "range": [
+              -3,
+              3
+            ],
+            "vec": [
+              3,
+              6,
+              -3,
+              -12,
+              -3,
+              6,
+              3
+            ],
+            "mult_t_plus_1": 4,
+            "mult_t_minus_1": 2
+          },
+          "1": {
+            "range": [
+              -3,
+              3
+            ],
+            "vec": [
+              3,
+              6,
+              -3,
+              -12,
+              -3,
+              6,
+              3
+            ],
+            "mult_t_plus_1": 4,
+            "mult_t_minus_1": 2
+          }
+        }
+      }
+    },
+    "K14n22185_vs_K14n22589": {
+      "kind": "mirror",
+      "mirror": true,
+      "shift": 0,
+      "meta_a": {
+        "tau": 0,
+        "nu": 0,
+        "epsilon": 0,
+        "seifert_genus": 2,
+        "total_rank": 17
+      },
+      "meta_b": {
+        "tau": 0,
+        "nu": 0,
+        "epsilon": 0,
+        "seifert_genus": 1,
+        "total_rank": 17
+      },
+      "d_poly": {
+        "zero": false,
+        "range": [
+          -2,
+          2
+        ],
+        "vec": [
+          2,
+          0,
+          -4,
+          0,
+          2
+        ],
+        "mult_t_plus_1": 2,
+        "mult_t_minus_1": 2
+      },
+      "delta_diff": {
+        "invariant": true,
+        "per_delta": {
+          "0": {
+            "range": [
+              -2,
+              2
+            ],
+            "vec": [
+              1,
+              0,
+              -2,
+              0,
+              1
+            ],
+            "mult_t_plus_1": 2,
+            "mult_t_minus_1": 2
+          },
+          "1": {
+            "range": [
+              -2,
+              2
+            ],
+            "vec": [
+              1,
+              0,
+              -2,
+              0,
+              1
+            ],
+            "mult_t_plus_1": 2,
+            "mult_t_minus_1": 2
+          }
+        }
+      }
+    }
+  },
+  "c14_dg3_0": {
+    "nonzero": 471,
+    "d_mults": {
+      "4": 447,
+      "6": 24
+    },
+    "fail_pow4": [],
+    "zib_norms": {
+      "exact": 415,
+      "mirror": 56
+    },
+    "slice_mults": {
+      "4": 894,
+      "6": 48
+    },
+    "mult6_count": 24,
+    "mult6_vecs": [
+      {
+        "vec": [
+          2,
+          8,
+          8,
+          -8,
+          -20,
+          -8,
+          8,
+          8,
+          2
+        ],
+        "count": 12
+      },
+      {
+        "vec": [
+          -2,
+          -8,
+          -8,
+          8,
+          20,
+          8,
+          -8,
+          -8,
+          -2
+        ],
+        "count": 12
+      }
+    ],
+    "mult6_samples": [
+      {
+        "pair": [
+          "K14n4479",
+          "K14n4482"
+        ],
+        "g3": 4,
+        "tau": [
+          0,
+          0
+        ],
+        "kind": "mirror",
+        "mirror": true,
+        "shift": 0,
+        "d_poly": {
+          "zero": false,
+          "range": [
+            -4,
+            4
+          ],
+          "vec": [
+            2,
+            8,
+            8,
+            -8,
+            -20,
+            -8,
+            8,
+            8,
+            2
+          ],
+          "mult_t_plus_1": 6,
+          "mult_t_minus_1": 2
+        },
+        "delta_invariant": true,
+        "per_delta": {
+          "-1": {
+            "range": [
+              -4,
+              4
+            ],
+            "vec": [
+              1,
+              4,
+              4,
+              -4,
+              -10,
+              -4,
+              4,
+              4,
+              1
+            ],
+            "mult_t_plus_1": 6,
+            "mult_t_minus_1": 2
+          },
+          "0": {
+            "range": [
+              -4,
+              4
+            ],
+            "vec": [
+              1,
+              4,
+              4,
+              -4,
+              -10,
+              -4,
+              4,
+              4,
+              1
+            ],
+            "mult_t_plus_1": 6,
+            "mult_t_minus_1": 2
+          }
+        }
+      },
+      {
+        "pair": [
+          "K14n4482",
+          "K14n4235"
+        ],
+        "g3": 4,
+        "tau": [
+          0,
+          0
+        ],
+        "kind": "mirror",
+        "mirror": true,
+        "shift": 0,
+        "d_poly": {
+          "zero": false,
+          "range": [
+            -4,
+            4
+          ],
+          "vec": [
+            -2,
+            -8,
+            -8,
+            8,
+            20,
+            8,
+            -8,
+            -8,
+            -2
+          ],
+          "mult_t_plus_1": 6,
+          "mult_t_minus_1": 2
+        },
+        "delta_invariant": true,
+        "per_delta": {
+          "0": {
+            "range": [
+              -4,
+              4
+            ],
+            "vec": [
+              -1,
+              -4,
+              -4,
+              4,
+              10,
+              4,
+              -4,
+              -4,
+              -1
+            ],
+            "mult_t_plus_1": 6,
+            "mult_t_minus_1": 2
+          },
+          "1": {
+            "range": [
+              -4,
+              4
+            ],
+            "vec": [
+              -1,
+              -4,
+              -4,
+              4,
+              10,
+              4,
+              -4,
+              -4,
+              -1
+            ],
+            "mult_t_plus_1": 6,
+            "mult_t_minus_1": 2
+          }
+        }
+      },
+      {
+        "pair": [
+          "K14n5667",
+          "K14n17186"
+        ],
+        "g3": 4,
+        "tau": [
+          0,
+          0
+        ],
+        "kind": "exact",
+        "mirror": false,
+        "shift": 0,
+        "d_poly": {
+          "zero": false,
+          "range": [
+            -4,
+            4
+          ],
+          "vec": [
+            2,
+            8,
+            8,
+            -8,
+            -20,
+            -8,
+            8,
+            8,
+            2
+          ],
+          "mult_t_plus_1": 6,
+          "mult_t_minus_1": 2
+        },
+        "delta_invariant": true,
+        "per_delta": {
+          "0": {
+            "range": [
+              -4,
+              4
+            ],
+            "vec": [
+              1,
+              4,
+              4,
+              -4,
+              -10,
+              -4,
+              4,
+              4,
+              1
+            ],
+            "mult_t_plus_1": 6,
+            "mult_t_minus_1": 2
+          },
+          "1": {
+            "range": [
+              -4,
+              4
+            ],
+            "vec": [
+              1,
+              4,
+              4,
+              -4,
+              -10,
+              -4,
+              4,
+              4,
+              1
+            ],
+            "mult_t_plus_1": 6,
+            "mult_t_minus_1": 2
+          }
+        }
+      },
+      {
+        "pair": [
+          "K14n17186",
+          "K14n5314"
+        ],
+        "g3": 4,
+        "tau": [
+          0,
+          0
+        ],
+        "kind": "exact",
+        "mirror": false,
+        "shift": 0,
+        "d_poly": {
+          "zero": false,
+          "range": [
+            -4,
+            4
+          ],
+          "vec": [
+            -2,
+            -8,
+            -8,
+            8,
+            20,
+            8,
+            -8,
+            -8,
+            -2
+          ],
+          "mult_t_plus_1": 6,
+          "mult_t_minus_1": 2
+        },
+        "delta_invariant": true,
+        "per_delta": {
+          "0": {
+            "range": [
+              -4,
+              4
+            ],
+            "vec": [
+              -1,
+              -4,
+              -4,
+              4,
+              10,
+              4,
+              -4,
+              -4,
+              -1
+            ],
+            "mult_t_plus_1": 6,
+            "mult_t_minus_1": 2
+          },
+          "1": {
+            "range": [
+              -4,
+              4
+            ],
+            "vec": [
+              -1,
+              -4,
+              -4,
+              4,
+              10,
+              4,
+              -4,
+              -4,
+              -1
+            ],
+            "mult_t_plus_1": 6,
+            "mult_t_minus_1": 2
+          }
+        }
+      },
+      {
+        "pair": [
+          "K14n20576",
+          "K14n20928"
+        ],
+        "g3": 4,
+        "tau": [
+          0,
+          0
+        ],
+        "kind": "exact",
+        "mirror": false,
+        "shift": 0,
+        "d_poly": {
+          "zero": false,
+          "range": [
+            -4,
+            4
+          ],
+          "vec": [
+            2,
+            8,
+            8,
+            -8,
+            -20,
+            -8,
+            8,
+            8,
+            2
+          ],
+          "mult_t_plus_1": 6,
+          "mult_t_minus_1": 2
+        },
+        "delta_invariant": true,
+        "per_delta": {
+          "0": {
+            "range": [
+              -4,
+              4
+            ],
+            "vec": [
+              1,
+              4,
+              4,
+              -4,
+              -10,
+              -4,
+              4,
+              4,
+              1
+            ],
+            "mult_t_plus_1": 6,
+            "mult_t_minus_1": 2
+          },
+          "1": {
+            "range": [
+              -4,
+              4
+            ],
+            "vec": [
+              1,
+              4,
+              4,
+              -4,
+              -10,
+              -4,
+              4,
+              4,
+              1
+            ],
+            "mult_t_plus_1": 6,
+            "mult_t_minus_1": 2
+          }
+        }
+      }
+    ],
+    "mult6_all_pairs": [
+      [
+        "K14n4479",
+        "K14n4482"
+      ],
+      [
+        "K14n4482",
+        "K14n4235"
+      ],
+      [
+        "K14n5667",
+        "K14n17186"
+      ],
+      [
+        "K14n17186",
+        "K14n5314"
+      ],
+      [
+        "K14n20576",
+        "K14n20928"
+      ],
+      [
+        "K14n20576",
+        "K14n20922"
+      ],
+      [
+        "K14n20928",
+        "K14n20563"
+      ],
+      [
+        "K14n20563",
+        "K14n20922"
+      ],
+      [
+        "K14n20908",
+        "K14n20277"
+      ],
+      [
+        "K14n20908",
+        "K14n20293"
+      ],
+      [
+        "K14n20277",
+        "K14n20917"
+      ],
+      [
+        "K14n20293",
+        "K14n20917"
+      ],
+      [
+        "K14n20288",
+        "K14n20910"
+      ],
+      [
+        "K14n20288",
+        "K14n20919"
+      ],
+      [
+        "K14n20272",
+        "K14n20910"
+      ],
+      [
+        "K14n20272",
+        "K14n20919"
+      ],
+      [
+        "K14n20575",
+        "K14n20910"
+      ],
+      [
+        "K14n20575",
+        "K14n20919"
+      ],
+      [
+        "K14n20910",
+        "K14n20294"
+      ],
+      [
+        "K14n20910",
+        "K14n20278"
+      ],
+      [
+        "K14n20910",
+        "K14n20562"
+      ],
+      [
+        "K14n20294",
+        "K14n20919"
+      ],
+      [
+        "K14n20919",
+        "K14n20278"
+      ],
+      [
+        "K14n20919",
+        "K14n20562"
+      ]
+    ]
+  }
+}
