@@ -3,6 +3,8 @@
 Clean, strictly honest LaTeX preprint and publication drafts for the Conway mutation $(t+1)^4$-divisibility investigation (based on repository commit `76c705a`).
 
 ## Files
+- `KnotAI_Mutant_HFK_Preprint_v4.pdf` — Compiled 3-page PDF preprint ready for Zenodo **Version 4.0** (built via `build_pdf_v4.py` using ReportLab).
+- `build_pdf_v4.py` — Pure-Python PDF builder for `KnotAI_Mutant_HFK_Preprint_v4.pdf`.
 - `paper.tex` — arXiv-ready `amsart` LaTeX manuscript clearly separating `PROVEN`, `VERIFIED`, `REFUTED`, and `OPEN` statements.
 
 ## Compiling `paper.tex` to PDF

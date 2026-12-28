@@ -7,8 +7,8 @@ Reproducible code, data-audit utilities, and working-paper draft for evaluating 
 - **Phase 1 (Survey):** *Knot Theory and Artificial Intelligence: A Conceptual and Bibliographic Survey of Machine Learning in Low-Dimensional Topology (2019–2026)* — DOI: `10.5281/zenodo.24989032`
 - **Phase 2 (Preprint v1.0):** *Predicting the Four-Dimensional Smooth Slice Genus from Classical Knot Invariants: An Explainable Machine Learning Study on KnotInfo* — DOI: `10.5281/zenodo.24989515`
 - **Phase 4 (`v4_discovery`, Preprint):** *Residual Learning of the Smooth Slice-Genus Gap: Rediscovering Classical Obstructions and Outperforming Concordance Bounds on 12,946 Prime Knots* — [`v4_discovery/KnotAI_Phase4_Paper.pdf`](v4_discovery/KnotAI_Phase4_Paper.pdf) | [`paper_v4.tex`](v4_discovery/paper_v4.tex) | DOI: `10.5281/zenodo.25642303` ([Zenodo](https://zenodo.org/records/25642303))
-- **Phase 7–9 (`v7_open_problems`, `v8_livingston_hunt`, `v9_deep_structure`, Research Note v3.2):** *Empirical $(t+1)^4$ Divisibility of $\Delta\widehat{\mathrm{HFK}}(A)$ Under 4-Strand Conway Mutation vs. a Known Genus-2 Mutant Pair* — [`v7_open_problems/KnotAI_Mutant_HFK_Note.pdf`](v7_open_problems/KnotAI_Mutant_HFK_Note.pdf) | [`mutant_hfk_discovery.md`](v7_open_problems/mutant_hfk_discovery.md) | Concept DOI: `10.5281/zenodo.25653974` (v1: `25653975`, v2: `25662723`; [Zenodo](https://doi.org/10.5281/zenodo.25653974))
-- **Latest Preprint (LaTeX, Dec 2026):** *On $(t+1)^4$-Divisibility of Alexander-Collapsed Knot Floer Differences under Conway Mutation: Proven Reductions, Cross-Slope Grading Calibration, and Computational Evidence* — [`paper_mutation_divisibility/paper.tex`](paper_mutation_divisibility/paper.tex)
+- **Phase 7–9 (`v7_open_problems`, `v8_livingston_hunt`, `v9_deep_structure`, Research Note v3.2):** *Empirical $(t+1)^4$ Divisibility of $\Delta\widehat{\mathrm{HFK}}(A)$ Under 4-Strand Conway Mutation vs. a Known Genus-2 Mutant Pair* — [`v7_open_problems/KnotAI_Mutant_HFK_Note.pdf`](v7_open_problems/KnotAI_Mutant_HFK_Note.pdf) | [`mutant_hfk_discovery.md`](v7_open_problems/mutant_hfk_discovery.md) | Concept DOI: `10.5281/zenodo.25653974` (v1: `25653975`, v2.0: `25662723`, v3: `25665612`, v3.2: `25667325`; [Zenodo](https://doi.org/10.5281/zenodo.25653974))
+- **Latest Preprint (v4.0, Dec 2026):** *On $(t+1)^4$-Divisibility of Alexander-Collapsed Knot Floer Differences under Conway Mutation: Proven Reductions, Cross-Slope Grading Calibration, and Computational Evidence* — [`paper_mutation_divisibility/KnotAI_Mutant_HFK_Preprint_v4.pdf`](paper_mutation_divisibility/KnotAI_Mutant_HFK_Preprint_v4.pdf) | [`paper.tex`](paper_mutation_divisibility/paper.tex)
 
 ## Current Status of the $(t+1)^4$ Conway Mutation Investigation
 
@@ -45,6 +45,8 @@ knotai-slice-genus-gap/
 ├── paper/
 │   └── paper_draft.md                # Earlier Phase 3 working paper
 ├── paper_mutation_divisibility/
+│   ├── KnotAI_Mutant_HFK_Preprint_v4.pdf # Compiled v4.0 preprint PDF (for Zenodo)
+│   ├── build_pdf_v4.py               # ReportLab PDF builder
 │   ├── paper.tex                     # Honest arXiv-ready LaTeX preprint (Dec 2026)
 │   └── README.md                     # Build & source index
 ├── v4_discovery/
