@@ -1,0 +1,65 @@
+[
+  {
+    "name": "P(2,-3)",
+    "matching": "V",
+    "knots_checked": 14,
+    "knots_sym": 14,
+    "links_checked": 0,
+    "links_sym": 0,
+    "link_errors": 8
+  },
+  {
+    "name": "P(2,-5)",
+    "matching": "V",
+    "knots_checked": 14,
+    "knots_sym": 14,
+    "links_checked": 0,
+    "links_sym": 0,
+    "link_errors": 8
+  },
+  {
+    "name": "P(4,-3)",
+    "matching": "V",
+    "knots_checked": 14,
+    "knots_sym": 14,
+    "links_checked": 0,
+    "links_sym": 0,
+    "link_errors": 8
+  },
+  {
+    "name": "P(2,-3)*v1 [D]",
+    "matching": "D",
+    "knots_checked": 14,
+    "knots_sym": 14,
+    "links_checked": 0,
+    "links_sym": 0,
+    "link_errors": 8
+  },
+  {
+    "name": "T_16n197566",
+    "matching": "H",
+    "knots_checked": 16,
+    "knots_sym": 16,
+    "links_checked": 0,
+    "links_sym": 0,
+    "link_errors": 6
+  },
+  {
+    "name": "T_a",
+    "matching": "V",
+    "knots_checked": 14,
+    "knots_sym": 14,
+    "links_checked": 0,
+    "links_sym": 0,
+    "link_errors": 8
+  },
+  {
+    "name": "rot90(B3[2, -1, -1, 2, 2, 1, -2])",
+    "matching": "H",
+    "knots_checked": 16,
+    "knots_sym": 16,
+    "links_checked": 0,
+    "links_sym": 0,
+    "link_errors": 6
+  }
+]
