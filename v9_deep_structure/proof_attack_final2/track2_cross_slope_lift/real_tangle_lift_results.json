@@ -1,0 +1,97 @@
+[
+  {
+    "name": "P(2,-3)",
+    "matching": "V",
+    "slopes": {
+      "0/1": 8.0,
+      "1/2": 2.0
+    },
+    "residual": 8.904585801005417e-15,
+    "n_knots": 26,
+    "pl_rank": 2,
+    "n_slopes": 2,
+    "max_fake_violation": 26.0
+  },
+  {
+    "name": "P(2,-5)",
+    "matching": "V",
+    "slopes": {
+      "0/1": 8.0,
+      "1/2": 6.0
+    },
+    "residual": 2.6222907622416916e-14,
+    "n_knots": 26,
+    "pl_rank": 2,
+    "n_slopes": 2,
+    "max_fake_violation": 46.0
+  },
+  {
+    "name": "P(4,-3)",
+    "matching": "V",
+    "slopes": {
+      "0/1": 16.0,
+      "-1/4": 2.0
+    },
+    "residual": 4.481629734544137e-14,
+    "n_knots": 30,
+    "pl_rank": 2,
+    "n_slopes": 2,
+    "max_fake_violation": 58.0
+  },
+  {
+    "name": "P(2,-3)*v1 [D]",
+    "matching": "D",
+    "slopes": {
+      "0/1": 8.0,
+      "1/3": 2.0
+    },
+    "residual": 5.149892757409806e-14,
+    "n_knots": 24,
+    "pl_rank": 2,
+    "n_slopes": 2,
+    "max_fake_violation": 18.0
+  },
+  {
+    "name": "T_16n197566",
+    "matching": "H",
+    "slopes": {
+      "-3/1": 4.046,
+      "-2/1": 0.549,
+      "-3/2": 0.708,
+      "1/0": 136.627
+    },
+    "residual": 2.298192798884473,
+    "n_knots": 24,
+    "pl_rank": 4,
+    "n_slopes": 4,
+    "max_fake_violation": 65.691
+  },
+  {
+    "name": "T_a",
+    "matching": "V",
+    "slopes": {
+      "-2/1": 16.0,
+      "-1/1": 48.0,
+      "0/1": 16.0,
+      "-1/2": 2.0
+    },
+    "residual": 1.5613929475324013e-13,
+    "n_knots": 24,
+    "pl_rank": 4,
+    "n_slopes": 4,
+    "max_fake_violation": 406.0
+  },
+  {
+    "name": "rot90(B3[2, -1, -1, 2, 2, 1, -2])",
+    "matching": "H",
+    "slopes": {
+      "0/1": 16.0,
+      "2/3": 2.0
+    },
+    "residual": 1.8295288017164302e-14,
+    "n_knots": 26,
+    "pl_rank": 2,
+    "n_slopes": 2,
+    "max_fake_violation": 66.0
+  }
+]
