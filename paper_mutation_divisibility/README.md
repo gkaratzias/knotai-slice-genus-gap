@@ -4,7 +4,6 @@ Clean, strictly honest LaTeX preprint and publication drafts for the Conway muta
 
 ## Files
 - `paper.tex` — arXiv-ready `amsart` LaTeX manuscript clearly separating `PROVEN`, `VERIFIED`, `REFUTED`, and `OPEN` statements.
-- `linkedin_post.md` — English and Greek LinkedIn post drafts (sober, zero hype, matching the exact proved vs. open status).
 
 ## Compiling `paper.tex` to PDF
 No local LaTeX compiler (`pdflatex` / `xelatex` / `tectonic`) was detected in this Windows environment. You can compile `paper.tex` cleanly on:
