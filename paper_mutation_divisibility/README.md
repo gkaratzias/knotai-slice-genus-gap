@@ -10,14 +10,6 @@ LaTeX preprint and compiled PDF for the Conway mutation `(t+1)^4`-divisibility i
 - `build_pdf_v4.py` — Pure-Python PDF builder for `KnotAI_Mutant_HFK_Preprint_v4.pdf`.
 - `paper.tex` — arXiv-ready `amsart` LaTeX manuscript clearly separating `PROVEN`, `VERIFIED`, `REFUTED`, and `OPEN` statements.
 
-## Compiling `paper.tex`
-
-To compile `paper.tex` with LaTeX (e.g., Overleaf, TeX Live, MiKTeX, or Tectonic):
-
-```bash
-pdflatex paper.tex && pdflatex paper.tex
-```
-
 ## Source Verification Folders in This Repo
 
 - `v9_deep_structure/proof_attack_final4/sub1_single_d2_vanishing/` — Single-`d₂` vanishing & Beatty/Euler proofs
