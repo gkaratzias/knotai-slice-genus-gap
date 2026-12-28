@@ -1,0 +1,15 @@
+{
+  "elapsed_s": 143.57,
+  "stats": {
+    "VxD:D_eq_0": 8
+  },
+  "total_hits": 0,
+  "counterexamples_count": 0,
+  "mult_hist": {},
+  "slice_mult_hist": {},
+  "n_slices_hist": {},
+  "q_fixed_hist": {},
+  "delta_bad_nonzero": 0,
+  "max_simp_c_seen": 0,
+  "hits": []
+}

@@ -1,0 +1,862 @@
+{
+  "elapsed_s": 5.72,
+  "counts": {
+    "H": 16,
+    "V": 32,
+    "D": 23
+  },
+  "rows": [
+    {
+      "name": "T_16n197566",
+      "c": 12,
+      "matching": [
+        "H",
+        0
+      ],
+      "m0": "H",
+      "rank": 3,
+      "mode": "N",
+      "simp_c": 3
+    },
+    {
+      "name": "rot90(T_16n197566)",
+      "c": 12,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 3,
+      "mode": "D",
+      "simp_c": 3
+    },
+    {
+      "name": "T_16n197566*v(1)",
+      "c": 13,
+      "matching": [
+        "H",
+        0
+      ],
+      "m0": "H",
+      "rank": 73,
+      "mode": "N",
+      "simp_c": 13
+    },
+    {
+      "name": "T_16n197566+h(1)",
+      "c": 13,
+      "matching": [
+        "D",
+        0
+      ],
+      "m0": "D",
+      "rank": 3,
+      "mode": "N",
+      "simp_c": 3
+    },
+    {
+      "name": "rot90(T_16n197566)*v(1)",
+      "c": 13,
+      "matching": [
+        "D",
+        0
+      ],
+      "m0": "D",
+      "rank": 79,
+      "mode": "N",
+      "simp_c": 12
+    },
+    {
+      "name": "rot90(T_16n197566)+h(1)",
+      "c": 13,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 79,
+      "mode": "D",
+      "simp_c": 12
+    },
+    {
+      "name": "T_16n197566*v(-1)",
+      "c": 13,
+      "matching": [
+        "H",
+        0
+      ],
+      "m0": "H",
+      "rank": 79,
+      "mode": "N",
+      "simp_c": 12
+    },
+    {
+      "name": "T_16n197566+h(-1)",
+      "c": 13,
+      "matching": [
+        "D",
+        0
+      ],
+      "m0": "D",
+      "rank": 3,
+      "mode": "N",
+      "simp_c": 3
+    },
+    {
+      "name": "rot90(T_16n197566)*v(-1)",
+      "c": 13,
+      "matching": [
+        "D",
+        0
+      ],
+      "m0": "D",
+      "rank": 73,
+      "mode": "N",
+      "simp_c": 13
+    },
+    {
+      "name": "rot90(T_16n197566)+h(-1)",
+      "c": 13,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 73,
+      "mode": "D",
+      "simp_c": 13
+    },
+    {
+      "name": "T_a",
+      "c": 11,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 41,
+      "mode": "D",
+      "simp_c": 11
+    },
+    {
+      "name": "rot90(T_a)",
+      "c": 11,
+      "matching": [
+        "H",
+        0
+      ],
+      "m0": "H",
+      "rank": 41,
+      "mode": "N",
+      "simp_c": 11
+    },
+    {
+      "name": "T_a*v(1)",
+      "c": 12,
+      "matching": [
+        "D",
+        0
+      ],
+      "m0": "D",
+      "rank": 17,
+      "mode": "N",
+      "simp_c": 11
+    },
+    {
+      "name": "T_a+h(1)",
+      "c": 12,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 17,
+      "mode": "D",
+      "simp_c": 11
+    },
+    {
+      "name": "rot90(T_a)*v(1)",
+      "c": 12,
+      "matching": [
+        "H",
+        0
+      ],
+      "m0": "H",
+      "rank": 83,
+      "mode": "N",
+      "simp_c": 12
+    },
+    {
+      "name": "rot90(T_a)+h(1)",
+      "c": 12,
+      "matching": [
+        "D",
+        0
+      ],
+      "m0": "D",
+      "rank": 41,
+      "mode": "N",
+      "simp_c": 11
+    },
+    {
+      "name": "T_a*v(-1)",
+      "c": 12,
+      "matching": [
+        "D",
+        0
+      ],
+      "m0": "D",
+      "rank": 83,
+      "mode": "N",
+      "simp_c": 12
+    },
+    {
+      "name": "T_a+h(-1)",
+      "c": 12,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 83,
+      "mode": "D",
+      "simp_c": 12
+    },
+    {
+      "name": "rot90(T_a)*v(-1)",
+      "c": 12,
+      "matching": [
+        "H",
+        0
+      ],
+      "m0": "H",
+      "rank": 17,
+      "mode": "N",
+      "simp_c": 11
+    },
+    {
+      "name": "rot90(T_a)+h(-1)",
+      "c": 12,
+      "matching": [
+        "D",
+        0
+      ],
+      "m0": "D",
+      "rank": 41,
+      "mode": "N",
+      "simp_c": 11
+    },
+    {
+      "name": "T_b",
+      "c": 18,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 143,
+      "mode": "D",
+      "simp_c": 18
+    },
+    {
+      "name": "rot90(T_b)",
+      "c": 18,
+      "matching": [
+        "H",
+        0
+      ],
+      "m0": "H",
+      "rank": 143,
+      "mode": "N",
+      "simp_c": 18
+    },
+    {
+      "name": "T_b*v(1)",
+      "c": 19,
+      "matching": [
+        "D",
+        0
+      ],
+      "m0": "D",
+      "rank": 131,
+      "mode": "N",
+      "simp_c": 19
+    },
+    {
+      "name": "T_b+h(1)",
+      "c": 19,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 131,
+      "mode": "D",
+      "simp_c": 19
+    },
+    {
+      "name": "rot90(T_b)*v(1)",
+      "c": 19,
+      "matching": [
+        "H",
+        0
+      ],
+      "m0": "H",
+      "rank": 155,
+      "mode": "N",
+      "simp_c": 19
+    },
+    {
+      "name": "rot90(T_b)+h(1)",
+      "c": 19,
+      "matching": [
+        "D",
+        0
+      ],
+      "m0": "D",
+      "rank": 143,
+      "mode": "N",
+      "simp_c": 18
+    },
+    {
+      "name": "T_b*v(-1)",
+      "c": 19,
+      "matching": [
+        "D",
+        0
+      ],
+      "m0": "D",
+      "rank": 155,
+      "mode": "N",
+      "simp_c": 19
+    },
+    {
+      "name": "T_b+h(-1)",
+      "c": 19,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 155,
+      "mode": "D",
+      "simp_c": 19
+    },
+    {
+      "name": "rot90(T_b)*v(-1)",
+      "c": 19,
+      "matching": [
+        "H",
+        0
+      ],
+      "m0": "H",
+      "rank": 131,
+      "mode": "N",
+      "simp_c": 19
+    },
+    {
+      "name": "rot90(T_b)+h(-1)",
+      "c": 19,
+      "matching": [
+        "D",
+        0
+      ],
+      "m0": "D",
+      "rank": 143,
+      "mode": "N",
+      "simp_c": 18
+    },
+    {
+      "name": "T_CKMC",
+      "c": 36,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 27,
+      "mode": "D",
+      "simp_c": 17
+    },
+    {
+      "name": "rot90(T_CKMC)",
+      "c": 36,
+      "matching": [
+        "H",
+        0
+      ],
+      "m0": "H",
+      "rank": 27,
+      "mode": "N",
+      "simp_c": 17
+    },
+    {
+      "name": "T_CKMC*v(1)",
+      "c": 37,
+      "matching": [
+        "D",
+        0
+      ],
+      "m0": "D",
+      "rank": -2,
+      "mode": "N",
+      "simp_c": 34
+    },
+    {
+      "name": "T_CKMC+h(1)",
+      "c": 37,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": -2,
+      "mode": "D",
+      "simp_c": 34
+    },
+    {
+      "name": "vsum(P2m3,P2m5)",
+      "c": 12,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 3,
+      "mode": "D",
+      "simp_c": 3
+    },
+    {
+      "name": "vsum(P2m3,P2m5)*v(1)",
+      "c": 13,
+      "matching": [
+        "D",
+        0
+      ],
+      "m0": "D",
+      "rank": 39,
+      "mode": "N",
+      "simp_c": 13
+    },
+    {
+      "name": "vsum(P2m3,P2m5)*v(-1)",
+      "c": 13,
+      "matching": [
+        "D",
+        0
+      ],
+      "m0": "D",
+      "rank": 33,
+      "mode": "N",
+      "simp_c": 13
+    },
+    {
+      "name": "hsum(P2m3,P2m5)",
+      "c": 12,
+      "matching": [
+        "V",
+        1
+      ],
+      "m0": "V",
+      "rank": -1,
+      "mode": "none",
+      "simp_c": 12
+    },
+    {
+      "name": "vsum(P2m5,P2m5)",
+      "c": 14,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 9,
+      "mode": "D",
+      "simp_c": 6
+    },
+    {
+      "name": "vsum(P2m5,P4m3)",
+      "c": 14,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 3,
+      "mode": "D",
+      "simp_c": 3
+    },
+    {
+      "name": "vsum(B3a,P2m3)",
+      "c": 12,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 3,
+      "mode": "D",
+      "simp_c": 3
+    },
+    {
+      "name": "vsum(B3a,P2m5)",
+      "c": 14,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 9,
+      "mode": "D",
+      "simp_c": 6
+    },
+    {
+      "name": "hsum(B3a,P2m3)",
+      "c": 12,
+      "matching": [
+        "V",
+        1
+      ],
+      "m0": "V",
+      "rank": -1,
+      "mode": "none",
+      "simp_c": 12
+    },
+    {
+      "name": "vsum(B3b,P2m3)",
+      "c": 13,
+      "matching": [
+        "D",
+        0
+      ],
+      "m0": "D",
+      "rank": 19,
+      "mode": "N",
+      "simp_c": 13
+    },
+    {
+      "name": "vsum(B3b,v1)",
+      "c": 9,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 1,
+      "mode": "D",
+      "simp_c": 0
+    },
+    {
+      "name": "vsum(B3c,P2m5)",
+      "c": 14,
+      "matching": [
+        "D",
+        1
+      ],
+      "m0": "D",
+      "rank": -1,
+      "mode": "none",
+      "simp_c": 14
+    },
+    {
+      "name": "vsum(B4a,P2m3)",
+      "c": 12,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 1,
+      "mode": "D",
+      "simp_c": 0
+    },
+    {
+      "name": "hsum(B4a,P2m3)",
+      "c": 12,
+      "matching": [
+        "V",
+        1
+      ],
+      "m0": "V",
+      "rank": -1,
+      "mode": "none",
+      "simp_c": 12
+    },
+    {
+      "name": "vsum(B4b,P2m5)",
+      "c": 15,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 21,
+      "mode": "D",
+      "simp_c": 8
+    },
+    {
+      "name": "vsum(B4b,v(-1))",
+      "c": 9,
+      "matching": [
+        "D",
+        0
+      ],
+      "m0": "D",
+      "rank": 13,
+      "mode": "N",
+      "simp_c": 6
+    },
+    {
+      "name": "hsum(rot90(P2m5),rot90(P2m5))",
+      "c": 14,
+      "matching": [
+        "H",
+        0
+      ],
+      "m0": "H",
+      "rank": 9,
+      "mode": "N",
+      "simp_c": 6
+    },
+    {
+      "name": "hsum(B3a,B3b)",
+      "c": 15,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 29,
+      "mode": "D",
+      "simp_c": 11
+    },
+    {
+      "name": "vsum(B3a,B3c)",
+      "c": 14,
+      "matching": [
+        "D",
+        1
+      ],
+      "m0": "D",
+      "rank": -1,
+      "mode": "none",
+      "simp_c": 14
+    },
+    {
+      "name": "vsum(T_16n197566,P2m3)",
+      "c": 17,
+      "matching": [
+        "H",
+        0
+      ],
+      "m0": "H",
+      "rank": 453,
+      "mode": "N",
+      "simp_c": 17
+    },
+    {
+      "name": "hsum(T_16n197566,P2m3)",
+      "c": 17,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 453,
+      "mode": "D",
+      "simp_c": 17
+    },
+    {
+      "name": "vsum(T_a,P2m3)",
+      "c": 16,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 41,
+      "mode": "D",
+      "simp_c": 11
+    },
+    {
+      "name": "hsum(T_a,P2m3)",
+      "c": 16,
+      "matching": [
+        "V",
+        1
+      ],
+      "m0": "V",
+      "rank": -1,
+      "mode": "none",
+      "simp_c": 16
+    },
+    {
+      "name": "vsum(T_a,P2m5)",
+      "c": 18,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 123,
+      "mode": "D",
+      "simp_c": 14
+    },
+    {
+      "name": "vsum(T_b,P2m3)",
+      "c": 23,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 143,
+      "mode": "D",
+      "simp_c": 18
+    },
+    {
+      "name": "vsum(B3a,v1)",
+      "c": 8,
+      "matching": [
+        "D",
+        0
+      ],
+      "m0": "D",
+      "rank": 1,
+      "mode": "N",
+      "simp_c": 0
+    },
+    {
+      "name": "vsum(B3a,v(-1))",
+      "c": 8,
+      "matching": [
+        "D",
+        0
+      ],
+      "m0": "D",
+      "rank": 5,
+      "mode": "N",
+      "simp_c": 4
+    },
+    {
+      "name": "hsum(B3a,v1)",
+      "c": 8,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 1,
+      "mode": "D",
+      "simp_c": 0
+    },
+    {
+      "name": "hsum(B3b,v(-1))",
+      "c": 9,
+      "matching": [
+        "H",
+        0
+      ],
+      "m0": "H",
+      "rank": 9,
+      "mode": "N",
+      "simp_c": 8
+    },
+    {
+      "name": "B3a",
+      "c": 7,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 3,
+      "mode": "D",
+      "simp_c": 3
+    },
+    {
+      "name": "rot90(B3a)",
+      "c": 7,
+      "matching": [
+        "H",
+        0
+      ],
+      "m0": "H",
+      "rank": 3,
+      "mode": "N",
+      "simp_c": 3
+    },
+    {
+      "name": "B3b",
+      "c": 8,
+      "matching": [
+        "D",
+        0
+      ],
+      "m0": "D",
+      "rank": 9,
+      "mode": "N",
+      "simp_c": 8
+    },
+    {
+      "name": "rot90(B3b)",
+      "c": 8,
+      "matching": [
+        "D",
+        0
+      ],
+      "m0": "D",
+      "rank": 1,
+      "mode": "N",
+      "simp_c": 0
+    },
+    {
+      "name": "B4a",
+      "c": 7,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 1,
+      "mode": "D",
+      "simp_c": 0
+    },
+    {
+      "name": "rot90(B4a)",
+      "c": 7,
+      "matching": [
+        "H",
+        0
+      ],
+      "m0": "H",
+      "rank": 1,
+      "mode": "N",
+      "simp_c": 0
+    },
+    {
+      "name": "B4b",
+      "c": 8,
+      "matching": [
+        "V",
+        0
+      ],
+      "m0": "V",
+      "rank": 7,
+      "mode": "D",
+      "simp_c": 5
+    },
+    {
+      "name": "rot90(B4b)",
+      "c": 8,
+      "matching": [
+        "H",
+        0
+      ],
+      "m0": "H",
+      "rank": 7,
+      "mode": "N",
+      "simp_c": 5
+    }
+  ]
+}

@@ -1,0 +1,789 @@
+{
+  "elapsed_s": 182.87,
+  "pools": {
+    "H": [
+      [
+        155,
+        "T_b",
+        "rot90(T_b)*v(1)",
+        19
+      ],
+      [
+        143,
+        "T_b",
+        "rot90(T_b)",
+        18
+      ],
+      [
+        131,
+        "T_b",
+        "rot90(T_b)*v(-1)",
+        19
+      ],
+      [
+        83,
+        "T_a",
+        "rot90(T_a)*v(1)",
+        12
+      ],
+      [
+        79,
+        "T_16n197566",
+        "T_16n197566*v(-1)",
+        13
+      ],
+      [
+        73,
+        "T_16n197566",
+        "T_16n197566*v(1)",
+        13
+      ],
+      [
+        41,
+        "T_a",
+        "rot90(T_a)",
+        11
+      ],
+      [
+        17,
+        "T_a",
+        "rot90(T_a)*v(-1)",
+        12
+      ],
+      [
+        453,
+        "T_16n197566",
+        "vsum(T_16n197566,P2m3)",
+        17
+      ],
+      [
+        27,
+        "T_CKMC",
+        "rot90(T_CKMC)",
+        36
+      ]
+    ],
+    "V": [
+      [
+        155,
+        "T_b",
+        "T_b+h(-1)",
+        19
+      ],
+      [
+        143,
+        "T_b",
+        "T_b",
+        18
+      ],
+      [
+        131,
+        "T_b",
+        "T_b+h(1)",
+        19
+      ],
+      [
+        123,
+        "T_a",
+        "vsum(T_a,P2m5)",
+        18
+      ],
+      [
+        83,
+        "T_a",
+        "T_a+h(-1)",
+        12
+      ],
+      [
+        79,
+        "T_16n197566",
+        "rot90(T_16n197566)+h(1)",
+        13
+      ],
+      [
+        73,
+        "T_16n197566",
+        "rot90(T_16n197566)+h(-1)",
+        13
+      ],
+      [
+        41,
+        "T_a",
+        "T_a",
+        11
+      ],
+      [
+        17,
+        "T_a",
+        "T_a+h(1)",
+        12
+      ],
+      [
+        29,
+        "B3a_B3b",
+        "hsum(B3a,B3b)",
+        15
+      ],
+      [
+        21,
+        "B4b_P2m5",
+        "vsum(B4b,P2m5)",
+        15
+      ],
+      [
+        453,
+        "T_16n197566",
+        "hsum(T_16n197566,P2m3)",
+        17
+      ],
+      [
+        27,
+        "T_CKMC",
+        "T_CKMC",
+        36
+      ]
+    ],
+    "D": [
+      [
+        155,
+        "T_b",
+        "T_b*v(-1)",
+        19
+      ],
+      [
+        143,
+        "T_b",
+        "rot90(T_b)+h(1)",
+        19
+      ],
+      [
+        143,
+        "T_b",
+        "rot90(T_b)+h(-1)",
+        19
+      ],
+      [
+        131,
+        "T_b",
+        "T_b*v(1)",
+        19
+      ],
+      [
+        83,
+        "T_a",
+        "T_a*v(-1)",
+        12
+      ],
+      [
+        79,
+        "T_16n197566",
+        "rot90(T_16n197566)*v(1)",
+        13
+      ],
+      [
+        73,
+        "T_16n197566",
+        "rot90(T_16n197566)*v(-1)",
+        13
+      ],
+      [
+        41,
+        "T_a",
+        "rot90(T_a)+h(1)",
+        12
+      ],
+      [
+        41,
+        "T_a",
+        "rot90(T_a)+h(-1)",
+        12
+      ],
+      [
+        39,
+        "P2m3_P2m5",
+        "vsum(P2m3,P2m5)*v(1)",
+        13
+      ],
+      [
+        33,
+        "P2m3_P2m5",
+        "vsum(P2m3,P2m5)*v(-1)",
+        13
+      ],
+      [
+        19,
+        "B3b_P2m3",
+        "vsum(B3b,P2m3)",
+        13
+      ],
+      [
+        17,
+        "T_a",
+        "T_a*v(1)",
+        12
+      ]
+    ]
+  },
+  "stats": {
+    "HxD:D_eq_0": 2,
+    "HxD:HIT": 8,
+    "HxD:out_of_range_c": 1,
+    "HxV:D_eq_0": 4,
+    "VxD:D_eq_0": 5
+  },
+  "total_hits": 8,
+  "counterexamples_count": 0,
+  "mult_hist": {
+    "4": 8
+  },
+  "slice_mult_hist": {
+    "4": 20,
+    "6": 6
+  },
+  "n_slices_hist": {
+    "3": 6,
+    "4": 2
+  },
+  "q_fixed_hist": {
+    "True": 8
+  },
+  "all_slices_fixed_hist": {
+    "True": 8
+  },
+  "delta_bad_nonzero": 0,
+  "max_simp_c_seen": 30,
+  "dist_slices_mult_qfixed_maxc": [
+    {
+      "n_slices": 3,
+      "mult": 4,
+      "Q_fixed": true,
+      "max_c": 30,
+      "count": 6
+    },
+    {
+      "n_slices": 4,
+      "mult": 4,
+      "Q_fixed": true,
+      "max_c": 30,
+      "count": 2
+    }
+  ],
+  "hits": [
+    {
+      "status": "HIT",
+      "regime": "HxD",
+      "label": "vsum(T_16n197566,P2m3) | vsum(P2m3,P2m5)*v(1)",
+      "pair_type": "HxD",
+      "kind": "R_x",
+      "raw_c": [
+        17,
+        13
+      ],
+      "simp_c": [
+        30,
+        30
+      ],
+      "hfk_s": 3.84,
+      "n_slices": 3,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-7": 4,
+        "-6": 4,
+        "-5": 6
+      },
+      "slice_fixed": {
+        "-7": true,
+        "-6": true,
+        "-5": true
+      },
+      "Q": [
+        12,
+        36,
+        70,
+        100,
+        130,
+        140,
+        130,
+        100,
+        70,
+        36,
+        12
+      ],
+      "D": [
+        12,
+        60,
+        130,
+        156,
+        104,
+        8,
+        -106,
+        -224,
+        -280,
+        -224,
+        -106,
+        8,
+        104,
+        156,
+        130,
+        60,
+        12
+      ],
+      "rk1": 453,
+      "rk2": 39
+    },
+    {
+      "status": "HIT",
+      "regime": "HxD",
+      "label": "vsum(T_16n197566,P2m3) | vsum(P2m3,P2m5)*v(1)",
+      "pair_type": "HxD",
+      "kind": "R_y",
+      "raw_c": [
+        17,
+        13
+      ],
+      "simp_c": [
+        30,
+        30
+      ],
+      "hfk_s": 4.0,
+      "n_slices": 3,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-7": 4,
+        "-6": 4,
+        "-5": 6
+      },
+      "slice_fixed": {
+        "-7": true,
+        "-6": true,
+        "-5": true
+      },
+      "Q": [
+        12,
+        36,
+        70,
+        100,
+        130,
+        140,
+        130,
+        100,
+        70,
+        36,
+        12
+      ],
+      "D": [
+        12,
+        60,
+        130,
+        156,
+        104,
+        8,
+        -106,
+        -224,
+        -280,
+        -224,
+        -106,
+        8,
+        104,
+        156,
+        130,
+        60,
+        12
+      ],
+      "rk1": 453,
+      "rk2": 39
+    },
+    {
+      "status": "HIT",
+      "regime": "HxD",
+      "label": "vsum(T_16n197566,P2m3) | vsum(P2m3,P2m5)*v(-1)",
+      "pair_type": "HxD",
+      "kind": "R_x",
+      "raw_c": [
+        17,
+        13
+      ],
+      "simp_c": [
+        30,
+        30
+      ],
+      "hfk_s": 7.22,
+      "n_slices": 3,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-7": 4,
+        "-6": 4,
+        "-5": 6
+      },
+      "slice_fixed": {
+        "-7": true,
+        "-6": true,
+        "-5": true
+      },
+      "Q": [
+        12,
+        36,
+        70,
+        100,
+        130,
+        140,
+        130,
+        100,
+        70,
+        36,
+        12
+      ],
+      "D": [
+        12,
+        60,
+        130,
+        156,
+        104,
+        8,
+        -106,
+        -224,
+        -280,
+        -224,
+        -106,
+        8,
+        104,
+        156,
+        130,
+        60,
+        12
+      ],
+      "rk1": 453,
+      "rk2": 33
+    },
+    {
+      "status": "HIT",
+      "regime": "HxD",
+      "label": "vsum(T_16n197566,P2m3) | vsum(P2m3,P2m5)*v(-1)",
+      "pair_type": "HxD",
+      "kind": "R_y",
+      "raw_c": [
+        17,
+        13
+      ],
+      "simp_c": [
+        29,
+        30
+      ],
+      "hfk_s": 4.67,
+      "n_slices": 3,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-7": 4,
+        "-6": 4,
+        "-5": 6
+      },
+      "slice_fixed": {
+        "-7": true,
+        "-6": true,
+        "-5": true
+      },
+      "Q": [
+        12,
+        36,
+        70,
+        100,
+        130,
+        140,
+        130,
+        100,
+        70,
+        36,
+        12
+      ],
+      "D": [
+        12,
+        60,
+        130,
+        156,
+        104,
+        8,
+        -106,
+        -224,
+        -280,
+        -224,
+        -106,
+        8,
+        104,
+        156,
+        130,
+        60,
+        12
+      ],
+      "rk1": 453,
+      "rk2": 33
+    },
+    {
+      "status": "HIT",
+      "regime": "HxD",
+      "label": "vsum(T_16n197566,P2m3) | vsum(B3b,P2m3)",
+      "pair_type": "HxD",
+      "kind": "R_x",
+      "raw_c": [
+        17,
+        13
+      ],
+      "simp_c": [
+        30,
+        29
+      ],
+      "hfk_s": 4.09,
+      "n_slices": 3,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-5": 4,
+        "-4": 4,
+        "-3": 4
+      },
+      "slice_fixed": {
+        "-5": true,
+        "-4": true,
+        "-3": true
+      },
+      "Q": [
+        12,
+        36,
+        64,
+        76,
+        80,
+        76,
+        64,
+        36,
+        12
+      ],
+      "D": [
+        -12,
+        -60,
+        -124,
+        -120,
+        -12,
+        108,
+        148,
+        144,
+        148,
+        108,
+        -12,
+        -120,
+        -124,
+        -60,
+        -12
+      ],
+      "rk1": 453,
+      "rk2": 19
+    },
+    {
+      "status": "HIT",
+      "regime": "HxD",
+      "label": "vsum(T_16n197566,P2m3) | vsum(B3b,P2m3)",
+      "pair_type": "HxD",
+      "kind": "R_y",
+      "raw_c": [
+        17,
+        13
+      ],
+      "simp_c": [
+        29,
+        30
+      ],
+      "hfk_s": 2.66,
+      "n_slices": 3,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-5": 4,
+        "-4": 4,
+        "-3": 4
+      },
+      "slice_fixed": {
+        "-5": true,
+        "-4": true,
+        "-3": true
+      },
+      "Q": [
+        12,
+        36,
+        64,
+        76,
+        80,
+        76,
+        64,
+        36,
+        12
+      ],
+      "D": [
+        -12,
+        -60,
+        -124,
+        -120,
+        -12,
+        108,
+        148,
+        144,
+        148,
+        108,
+        -12,
+        -120,
+        -124,
+        -60,
+        -12
+      ],
+      "rk1": 453,
+      "rk2": 19
+    },
+    {
+      "status": "HIT",
+      "regime": "HxD",
+      "label": "rot90(T_b) | T_a*v(-1)",
+      "pair_type": "HxD",
+      "kind": "R_x",
+      "raw_c": [
+        18,
+        12
+      ],
+      "simp_c": [
+        30,
+        30
+      ],
+      "hfk_s": 4.15,
+      "n_slices": 4,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-5": 4,
+        "-4": 4,
+        "-3": 4,
+        "-2": 6
+      },
+      "slice_fixed": {
+        "-5": true,
+        "-4": true,
+        "-3": true,
+        "-2": true
+      },
+      "Q": [
+        2,
+        2,
+        4,
+        6,
+        8,
+        6,
+        4,
+        2,
+        2
+      ],
+      "D": [
+        2,
+        6,
+        6,
+        4,
+        6,
+        2,
+        -14,
+        -24,
+        -14,
+        2,
+        6,
+        4,
+        6,
+        6,
+        2
+      ],
+      "rk1": 143,
+      "rk2": 83
+    },
+    {
+      "status": "HIT",
+      "regime": "HxD",
+      "label": "rot90(T_b) | T_a*v(-1)",
+      "pair_type": "HxD",
+      "kind": "R_y",
+      "raw_c": [
+        18,
+        12
+      ],
+      "simp_c": [
+        30,
+        30
+      ],
+      "hfk_s": 10.3,
+      "n_slices": 4,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-5": 4,
+        "-4": 4,
+        "-3": 4,
+        "-2": 6
+      },
+      "slice_fixed": {
+        "-5": true,
+        "-4": true,
+        "-3": true,
+        "-2": true
+      },
+      "Q": [
+        2,
+        2,
+        4,
+        6,
+        8,
+        6,
+        4,
+        2,
+        2
+      ],
+      "D": [
+        2,
+        6,
+        6,
+        4,
+        6,
+        2,
+        -14,
+        -24,
+        -14,
+        2,
+        6,
+        4,
+        6,
+        6,
+        2
+      ],
+      "rk1": 143,
+      "rk2": 83
+    }
+  ]
+}
