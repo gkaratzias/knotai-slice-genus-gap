@@ -1,0 +1,20 @@
+{
+  "t_ckmc_raw_crossings": 36,
+  "t_ckmc_raw_matching": [
+    "V",
+    0
+  ],
+  "t_ckmc_simp_crossings": 36,
+  "t_ckmc_simp_matching": [
+    "V",
+    0
+  ],
+  "stats": {
+    "skipped_large": 25,
+    "link": 21,
+    "D_eq_0": 14,
+    "bad_pd": 9
+  },
+  "hits": [],
+  "elapsed_s": 65.5
+}

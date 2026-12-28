@@ -1,0 +1,108 @@
+{
+  "elapsed_s": 65.5,
+  "stats": {
+    "pair_same": 20,
+    "pair_distinct": 4,
+    "HIT_mult_4": 4,
+    "link": 48,
+    "skipped_large": 6
+  },
+  "hits": [
+    {
+      "partner": "pretz(3,-3)",
+      "partner_matching": "H",
+      "kind": "R_y",
+      "simp_c": [
+        42,
+        42
+      ],
+      "delta_bad": 0,
+      "mult_t_plus_1": 4,
+      "Q_fixed": true,
+      "Q": [
+        4,
+        4,
+        4
+      ],
+      "slice_mults": {
+        "-3": 4,
+        "-2": 4,
+        "-1": 4
+      },
+      "all_slices_fixed": true
+    },
+    {
+      "partner": "pretz(3,-3)",
+      "partner_matching": "H",
+      "kind": "R_z",
+      "simp_c": [
+        42,
+        42
+      ],
+      "delta_bad": 0,
+      "mult_t_plus_1": 4,
+      "Q_fixed": true,
+      "Q": [
+        4,
+        4,
+        4
+      ],
+      "slice_mults": {
+        "-3": 4,
+        "-2": 4,
+        "-1": 4
+      },
+      "all_slices_fixed": true
+    },
+    {
+      "partner": "pretz(3,-5)",
+      "partner_matching": "H",
+      "kind": "R_y",
+      "simp_c": [
+        44,
+        44
+      ],
+      "delta_bad": 0,
+      "mult_t_plus_1": 4,
+      "Q_fixed": true,
+      "Q": [
+        4,
+        4,
+        8,
+        4,
+        4
+      ],
+      "slice_mults": {
+        "-4": 4,
+        "-3": 4,
+        "-2": 4
+      },
+      "all_slices_fixed": true
+    },
+    {
+      "partner": "pretz(3,-5)",
+      "partner_matching": "H",
+      "kind": "R_z",
+      "simp_c": [
+        44,
+        44
+      ],
+      "delta_bad": 0,
+      "mult_t_plus_1": 4,
+      "Q_fixed": true,
+      "Q": [
+        4,
+        4,
+        8,
+        4,
+        4
+      ],
+      "slice_mults": {
+        "-4": 4,
+        "-3": 4,
+        "-2": 4
+      },
+      "all_slices_fixed": true
+    }
+  ]
+}
