@@ -6,7 +6,7 @@ Reproducible code, data-audit utilities, and working-paper draft for evaluating 
 
 - **Phase 1 (Survey):** *Knot Theory and Artificial Intelligence: A Conceptual and Bibliographic Survey of Machine Learning in Low-Dimensional Topology (2019–2026)* — DOI: `10.5281/zenodo.24989032`
 - **Phase 2 (Preprint v1.0):** *Predicting the Four-Dimensional Smooth Slice Genus from Classical Knot Invariants: An Explainable Machine Learning Study on KnotInfo* — DOI: `10.5281/zenodo.24989515`
-- **Phase 4 (`v4_discovery`, Preprint):** *Residual Learning of the Smooth Slice-Genus Gap: Rediscovering Classical Obstructions and Outperforming Concordance Bounds on 12,946 Prime Knots* — DOI: `10.5281/zenodo.25642303` ([Zenodo](https://zenodo.org/records/25642303))
+- **Phase 4 (`v4_discovery`, Preprint):** *Residual Learning of the Smooth Slice-Genus Gap: Rediscovering Classical Obstructions and Outperforming Concordance Bounds on 12,946 Prime Knots* — [`v4_discovery/KnotAI_Phase4_Paper.pdf`](v4_discovery/KnotAI_Phase4_Paper.pdf) | [`paper_v4.tex`](v4_discovery/paper_v4.tex) | DOI: `10.5281/zenodo.25642303` ([Zenodo](https://zenodo.org/records/25642303))
 - **Phase 7–9 (`v7_open_problems`, `v8_livingston_hunt`, `v9_deep_structure`, Research Note v3.2):** *Empirical $(t+1)^4$ Divisibility of $\Delta\widehat{\mathrm{HFK}}(A)$ Under 4-Strand Conway Mutation vs. a Known Genus-2 Mutant Pair* — [`v7_open_problems/KnotAI_Mutant_HFK_Note.pdf`](v7_open_problems/KnotAI_Mutant_HFK_Note.pdf) | [`mutant_hfk_discovery.md`](v7_open_problems/mutant_hfk_discovery.md) | Concept DOI: `10.5281/zenodo.25653974` (v1: `25653975`, v2: `25662723`; [Zenodo](https://doi.org/10.5281/zenodo.25653974))
 - **Latest Preprint (LaTeX, Dec 2026):** *On $(t+1)^4$-Divisibility of Alexander-Collapsed Knot Floer Differences under Conway Mutation: Proven Reductions, Cross-Slope Grading Calibration, and Computational Evidence* — [`paper_mutation_divisibility/paper.tex`](paper_mutation_divisibility/paper.tex)
 
@@ -47,12 +47,22 @@ knotai-slice-genus-gap/
 ├── paper_mutation_divisibility/
 │   ├── paper.tex                     # Honest arXiv-ready LaTeX preprint (Dec 2026)
 │   └── README.md                     # Build & source index
+├── v4_discovery/
+│   ├── KnotAI_Phase4_Paper.pdf       # Phase 4 preprint PDF
+│   ├── paper_v4.tex                  # Phase 4 LaTeX source
+│   └── build_pdf_v4.py               # PDF builder + feature extraction scripts
+├── v5_rigor/                         # Fox-Milnor & 13c rigor enrichment scripts
+├── v6_conway_frontier/               # 19 unsolved knots audit & SnapPy HFK extraction
 ├── v7_open_problems/
 │   ├── KnotAI_Mutant_HFK_Note.pdf    # Research Note v3.2 PDF
 │   ├── mutant_hfk_discovery.md       # Research Note v3.2 source
 │   └── build_pdf_mutant_note.py      # PDF builder
 ├── v8_livingston_hunt/               # 14c mutant census & verification scripts
 ├── v9_deep_structure/
+│   ├── proof_blueprint.md            # Structural blueprint & earlier reductions
+│   ├── counterexamples_and_audit/    # Audits & mirror-normalization checks
+│   ├── lemma_d_hunt/                 # Lemma D searches & symmetry checks
+│   ├── peculiar_modules/             # Peculiar-module computation helpers
 │   ├── case3b_hunt/                  # 760 verified D-H / D-V / control pairs
 │   ├── case3b_round2/                # Composite 2-mutation refutation & pure-3b tests
 │   ├── zibrowius_tests/              # Non-algebraic kht++ (T_CKMC, T_16n197566, T_a, T_b) & cap-trivial
@@ -62,7 +72,8 @@ knotai-slice-genus-gap/
 │   ├── proof_attack_final3/          # Mapping cone, Euler/Beatty, 4n-rank, odd-ab checks
 │   ├── proof_attack_final4/          # Single-d2 vanishing proof, 1909.04267 & 1712.05050 audits, 30c hunt
 │   ├── proof_attack_final5/          # Literature audit & c0(p/q) slope-independence proof
-│   └── proof_attack_final6/          # Missing Lemma A, Γ₀(2) H3b laws, odd-ab parity, 3-weightings & 2-comp
+│   ├── proof_attack_final6/          # Missing Lemma A, Γ₀(2) H3b laws, odd-ab parity, 3-weightings & 2-comp
+│   └── results/                      # Saved JSON outputs for v9 scripts
 ├── results_v3/
 │   └── .gitkeep                      # Auto-generated JSON, CSV & PNG outputs
 ├── experiment_phase3_v3.py           # Final reproducible Phase 3 experiment script
