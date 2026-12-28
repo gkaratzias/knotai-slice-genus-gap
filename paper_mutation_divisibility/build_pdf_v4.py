@@ -367,9 +367,14 @@ def build_pdf():
     # References
     story.append(Paragraph("References", st["H1"]))
     for ref in [
+        "[HRW16] J. Hanselman, J. Rasmussen, and L. Watson, <i>Bordered Floer homology for manifolds with torus boundary via immersed curves</i>, arXiv:1604.03466.",
+        "[KWZ19] A. Kotelskiy, L. Watson, and C. B. Zibrowius, <i>Immersed curves in Khovanov homology</i>, arXiv:1910.14584v2.",
+        "[KWZ21] A. Kotelskiy, L. Watson, and C. B. Zibrowius, <i>Thin links and Conway spheres</i>, arXiv:2105.06308v3.",
+        "[LMZ22] T. Lidman, A. H. Moore, and C. B. Zibrowius, <i>L-space knots have no essential Conway spheres</i>, Geom. Topol. <b>26</b> (2022) (arXiv:2006.03521v2).",
         "[OS08] P. Ozsv&aacute;th and Z. Szab&oacute;, <i>Holomorphic disks, link invariants and the multi-variable Alexander polynomial</i>, Algebr. Geom. Topol. <b>8</b> (2008), 615&ndash;692 (arXiv:math/0512286).",
         "[PV16] I. Petkova and V. V&eacute;rtesi, <i>Combinatorial tangle Floer homology</i>, Geom. Topol. <b>20</b> (2016), 3219&ndash;3332 (arXiv:1410.2161).",
         "[Zib20] C. B. Zibrowius, <i>Peculiar modules for 4-ended tangles</i>, J. Topol. <b>13</b> (2020), 77&ndash;158 (arXiv:1712.05050v3).",
+        "[Zib22] C. B. Zibrowius, <i>Heegaard Floer multicurves of double tangles</i>, arXiv:2212.08501v2.",
         "[Zib23] C. B. Zibrowius, <i>On symmetries of peculiar modules; or, &delta;-graded link Floer homology is mutation invariant</i>, J. Eur. Math. Soc. <b>25</b> (2023), 2949&ndash;3006 (arXiv:1909.04267v2).",
     ]:
         story.append(Paragraph(ref, st["Ref"]))
