@@ -8,6 +8,24 @@ Reproducible code, data-audit utilities, and working-paper draft for evaluating 
 - **Phase 2 (Preprint v1.0):** *Predicting the Four-Dimensional Smooth Slice Genus from Classical Knot Invariants: An Explainable Machine Learning Study on KnotInfo* — DOI: `10.5281/zenodo.24989515`
 - **Phase 4 (`v4_discovery`, Preprint):** *Residual Learning of the Smooth Slice-Genus Gap: Rediscovering Classical Obstructions and Outperforming Concordance Bounds on 12,946 Prime Knots* — DOI: `10.5281/zenodo.25642303` ([Zenodo](https://zenodo.org/records/25642303))
 - **Phase 7–9 (`v7_open_problems`, `v8_livingston_hunt`, `v9_deep_structure`, Research Note v3.2):** *Empirical $(t+1)^4$ Divisibility of $\Delta\widehat{\mathrm{HFK}}(A)$ Under 4-Strand Conway Mutation vs. a Known Genus-2 Mutant Pair* — Concept DOI: `10.5281/zenodo.25653974` (v1: `25653975`, v2: `25662723`; [Zenodo](https://doi.org/10.5281/zenodo.25653974))
+- **Latest Preprint (LaTeX, Dec 2026):** *On $(t+1)^4$-Divisibility of Alexander-Collapsed Knot Floer Differences under Conway Mutation: Proven Reductions, Cross-Slope Grading Calibration, and Computational Evidence* — [`paper_mutation_divisibility/paper.tex`](paper_mutation_divisibility/paper.tex)
+
+## Current Status of the $(t+1)^4$ Conway Mutation Investigation
+
+Full conjecture: for mirror-aligned Conway mutant knots $(K_1, K_2)$ in $S^3$, $(t+1)^4 \mid D_\delta(t)$ on every $\delta$-slice (**open**).
+
+- **Proved (unconditional):**
+  - Single-$d_2$ vanishing $H_{d_2 \neq 2}(\mathrm{Mor}(\mathfrak{r}(p/q), b_1)) = 0$ for all coprime $(p,q)$ ($p$ odd, $q \ge 0$), closing the $\chi_n(u)$ cone and Beatty/Euler closed forms (`v9_deep_structure/proof_attack_final4/sub1_single_d2_vanishing/`).
+  - $\Gamma_0(2)$-equivariant rank and half-width laws for rational and irrational peculiar-module curves (`v9_deep_structure/proof_attack_final6/h3b_halfwidth_proof/`, 530/530 checks).
+  - $n$-by-$n$ parity theorem showing only even-index irrational curves $i_n$ can theoretically yield multiplicity $2$ at $t=-1$ (`v9_deep_structure/proof_attack_final6/exclude_odd_ab/`).
+  - Orthogonal-basis theorem for the three balanced weightings $\{w_H, w_V, w_D\}$ giving a unique two-variable shift for 4-ended tangles without closed components (`v9_deep_structure/proof_attack_final6/three_weightings_and_2comp/`).
+- **Proved (conditional reduction):**
+  - Slope-independence of the gluing shift $c_0(p/q) = -a_0$ from relative additivity (`[PQMod]`, Thm. 5.9), closed-link conjugation symmetry, and per-slope univariate symmetry (`v9_deep_structure/proof_attack_final5/c0_direct_proof/`).
+  - Per-slope univariate conjugation symmetry from Zibrowius Theorems 0.2 & 0.9/6.1 + $\Phi_w$ collapse (`v9_deep_structure/proof_attack_final6/missing_lemma_a/`, pending Lemma A.1).
+- **Primary-Source Audits:** Direct LaTeX source audits of `arXiv:1909.04267v2` (`sub2_arxiv_1909_04267_audit`), `arXiv:1712.05050v3` (`sub4_arxiv_1712_05050_audit`), and broader literature (`c0_lit_audit`).
+- **Refuted Intermediate Claims:** Naive linear half-width formulas (`r(p/(p±1))` has constant $\mathrm{hw}=2$), fixed-sign $Q(t)$ for composite 2-mutation knots (`case3b_round2`), individual $f_{s,n}=\bar{f}_{s,n}$ (`P(2,-3)`), and ruling out odd $(a,b)$ via $A_w$ parity / $\Delta(1)$ / $\det(-1)$ / knot integrality.
+- **Verified Computationally (0 counterexamples across all cohorts, reported separately):** $\le 14$c Conway ($541$), $14$c $\Delta g_3=0$ ($471$), `case3b_hunt` ($760$ pairs / $1{,}568$ slices), Zibrowius `kht++` non-algebraic tangles incl. $T_{\mathrm{CKMC}}$ & $T_{16n197566}\mid T_b$ ($12$), cap-trivial doubled knots ($84$, all $D=0$), pure 3b ($3{,}342$, all $D=0$), pure-$H$ probes ($488$), $v_s=v_w$ non-algebraic hits up to $30$c / $\mathrm{rk}\le 453$ ($22$ hits / $82$ slices), $102/102$ real knot closures, and $52/52$ real 2-component link closures ($\Delta_L$ / Torres symmetry).
+- **Open:** Lemma A.1, elementary closed form for $\mathrm{hw}_r(p/q)$ without Beatty walks & formal cocycle proof of $2n(u+u^{-1})$, excluding even-$n$ odd-$(a,b)$ cancellations in real $\mathrm{HFT}(T)$, full $\widehat{\mathrm{HFL}}$ for 2-component links, and extension from 3D ($\widehat{\mathrm{HFK}}$) to 4D ($\mathrm{CFK}^-$, $\tau$, $g_4$).
 
 ## Key Methodological Features
 
@@ -23,12 +41,26 @@ Reproducible code, data-audit utilities, and working-paper draft for evaluating 
 ```text
 knotai-slice-genus-gap/
 ├── data/
-│   └── .gitkeep              # Place knotinfo_data.csv here
+│   └── .gitkeep                      # Place knotinfo_data.csv here
 ├── paper/
-│   └── paper_draft.md        # Working paper ready for Overleaf / Markdown / PDF
+│   └── paper_draft.md                # Earlier Phase 3 working paper
+├── paper_mutation_divisibility/
+│   ├── paper.tex                     # Honest arXiv-ready LaTeX preprint (Dec 2026)
+│   └── README.md                     # Build & source index
+├── v9_deep_structure/
+│   ├── case3b_hunt/                  # 760 verified D-H / D-V / control pairs
+│   ├── case3b_round2/                # Composite 2-mutation refutation & pure-3b tests
+│   ├── zibrowius_tests/              # Non-algebraic kht++ (T_CKMC, T_16n197566, T_a, T_b) & cap-trivial
+│   ├── proof_attack_blindspots/      # Initial rational-closure & χ_n reductions
+│   ├── proof_attack_final/           # χ_n, Γ₀(2), Case C, and pure-3b checks
+│   ├── proof_attack_final2/          # Jump probe, cross-slope lift, P(2,-3) V-vs-D asymmetry
+│   ├── proof_attack_final3/          # Mapping cone, Euler/Beatty, 4n-rank, odd-ab checks
+│   ├── proof_attack_final4/          # Single-d2 vanishing proof, 1909.04267 & 1712.05050 audits, 30c hunt
+│   ├── proof_attack_final5/          # Literature audit & c0(p/q) slope-independence proof
+│   └── proof_attack_final6/          # Missing Lemma A, Γ₀(2) H3b laws, odd-ab parity, 3-weightings & 2-comp
 ├── results_v3/
-│   └── .gitkeep              # Auto-generated JSON, CSV & PNG outputs
-├── experiment_phase3_v3.py   # Final reproducible experiment script
+│   └── .gitkeep                      # Auto-generated JSON, CSV & PNG outputs
+├── experiment_phase3_v3.py           # Final reproducible Phase 3 experiment script
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -68,7 +100,8 @@ Code and paper draft are released under CC-BY-4.0 / MIT. Please also cite the Kn
 ### Research
 **Knot Floer homology of mutant knots** (independent research, 2026)  
 Conjecture (unproven): for Conway mutants, $(t+1)^4$ divides the difference of the Alexander-graded $\widehat{\mathrm{HFK}}$ ranks.
-- Note (always latest version): https://doi.org/10.5281/zenodo.25653974
+- Preprint (LaTeX, Dec 2026): [`paper_mutation_divisibility/paper.tex`](paper_mutation_divisibility/paper.tex)
+- Note (always latest Zenodo version): https://doi.org/10.5281/zenodo.25653974
 - Code and data: https://github.com/gkaratzias/knotai-slice-genus-gap
 
 ### Education
