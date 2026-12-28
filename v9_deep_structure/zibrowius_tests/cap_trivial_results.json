@@ -1,0 +1,14 @@
+{
+  "elapsed_s": 37.1,
+  "certified_cap_trivial": [
+    "d(3_1)",
+    "d(4_1)",
+    "d(5_1)",
+    "d(5_2)"
+  ],
+  "stats": {
+    "distinct_D_eq_0": 84,
+    "link": 72
+  },
+  "hits": []
+}
