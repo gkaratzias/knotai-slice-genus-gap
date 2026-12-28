@@ -1,0 +1,275 @@
+{
+  "elapsed_s": 141.6,
+  "parsed": {
+    "T_16n197566": {
+      "crossings": 12,
+      "matching": [
+        "H",
+        0
+      ]
+    },
+    "T_a": {
+      "crossings": 11,
+      "matching": [
+        "V",
+        0
+      ]
+    },
+    "T_b": {
+      "crossings": 18,
+      "matching": [
+        "V",
+        0
+      ]
+    },
+    "T_CKMC": {
+      "crossings": 36,
+      "matching": [
+        "V",
+        0
+      ]
+    }
+  },
+  "stats": {
+    "link": 225,
+    "pair_same": 96,
+    "distinct_D_eq_0": 58,
+    "skipped_large": 9,
+    "HIT": 8,
+    "bad_pd": 9
+  },
+  "hits": [
+    {
+      "status": "HIT",
+      "label": "T_16n197566 | T_b",
+      "kind": "R_x",
+      "simp_c": [
+        30,
+        30
+      ],
+      "delta_bad": 0,
+      "mult_t_plus_1": 4,
+      "Q_fixed": true,
+      "Q": [
+        4,
+        12,
+        28,
+        40,
+        48,
+        40,
+        28,
+        12,
+        4
+      ],
+      "slice_mults": {
+        "-5": 4,
+        "-4": 4,
+        "-3": 4,
+        "-2": 6
+      },
+      "all_slices_fixed": true
+    },
+    {
+      "status": "HIT",
+      "label": "T_16n197566 | T_b",
+      "kind": "R_z",
+      "simp_c": [
+        30,
+        30
+      ],
+      "delta_bad": 0,
+      "mult_t_plus_1": 4,
+      "Q_fixed": true,
+      "Q": [
+        4,
+        12,
+        28,
+        40,
+        48,
+        40,
+        28,
+        12,
+        4
+      ],
+      "slice_mults": {
+        "-5": 4,
+        "-4": 4,
+        "-3": 4,
+        "-2": 6
+      },
+      "all_slices_fixed": true
+    },
+    {
+      "status": "HIT",
+      "label": "T_16n197566 | T_b+v(1)",
+      "kind": "R_x",
+      "simp_c": [
+        31,
+        31
+      ],
+      "delta_bad": 0,
+      "mult_t_plus_1": 4,
+      "Q_fixed": true,
+      "Q": [
+        4,
+        8,
+        16,
+        24,
+        36,
+        40,
+        36,
+        24,
+        16,
+        8,
+        4
+      ],
+      "slice_mults": {
+        "-7": 4,
+        "-6": 4,
+        "-5": 4,
+        "-4": 6
+      },
+      "all_slices_fixed": true
+    },
+    {
+      "status": "HIT",
+      "label": "T_16n197566 | T_b+v(1)",
+      "kind": "R_z",
+      "simp_c": [
+        31,
+        31
+      ],
+      "delta_bad": 0,
+      "mult_t_plus_1": 4,
+      "Q_fixed": true,
+      "Q": [
+        4,
+        8,
+        16,
+        24,
+        36,
+        40,
+        36,
+        24,
+        16,
+        8,
+        4
+      ],
+      "slice_mults": {
+        "-7": 4,
+        "-6": 4,
+        "-5": 4,
+        "-4": 6
+      },
+      "all_slices_fixed": true
+    },
+    {
+      "status": "HIT",
+      "label": "T_16n197566 | T_b+v(-1)",
+      "kind": "R_x",
+      "simp_c": [
+        31,
+        31
+      ],
+      "delta_bad": 0,
+      "mult_t_plus_1": 4,
+      "Q_fixed": true,
+      "Q": [
+        4,
+        8,
+        16,
+        24,
+        36,
+        40,
+        36,
+        24,
+        16,
+        8,
+        4
+      ],
+      "slice_mults": {
+        "-7": 4,
+        "-6": 4,
+        "-5": 4,
+        "-4": 6
+      },
+      "all_slices_fixed": true
+    },
+    {
+      "status": "HIT",
+      "label": "T_16n197566 | T_b+v(-1)",
+      "kind": "R_z",
+      "simp_c": [
+        31,
+        31
+      ],
+      "delta_bad": 0,
+      "mult_t_plus_1": 4,
+      "Q_fixed": true,
+      "Q": [
+        4,
+        8,
+        16,
+        24,
+        36,
+        40,
+        36,
+        24,
+        16,
+        8,
+        4
+      ],
+      "slice_mults": {
+        "-7": 4,
+        "-6": 4,
+        "-5": 4,
+        "-4": 6
+      },
+      "all_slices_fixed": true
+    },
+    {
+      "status": "HIT",
+      "label": "T_a | pretz(-3,5)",
+      "kind": "R_y",
+      "simp_c": [
+        19,
+        19
+      ],
+      "delta_bad": 0,
+      "mult_t_plus_1": 4,
+      "Q_fixed": true,
+      "Q": [
+        2,
+        0,
+        2
+      ],
+      "slice_mults": {
+        "1": 4,
+        "2": 4
+      },
+      "all_slices_fixed": true
+    },
+    {
+      "status": "HIT",
+      "label": "T_a | pretz(-3,5)",
+      "kind": "R_z",
+      "simp_c": [
+        19,
+        19
+      ],
+      "delta_bad": 0,
+      "mult_t_plus_1": 4,
+      "Q_fixed": true,
+      "Q": [
+        2,
+        0,
+        2
+      ],
+      "slice_mults": {
+        "1": 4,
+        "2": 4
+      },
+      "all_slices_fixed": true
+    }
+  ]
+}
