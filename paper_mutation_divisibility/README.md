@@ -2,7 +2,7 @@
 
 LaTeX preprint and compiled PDF for the Conway mutation `(t+1)^4`-divisibility investigation (**v4.1**, Dec 29, 2026; data commit `cf21763`; supersedes v4.0 `10.5281/zenodo.25730365`).
 
-**Zenodo (v4.0):** https://doi.org/10.5281/zenodo.25730365
+**Zenodo (Version 4.1):** https://doi.org/10.5281/zenodo.25770101 (supersedes v4.0: https://doi.org/10.5281/zenodo.25730365)
 
 ## Files
 
