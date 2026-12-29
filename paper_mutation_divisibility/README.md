@@ -8,7 +8,7 @@ LaTeX preprint and compiled PDF for the Conway mutation `(t+1)^4`-divisibility i
 
 - `KnotAI_Mutant_HFK_Preprint_v4.pdf` — Compiled 3-page PDF preprint (built via `build_pdf_v4.py` using ReportLab).
 - `build_pdf_v4.py` — Pure-Python PDF builder for `KnotAI_Mutant_HFK_Preprint_v4.pdf`.
-- `paper.tex` — arXiv-ready `amsart` LaTeX manuscript clearly separating `PROVEN`, `VERIFIED`, `REFUTED`, and `OPEN` statements (includes AI-use disclosure and acknowledgements).
+- `paper.tex` — arXiv-ready `amsart` LaTeX manuscript clearly separating `PROVEN`, `VERIFIED`, `REFUTED`, and `OPEN` statements.
 
 ## Known Non-Passing / Exploratory Scripts in `proof_attack_final4`–`final6`
 

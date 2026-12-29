@@ -371,15 +371,7 @@ def build_pdf():
         st["Body"],
     ))
 
-    # AI use & Acknowledgements
-    story.append(Paragraph("Use of AI Tools", st["H2"]))
-    story.append(Paragraph(
-        "AI assistants, including Claude (Anthropic) and Gemini / Antigravity (Google DeepMind), were used "
-        "extensively to write code, run computational experiments, explore proof strategies, audit primary sources, "
-        "and draft text. The author takes full responsibility for the content. Not all formal arguments have been "
-        "independently checked by a human expert.",
-        st["Body"],
-    ))
+    # Acknowledgements
     story.append(Paragraph("Acknowledgements", st["H2"]))
     story.append(Paragraph(
         "The author thanks Prof. Claudius Zibrowius (Ruhr-Universit&auml;t Bochum) for helpful correspondence "
