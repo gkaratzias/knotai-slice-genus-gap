@@ -379,8 +379,8 @@ def build_pdf():
     # Acknowledgements
     story.append(Paragraph("Acknowledgements", st["H2"]))
     story.append(Paragraph(
-        "The author thanks Prof. Claudius Zibrowius (Ruhr-Universit&auml;t Bochum) for helpful correspondence "
-        "suggesting non-algebraic tangles (in particular <i>T</i><sub>CKMC</sub>) and cap-trivial tangles as test cases.",
+        "The tangle <i>T</i><sub>CKMC</sub> is taken from the examples accompanying [KWZ21]. "
+        "The choice of some test cases was suggested in private correspondence.",
         st["Body"],
     ))
 
