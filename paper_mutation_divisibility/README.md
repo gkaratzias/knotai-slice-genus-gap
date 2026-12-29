@@ -12,10 +12,16 @@ LaTeX preprint and compiled PDF for the Conway mutation `(t+1)^4`-divisibility i
 
 ## Known Non-Passing / Exploratory Scripts in `proof_attack_final4`–`final6`
 
-Out of the exploratory and verification scripts under `v9_deep_structure/proof_attack_final4`–`final6`, the following are known to exit non-zero and are documented honestly:
-- `proof_attack_final6/missing_lemma_a/02_check_Dtau_midpoint_and_tangles.py` — exits `1` on its `tau(b_1) == tau(d_1)` check (open sub-gap related to Lemma A.1).
-- `proof_attack_final4/sub3_deep_odd_ab_hunt/03_targeted_vxd_hxv_31_40c.py` — exits `1` only on `assert total_hits >= 1` (`8` completed `30c` `VxD` checks all returned `D = 0`).
-- `proof_attack_final6/exclude_odd_ab/02_exact_in_im_and_M_odd_invariants.py` — early draft superseded by `03_check_delta1_and_real_M_odd.py` (`EXIT = 0`).
+Local audit of 36 non-sweep scripts under `v9_deep_structure/proof_attack_final4`–`final6`: **29 passed**, **7 exited non-zero**:
+- `proof_attack_final6/missing_lemma_a/02_check_Dtau_midpoint_and_tangles.py` — `AssertionError: FAIL: r(tau(b1)) != tau(d1) for w_H!` (open diagnostic related to Lemma A.1).
+- `proof_attack_final4/sub1_single_d2_vanishing/07_find_p2_bijection.py` — `IndexError` (exploratory probe; superseded by `12_verify_all_proof_identities.py`, which passes).
+- `proof_attack_final6/exclude_odd_ab/02_exact_in_im_and_M_odd_invariants.py` — `AssertionError: Delta(1)=17` (sign bug; superseded by `03_check_delta1_and_real_M_odd.py`, which passes).
+- `proof_attack_final6/h3b_halfwidth_proof/04_discover_hw_r_formula.py` — `AssertionError` (exploratory probe; superseded by `09_verify_all_h3b_proof.py`, which passes).
+- `proof_attack_final6/h3b_halfwidth_proof/05_verify_hw_r_exact.py` — `AssertionError: FAIL r(11/4): actual=2, pred=4` (refuted naive formula; superseded by `09_verify_all_h3b_proof.py`).
+- `proof_attack_final6/h3b_halfwidth_proof/07_verify_true_h3b.py` — `AssertionError: FAIL b1 for -9/5` (early draft; superseded by `09_verify_all_h3b_proof.py`).
+- `proof_attack_final6/h3b_halfwidth_proof/08_inspect_minus9_5_and_run_all.py` — `ValueError: not enough values to unpack` (debug helper; superseded by `09_verify_all_h3b_proof.py`).
+
+Additionally, `proof_attack_final4/sub3_deep_odd_ab_hunt/03_targeted_vxd_hxv_31_40c.py` (long sweep) exits `1` only on `assert total_hits >= 1` (`8` completed `30c` `VxD` checks all returned `D = 0`).
 
 ## Source Verification Folders in This Repo
 
