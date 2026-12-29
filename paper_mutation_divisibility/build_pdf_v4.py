@@ -30,7 +30,7 @@ def add_page_number(canvas, doc):
     if doc.page > 1:
         canvas.setFont("Times-Italic", 7.8)
         canvas.drawString(2.0 * cm, A4[1] - 1.15 * cm,
-                          "Karatzias — (t+1)^4-Divisibility of Mutant HFK Differences (Preprint v4.1)")
+                          "Karatzias — (t+1)^4-Divisibility of Mutant HFK Differences (Preprint v4.0)")
         canvas.drawRightString(A4[0] - 2.0 * cm, A4[1] - 1.15 * cm, "Dec 29, 2026")
     canvas.restoreState()
 
@@ -115,8 +115,8 @@ def build_pdf():
         st["Authors"],
     ))
     story.append(Paragraph(
-        "Preprint Version 4.1 &bull; December 29, 2026 &bull; "
-        "Concept DOI: 10.5281/zenodo.25653974 (supersedes v4.0: 10.5281/zenodo.25730365)<br/>"
+        "Preprint Version 4.0 &bull; December 29, 2026 &bull; "
+        "Concept DOI: 10.5281/zenodo.25653974 (supersedes v3.2: 10.5281/zenodo.25667325)<br/>"
         "Repository: github.com/gkaratzias/knotai-slice-genus-gap (commit 76c705a)",
         st["Meta"],
     ))

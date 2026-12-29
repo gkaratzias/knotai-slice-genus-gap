@@ -1,6 +1,6 @@
 # `paper_mutation_divisibility`
 
-LaTeX preprint and compiled PDF for the Conway mutation `(t+1)^4`-divisibility investigation (**v4.1**, Dec 29, 2026; supersedes v4.0 on commit `76c705a`).
+LaTeX preprint and compiled PDF for the Conway mutation `(t+1)^4`-divisibility investigation (**v4.0**, revised Dec 29, 2026; based on commit `76c705a`).
 
 **Zenodo (v4.0):** https://doi.org/10.5281/zenodo.25730365
 
