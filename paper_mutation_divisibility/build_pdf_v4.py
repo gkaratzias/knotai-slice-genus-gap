@@ -30,8 +30,8 @@ def add_page_number(canvas, doc):
     if doc.page > 1:
         canvas.setFont("Times-Italic", 7.8)
         canvas.drawString(2.0 * cm, A4[1] - 1.15 * cm,
-                          "Karatzias — (t+1)^4-Divisibility of Mutant HFK Differences (Preprint v4.0)")
-        canvas.drawRightString(A4[0] - 2.0 * cm, A4[1] - 1.15 * cm, "Dec 28, 2026")
+                          "Karatzias — (t+1)^4-Divisibility of Mutant HFK Differences (Preprint v4.1)")
+        canvas.drawRightString(A4[0] - 2.0 * cm, A4[1] - 1.15 * cm, "Dec 29, 2026")
     canvas.restoreState()
 
 
@@ -95,8 +95,8 @@ def build_pdf():
         pagesize=A4,
         leftMargin=2.0 * cm,
         rightMargin=2.0 * cm,
-        topMargin=1.9 * cm,
-        bottomMargin=1.8 * cm,
+        topMargin=1.65 * cm,
+        bottomMargin=1.55 * cm,
         title="On (t+1)^4-Divisibility of Alexander-Collapsed Knot Floer Differences under Conway Mutation (v4.0)",
         author="George Karatzias",
     )
@@ -115,8 +115,8 @@ def build_pdf():
         st["Authors"],
     ))
     story.append(Paragraph(
-        "Preprint Version 4.0 &bull; December 28, 2026 &bull; "
-        "Concept DOI: 10.5281/zenodo.25653974 (supersedes v3.2: 10.5281/zenodo.25667325)<br/>"
+        "Preprint Version 4.1 &bull; December 29, 2026 &bull; "
+        "Concept DOI: 10.5281/zenodo.25653974 (supersedes v4.0: 10.5281/zenodo.25730365)<br/>"
         "Repository: github.com/gkaratzias/knotai-slice-genus-gap (commit 76c705a)",
         st["Meta"],
     ))
@@ -145,7 +145,8 @@ def build_pdf():
     story.append(Paragraph(
         "<b>Epistemic Notice:</b> The full conjecture remains <b>OPEN</b>. Every theorem, proposition, "
         "refutation, and computational table in this preprint is audited against runnable scripts and "
-        "primary LaTeX sources in <i>gkaratzias/knotai-slice-genus-gap</i> (commit 76c705a).",
+        "primary LaTeX sources in <i>gkaratzias/knotai-slice-genus-gap</i> (commit 76c705a). "
+        "Not all formal arguments have been independently checked by a human expert.",
         st["StatusBox"],
     ))
 
@@ -163,7 +164,9 @@ def build_pdf():
         "For every pair of Conway mutant knots (<i>K</i><sub>1</sub>, <i>K</i><sub>2</sub>) in <i>S</i><sup>3</sup> "
         "with mirror-aligned &delta;-gradings, (<i>t</i> + 1)<sup>4</sup> | <i>D</i><sub>&delta;</sub>(<i>t</i>) "
         "in <b>Z</b>[<i>t</i><sup>&plusmn;1</sup>] on every &delta;-slice. Whenever <i>D</i>(<i>t</i>) &ne; 0, "
-        "the factor (<i>t</i>&minus;1)<sup>2</sup> follows automatically from Alexander invariance and palindromicity.",
+        "the factor (<i>t</i>&minus;1)<sup>2</sup> on each &delta;-slice follows from &delta;-graded mutation invariance "
+        "[Zib23, Thm. 0.11] (giving <i>D</i><sub>&delta;</sub>(1) = 0) together with palindromic symmetry "
+        "<i>D</i><sub>&delta;</sub>(<i>t</i>) = <i>D</i><sub>&delta;</sub>(<i>t</i><sup>&minus;1</sup>) of each slice.",
         st["Body"],
     ))
     story.append(Paragraph(
@@ -235,20 +238,21 @@ def build_pdf():
         st["Body"],
     ))
 
-    story.append(Paragraph("3.2 Exact &Gamma;<sub>0</sub>(2)-Equivariant Rank and Half-Width Laws (PROVEN / VERIFIED)", st["H2"]))
+    story.append(Paragraph("3.2 Exact &Gamma;<sub>0</sub>(2)-Equivariant Rank and Half-Width Laws (PROVEN (1),(3); VERIFIED (2))", st["H2"]))
     story.append(Paragraph(
         "<b>Theorem 3.2 (<i>proof_attack_final6/h3b_halfwidth_proof</i>).</b> "
         "Under <i>w</i><sub><i>H</i></sub> (stabilizer &Gamma;<sub>0</sub>(2)), let hw<sub><i>r</i></sub>(<i>p/q</i>) = "
         "&frac12;(max <i>a</i><sub><i>H</i></sub>(<i>r</i>(<i>p/q</i>)) &minus; min <i>a</i><sub><i>H</i></sub>(<i>r</i>(<i>p/q</i>))). "
         "For coprime <i>p/q</i> &ne; <i>s</i> with <i>v</i><sub><i>p/q</i></sub> &ne; <i>v</i><sub><i>w</i></sub>: "
-        "(1) for any <i>r</i><sub><i>X</i></sub>(<i>s</i>) (<i>v</i><sub><i>s</i></sub> &ne; <i>v</i><sub><i>w</i></sub>, "
+        "(1) <b>(PROVEN)</b> for any <i>r</i><sub><i>X</i></sub>(<i>s</i>) (<i>v</i><sub><i>s</i></sub> &ne; <i>v</i><sub><i>w</i></sub>, "
         "any <i>X</i> &isin; GL<sub><i>m</i></sub>(<b>F</b><sub>2</sub>)), rk = 2<i>m</i>|<i>pq</i><sub><i>s</i></sub> &minus; <i>qp</i><sub><i>s</i></sub>| "
         "and hw = hw<sub><i>r</i></sub>(<i>g</i>(<i>p/q</i>)) independent of Jordan structure; "
-        "(2) for irrational pairs <i>i</i><sub><i>n</i></sub>(<i>s; P</i>) &oplus; <i>i</i><sub><i>n</i></sub>(<i>s; Q</i>) "
-        "with <i>v</i><sub><i>s</i></sub> &ne; <i>v</i><sub><i>w</i></sub>, rk = 8<i>n</i>|det| and verified hw = "
-        "hw<sub><i>r</i></sub>(<i>g</i>(<i>p/q</i>)) + 1 (exact identity 2<i>n</i>(<i>u</i>+<i>u</i><sup>&minus;1</sup>)HF(<i>r</i>(<i>p/q</i>),<i>r</i>(<i>s</i>)) "
-        "verified 110/110); "
-        "(3) for <i>v</i><sub><i>s</i></sub> = <i>v</i><sub><i>w</i></sub>, rk = 8<i>n</i>|det| and hw = "
+        "(2) <b>(VERIFIED, not proven for all <i>n</i>)</b> for irrational pairs <i>i</i><sub><i>n</i></sub>(<i>s; P</i>) &oplus; <i>i</i><sub><i>n</i></sub>(<i>s; Q</i>) "
+        "with <i>v</i><sub><i>s</i></sub> &ne; <i>v</i><sub><i>w</i></sub>, rk = 8<i>n</i>|det| (proven) and "
+        "2<i>n</i>(<i>u</i>+<i>u</i><sup>&minus;1</sup>)HF(<i>r</i>(<i>p/q</i>),<i>r</i>(<i>s</i>)) (giving hw = "
+        "hw<sub><i>r</i></sub>(<i>g</i>(<i>p/q</i>)) + 1) is verified computationally at 110/110 for <i>n</i> &isin; {1,2,3,4}; "
+        "a formal cocycle proof for arbitrary <i>n</i> remains open (Section 6, item 2); "
+        "(3) <b>(PROVEN)</b> for <i>v</i><sub><i>s</i></sub> = <i>v</i><sub><i>w</i></sub>, rk = 8<i>n</i>|det| and hw = "
         "hw<sub><i>r</i></sub>(<i>g</i>(<i>p/q</i>)) + 2<i>n</i>. Verified across 530/530 exact checks (EXIT = 0).",
         st["Body"],
     ))
@@ -278,12 +282,13 @@ def build_pdf():
 
     story.append(Paragraph("3.4 Cross-Slope Calibration &amp; Per-Slope Symmetry Reduction (Conditional)", st["H2"]))
     story.append(Paragraph(
-        "&bull; <b>Proposition 3.5 (<i>missing_lemma_a</i>):</b> Pulling back Zibrowius&rsquo;s Thm. 0.9/6.1 lift "
+        "&bull; <b>Proposition 3.5 (<i>missing_lemma_a</i> &mdash; OPEN / conditional on Lemma A.1):</b> "
+        "Assuming Lemma A.1, pulling back Zibrowius&rsquo;s Thm. 0.9/6.1 lift "
         "along &phi; &isin; SL<sub>2</sub>(<b>Z</b>) (sending <i>s</i> &rarr; 0/1, Thm. 0.2) and applying the single-variable "
         "collapse &Phi;<sub><i>w</i></sub> yields per-slope univariate symmetry (in Case 2, "
         "<i>t</i><sub><i>b</i></sub>+<i>t</i><sub><i>b</i></sub><sup>&minus;1</sup> cancels identically with "
         "<i>t</i><sub><i>d</i></sub>+<i>t</i><sub><i>d</i></sub><sup>&minus;1</sup>). Verified 144/144 exact Mor pairings "
-        "(EXIT = 0). <i>Sub-gap: Lemma A.1.</i>",
+        "(<i>01_check_mcg_pullback.py</i>, EXIT = 0).",
         st["BulletItem"],
     ))
     story.append(Paragraph(
@@ -342,7 +347,9 @@ def build_pdf():
     for txt in [
         "<b>1. Lemma A.1:</b> Inductive proof that for every half-twist word &rho; &isin; Mod(<i>S</i><sup>2</sup> \\ 4) and compatible "
         "<i>w</i>, pulled-back reference curves share the same &Phi;<sub><i>w</i></sub>-midpoint <i>c</i>(&rho;, <i>w</i>) "
-        "independent of <i>X, n</i>.",
+        "independent of <i>X, n</i>. <i>Note:</i> <i>02_check_Dtau_midpoint_and_tangles.py</i> currently exits 1 on "
+        "its &tau;(<i>b</i><sub>1</sub>)=&tau;(<i>d</i><sub>1</sub>) check (attributed in REPORT.md to incomplete cancellation "
+        "beyond &ldquo;1&rdquo;-arrows; not yet resolved).",
         "<b>2. Closed-form hw<sub><i>r</i></sub>(<i>p/q</i>) &amp; arbitrary-<i>n</i> cocycle:</b> Elementary formula for "
         "hw<sub><i>r</i></sub>(<i>p/q</i>) without the Beatty walk, plus formal cocycle proof of "
         "2<i>n</i>(<i>u</i>+<i>u</i><sup>&minus;1</sup>)HF(<i>r</i>(<i>p/q</i>),<i>r</i>(<i>s</i>)) for all <i>n</i> &ge; 1 "
@@ -361,6 +368,22 @@ def build_pdf():
         "change both <i>g</i><sub>3</sub> (|&Delta;<i>g</i><sub>3</sub>| &isin; {0,1,2,3} in <i>case3b_hunt</i>) and 4-dimensional "
         "concordance invariants (&tau;, <i>g</i><sub>4</sub>), a natural next stage is testing whether analogous divisibility or "
         "cross-slope grading constraints extend to CFK<sup>&minus;</sup>, &tau;(<i>K</i>), and Rasmussen&rsquo;s <i>s</i>-invariant.",
+        st["Body"],
+    ))
+
+    # AI use & Acknowledgements
+    story.append(Paragraph("Use of AI Tools", st["H2"]))
+    story.append(Paragraph(
+        "AI assistants, including Claude (Anthropic) and Gemini / Antigravity (Google DeepMind), were used "
+        "extensively to write code, run computational experiments, explore proof strategies, audit primary sources, "
+        "and draft text. The author takes full responsibility for the content. Not all formal arguments have been "
+        "independently checked by a human expert.",
+        st["Body"],
+    ))
+    story.append(Paragraph("Acknowledgements", st["H2"]))
+    story.append(Paragraph(
+        "The author thanks Prof. Claudius Zibrowius (Ruhr-Universit&auml;t Bochum) for helpful correspondence "
+        "suggesting non-algebraic tangles (in particular <i>T</i><sub>CKMC</sub>) and cap-trivial tangles as test cases.",
         st["Body"],
     ))
 

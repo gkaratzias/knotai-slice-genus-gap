@@ -1,14 +1,21 @@
 # `paper_mutation_divisibility`
 
-LaTeX preprint and compiled PDF for the Conway mutation `(t+1)^4`-divisibility investigation (based on repository commit `76c705a`).
+LaTeX preprint and compiled PDF for the Conway mutation `(t+1)^4`-divisibility investigation (**v4.1**, Dec 29, 2026; supersedes v4.0 on commit `76c705a`).
 
-**Zenodo (Version 4.0):** https://doi.org/10.5281/zenodo.25730365
+**Zenodo (v4.0):** https://doi.org/10.5281/zenodo.25730365
 
 ## Files
 
 - `KnotAI_Mutant_HFK_Preprint_v4.pdf` — Compiled 3-page PDF preprint (built via `build_pdf_v4.py` using ReportLab).
 - `build_pdf_v4.py` — Pure-Python PDF builder for `KnotAI_Mutant_HFK_Preprint_v4.pdf`.
-- `paper.tex` — arXiv-ready `amsart` LaTeX manuscript clearly separating `PROVEN`, `VERIFIED`, `REFUTED`, and `OPEN` statements.
+- `paper.tex` — arXiv-ready `amsart` LaTeX manuscript clearly separating `PROVEN`, `VERIFIED`, `REFUTED`, and `OPEN` statements (includes AI-use disclosure and acknowledgements).
+
+## Known Non-Passing / Exploratory Scripts in `proof_attack_final4`–`final6`
+
+Out of the exploratory and verification scripts under `v9_deep_structure/proof_attack_final4`–`final6`, the following are known to exit non-zero and are documented honestly:
+- `proof_attack_final6/missing_lemma_a/02_check_Dtau_midpoint_and_tangles.py` — exits `1` on its `tau(b_1) == tau(d_1)` check (open sub-gap related to Lemma A.1).
+- `proof_attack_final4/sub3_deep_odd_ab_hunt/03_targeted_vxd_hxv_31_40c.py` — exits `1` only on `assert total_hits >= 1` (`8` completed `30c` `VxD` checks all returned `D = 0`).
+- `proof_attack_final6/exclude_odd_ab/02_exact_in_im_and_M_odd_invariants.py` — early draft superseded by `03_check_delta1_and_real_M_odd.py` (`EXIT = 0`).
 
 ## Source Verification Folders in This Repo
 
