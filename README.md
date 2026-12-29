@@ -68,6 +68,7 @@ knotai-slice-genus-gap/
 │   ├── case3b_hunt/                  # 760 verified D-H / D-V / control pairs
 │   ├── case3b_round2/                # Composite 2-mutation refutation & pure-3b tests
 │   ├── zibrowius_tests/              # Non-algebraic kht++ (T_CKMC, T_16n197566, T_a, T_b) & cap-trivial
+│   ├── generic_tangles/              # Claude's T_CKMC (786/8) & cap-trivial (35,067/14) sweeps
 │   ├── proof_attack_blindspots/      # Initial rational-closure & χ_n reductions
 │   ├── proof_attack_final/           # χ_n, Γ₀(2), Case C, and pure-3b checks
 │   ├── proof_attack_final2/          # Jump probe, cross-slope lift, P(2,-3) V-vs-D asymmetry
