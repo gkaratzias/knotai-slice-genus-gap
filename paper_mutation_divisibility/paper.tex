@@ -64,7 +64,7 @@ Define $Q(t) = D(t)/((t-1)^2(t+1)^4)$. For composite knots formed by \emph{two} 
 \end{remark}
 
 \subsection*{Strict Epistemic Classification}
-All code, verification logs, and primary-source audits are committed in the public repository \href{https://github.com/gkaratzias/knotai-slice-genus-gap}{\texttt{gkaratzias/knotai-slice-genus-gap}} (commit \texttt{76c705a}). To prevent overclaiming, every statement below is labeled strictly as one of:
+All code, verification logs, and primary-source audits are committed in the public repository \href{https://github.com/gkaratzias/knotai-slice-genus-gap}{\texttt{gkaratzias/knotai-slice-genus-gap}} (data commit \texttt{cf21763}). To prevent overclaiming, every statement below is labeled strictly as one of:
 \begin{itemize}
 \item \textbf{PROVEN}: complete formal argument with zero gaps (also checked symbolically/exactly in Python);
 \item \textbf{VERIFIED}: exact finite computation passing explicit assertions (\texttt{EXIT = 0});
@@ -176,9 +176,14 @@ Cap-trivial (4 doubled knots) & $1$-$1$ doubled & $84$ & all $D=0$ & consistent 
 Pure 3b ($V\times D$, parallel $H$ only) & general & $3{,}342$ & all $D=0$ & consistent \\
 Pure-$H$ non-rational probes & incl.\ $P(2,-3)$ & $488$ ($442$ pure-$H$) & $414 / 28 / 0$ & $Q$ fixed sign \\
 $v_s=v_w$ (\texttt{lemma4} + \texttt{sub3}, to $30$c, $\mathrm{rk}\le 453$) & non-algebraic & $22$ & $62 / 20 / 0$ & $Q$ fixed sign \\
+\texttt{generic\_tangles}: $T_{\mathrm{CKMC}}$ ($786$ pairs, $8$ hits) & non-algebraic & $3$ distinct & all $=4,\ 0$ & $8/8$ non-isom., $Q$ fixed \\
+\texttt{generic\_tangles}: cap-trivial ($35{,}067$ pairs, $14$ hits) & heuristic & $7$ distinct & all $=4,\ 0$ & $12/14$ non-isom., $Q$ fixed \\
+\texttt{generic\_tangles}: targeted $T_{\mathrm{CKMC}}$ ($1{,}545$ pairs, $34$ hits) & non-algebraic & $14$ distinct & all $=4,\ 0$ & $34/34$ non-isom., $Q$ fixed \\
 \bottomrule
 \end{tabular}
 \end{center}
+
+The three \texttt{generic\_tangles} searches are not deduplicated against each other; the $2$ undecided cap-trivial isometry checks still satisfy $D\neq 0$ and are therefore distinct knots.
 
 Additional exact verifications: $102/102$ real 1-component knot closures symmetric with $\mathrm{fm}=0$ (SnapPy); $52/52$ real 2-component link closures with antisymmetric 1-variable Seifert $\Delta_L(t)$ ($\mathrm{sign}=-1$) and Torres-symmetric 2-variable Fox-calculus $\Delta_L(t_1,t_2)$ (\texttt{three\_weightings\_and\_2comp}). Note that $\Delta_L$ checks Euler characteristics only, not full $\HFL$.
 

@@ -47,12 +47,12 @@ def build_styles():
                          alignment=TA_CENTER, spaceBefore=4, spaceAfter=2))
     s.add(ParagraphStyle("AbsBody", fontName="Times-Roman", fontSize=8.7, leading=12.2,
                          alignment=TA_JUSTIFY, leftIndent=14, rightIndent=14, spaceAfter=6))
-    s.add(ParagraphStyle("H1", fontName="Times-Bold", fontSize=11.0, leading=14.0,
-                         spaceBefore=10, spaceAfter=4, textColor=colors.HexColor("#111111")))
+    s.add(ParagraphStyle("H1", fontName="Times-Bold", fontSize=10.8, leading=13.5,
+                         spaceBefore=7, spaceAfter=3, textColor=colors.HexColor("#111111")))
     s.add(ParagraphStyle("H2", fontName="Times-Bold", fontSize=9.6, leading=12.4,
                          spaceBefore=7, spaceAfter=2.5, textColor=colors.HexColor("#222222")))
-    s.add(ParagraphStyle("Body", fontName="Times-Roman", fontSize=9.0, leading=12.6,
-                         alignment=TA_JUSTIFY, spaceAfter=4.5))
+    s.add(ParagraphStyle("Body", fontName="Times-Roman", fontSize=8.85, leading=11.9,
+                         alignment=TA_JUSTIFY, spaceAfter=3.6))
     s.add(ParagraphStyle("BulletItem", fontName="Times-Roman", fontSize=8.85, leading=12.2,
                          alignment=TA_JUSTIFY, leftIndent=14, bulletIndent=5, spaceAfter=2.6))
     s.add(ParagraphStyle("Formula", fontName="Times-Roman", fontSize=9.1, leading=12.8,
@@ -81,8 +81,8 @@ def make_table(rows, col_widths, st):
         ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, colors.HexColor("#F8FAFC")]),
         ("GRID", (0, 0), (-1, -1), 0.35, colors.HexColor("#CBD5E1")),
         ("VALIGN", (0, 0), (-1, -1), "TOP"),
-        ("TOPPADDING", (0, 0), (-1, -1), 3.6),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 3.6),
+        ("TOPPADDING", (0, 0), (-1, -1), 2.5),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 2.5),
         ("LEFTPADDING", (0, 0), (-1, -1), 4.5),
         ("RIGHTPADDING", (0, 0), (-1, -1), 4.5),
     ]))
@@ -117,7 +117,7 @@ def build_pdf():
     story.append(Paragraph(
         "Preprint Version 4.1 &bull; December 29, 2026 &bull; "
         "Concept DOI: 10.5281/zenodo.25653974 (supersedes v4.0: 10.5281/zenodo.25730365)<br/>"
-        "Repository: github.com/gkaratzias/knotai-slice-genus-gap (commit 76c705a)",
+        "Repository: github.com/gkaratzias/knotai-slice-genus-gap (data commit cf21763)",
         st["Meta"],
     ))
     story.append(HRFlowable(width="100%", thickness=0.7, color=colors.HexColor("#94A3B8"), spaceAfter=6))
@@ -145,7 +145,7 @@ def build_pdf():
     story.append(Paragraph(
         "<b>Epistemic Notice:</b> The full conjecture remains <b>OPEN</b>. Every theorem, proposition, "
         "refutation, and computational table in this preprint is audited against runnable scripts and "
-        "primary LaTeX sources in <i>gkaratzias/knotai-slice-genus-gap</i> (commit 76c705a). "
+        "primary LaTeX sources in <i>gkaratzias/knotai-slice-genus-gap</i> (data commit cf21763). "
         "Not all formal arguments have been independently checked by a human expert.",
         st["StatusBox"],
     ))
@@ -330,10 +330,15 @@ def build_pdf():
         ["Pure 3b (V &times; D, parallel H only)", "general", "3,342", "all D = 0", "consistent"],
         ["Pure-H non-rational probes", "incl. <i>P</i>(2,&minus;3)", "488 (442 pure-H)", "414 / 28 / 0", "Q fixed sign"],
         ["<i>v</i><sub><i>s</i></sub>=<i>v</i><sub><i>w</i></sub> (lemma4 + sub3, &le;30c, rk&le;453)", "non-algebraic", "22", "62 / 20 / 0", "Q fixed sign"],
+        ["<i>generic_tangles</i>: T<sub>CKMC</sub> (786 pairs, 8 hits)", "non-algebraic", "3 distinct", "all = 4, 0", "8/8 non-isom., Q fixed"],
+        ["<i>generic_tangles</i>: cap-trivial (35,067, 14 hits)", "heuristic", "7 distinct", "all = 4, 0", "12/14 non-isom., Q fixed"],
+        ["<i>generic_tangles</i>: targeted T<sub>CKMC</sub> (1,545, 34 hits)", "non-algebraic", "14 distinct", "all = 4, 0", "34/34 non-isom., Q fixed"],
     ]
-    story.append(make_table(rows, [5.4*cm, 2.7*cm, 2.6*cm, 3.3*cm, 3.0*cm], st))
+    story.append(make_table(rows, [5.9*cm, 2.2*cm, 2.2*cm, 2.7*cm, 4.0*cm], st))
     story.append(Spacer(1, 5))
     story.append(Paragraph(
+        "The three <i>generic_tangles</i> searches are not deduplicated against each other; the 2 undecided cap-trivial "
+        "isometry checks still satisfy <i>D</i> &ne; 0 and are therefore distinct knots. "
         "Additional exact checks: 102/102 real 1-component knot closures symmetric with fm = 0 (SnapPy); "
         "52/52 real 2-component link closures with antisymmetric 1-variable Seifert &Delta;<sub><i>L</i></sub>(<i>t</i>) "
         "(sign = &minus;1) and Torres-symmetric 2-variable Fox-calculus &Delta;<sub><i>L</i></sub>(<i>t</i><sub>1</sub>, <i>t</i><sub>2</sub>) "
