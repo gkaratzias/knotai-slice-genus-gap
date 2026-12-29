@@ -1,0 +1,1045 @@
+{
+ "ckmc": {
+  "cases": 8,
+  "distinct_knot_pairs_by_invariants": 3,
+  "counts": {
+   "D reproduced": 8,
+   "not isometric": 8,
+   "equal volume": 8
+  },
+  "items": [
+   {
+    "mutation": "R_y",
+    "t1": "P(-3,5)",
+    "volumes": [
+     24.885526429600535,
+     24.88552642960051
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     44,
+     44
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "P(-3,5)",
+    "volumes": [
+     24.885526429600517,
+     24.885526429600517
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     44,
+     44
+    ]
+   },
+   {
+    "mutation": "R_y",
+    "t1": "P(3,-5)",
+    "volumes": [
+     25.487578684997185,
+     25.487578684997175
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     44,
+     44
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "P(3,-5)",
+    "volumes": [
+     25.48757868499717,
+     25.487578684997167
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     44,
+     44
+    ]
+   },
+   {
+    "mutation": "R_y",
+    "t1": "P(3,-5)",
+    "volumes": [
+     25.487578684997164,
+     25.48757868499719
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     44,
+     44
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "P(3,-5)",
+    "volumes": [
+     25.487578684997175,
+     25.487578684997178
+    ],
+    "solution": [
+     "contains negatively oriented tetrahedra",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     44,
+     44
+    ]
+   },
+   {
+    "mutation": "R_y",
+    "t1": "mont",
+    "volumes": [
+     31.93666226883072,
+     31.936662268830702
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     49,
+     49
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "mont",
+    "volumes": [
+     31.93666226883072,
+     31.936662268830705
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "contains negatively oriented tetrahedra"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     49,
+     49
+    ]
+   }
+  ]
+ },
+ "captrivial": {
+  "cases": 14,
+  "distinct_knot_pairs_by_invariants": 7,
+  "counts": {
+   "D reproduced": 14,
+   "not isometric": 12,
+   "equal volume": 12,
+   "isometry undecided": 2,
+   "different volume": 2
+  },
+  "items": [
+   {
+    "mutation": "R_y",
+    "t1": "B3P[-1, 2, 2, -1, 2, -1]",
+    "volumes": [
+     27.963698612236875,
+     27.96369861223689
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     18,
+     18
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "B3P[-1, 2, 2, -1, 2, -1]",
+    "volumes": [
+     27.963698612236886,
+     27.963698612236875
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     18,
+     18
+    ]
+   },
+   {
+    "mutation": "R_y",
+    "t1": "B3P[1, -2, -2, -2, -1, -2]",
+    "volumes": [
+     10.887889049793896,
+     10.887893606669085
+    ],
+    "solution": [
+     "contains degenerate tetrahedra",
+     "contains degenerate tetrahedra"
+    ],
+    "isometric": null,
+    "D_reproduced": true,
+    "crossings": [
+     16,
+     16
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "B3P[1, -2, -2, -2, -1, -2]",
+    "volumes": [
+     10.887890650660884,
+     10.887892733202378
+    ],
+    "solution": [
+     "contains degenerate tetrahedra",
+     "contains degenerate tetrahedra"
+    ],
+    "isometric": null,
+    "D_reproduced": true,
+    "crossings": [
+     16,
+     16
+    ]
+   },
+   {
+    "mutation": "R_y",
+    "t1": "pretz3",
+    "volumes": [
+     19.800212834691248,
+     19.80021283469124
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     18,
+     18
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "pretz3",
+    "volumes": [
+     19.80021283469125,
+     19.800212834691248
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     18,
+     18
+    ]
+   },
+   {
+    "mutation": "R_y",
+    "t1": "mont",
+    "volumes": [
+     20.895628822389604,
+     20.8956288223896
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     19,
+     19
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "mont",
+    "volumes": [
+     20.895628822389604,
+     20.8956288223896
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     19,
+     19
+    ]
+   },
+   {
+    "mutation": "R_y",
+    "t1": "pretz3",
+    "volumes": [
+     22.042789807851033,
+     22.042789807851037
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     22,
+     22
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "pretz3",
+    "volumes": [
+     22.042789807851037,
+     22.04278980785104
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     22,
+     22
+    ]
+   },
+   {
+    "mutation": "R_y",
+    "t1": "pretz3",
+    "volumes": [
+     24.721356074963243,
+     24.72135607496325
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     20,
+     20
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "pretz3",
+    "volumes": [
+     24.721356074963257,
+     24.72135607496324
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     20,
+     20
+    ]
+   },
+   {
+    "mutation": "R_y",
+    "t1": "mont",
+    "volumes": [
+     21.792157883412436,
+     21.792157883412425
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     19,
+     19
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "mont",
+    "volumes": [
+     21.792157883412436,
+     21.792157883412433
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     19,
+     19
+    ]
+   }
+  ]
+ },
+ "targeted": {
+  "cases": 34,
+  "distinct_knot_pairs_by_invariants": 14,
+  "counts": {
+   "D reproduced": 34,
+   "not isometric": 34,
+   "equal volume": 34
+  },
+  "items": [
+   {
+    "mutation": "R_y",
+    "t1": "mont.rot0*v-1*v-1",
+    "volumes": [
+     32.335674986798715,
+     32.33567498679871
+    ],
+    "solution": [
+     "contains negatively oriented tetrahedra",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     51,
+     51
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "mont.rot0*v-1*v-1",
+    "volumes": [
+     32.33567498679872,
+     32.3356749867987
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     51,
+     51
+    ]
+   },
+   {
+    "mutation": "R_y",
+    "t1": "P(7, -7).rot0",
+    "volumes": [
+     27.95034158661507,
+     27.950341586615068
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     50,
+     50
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "P(7, -7).rot0",
+    "volumes": [
+     27.950341586615057,
+     27.950341586615075
+    ],
+    "solution": [
+     "contains negatively oriented tetrahedra",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     50,
+     50
+    ]
+   },
+   {
+    "mutation": "R_x",
+    "t1": "P(-3, 3).rot1",
+    "volumes": [
+     23.413325787172816,
+     23.41332578717282
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     42,
+     42
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "P(-3, 3).rot1",
+    "volumes": [
+     23.41332578717281,
+     23.413325787172813
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     42,
+     42
+    ]
+   },
+   {
+    "mutation": "R_x",
+    "t1": "P(-5, 7).rot1",
+    "volumes": [
+     27.3247824431401,
+     27.324782443140098
+    ],
+    "solution": [
+     "contains negatively oriented tetrahedra",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     48,
+     48
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "P(-5, 7).rot1",
+    "volumes": [
+     27.32478244314009,
+     27.324782443140094
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     48,
+     48
+    ]
+   },
+   {
+    "mutation": "R_y",
+    "t1": "P(5, -5).rot0",
+    "volumes": [
+     26.818585014769504,
+     26.818585014769514
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     46,
+     46
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "P(5, -5).rot0",
+    "volumes": [
+     26.81858501476951,
+     26.818585014769504
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     46,
+     46
+    ]
+   },
+   {
+    "mutation": "R_y",
+    "t1": "P(7, -3).rot0*v-1*v-1",
+    "volumes": [
+     25.71908207370182,
+     25.719082073701827
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     48,
+     48
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "P(7, -3).rot0*v-1*v-1",
+    "volumes": [
+     25.719082073701838,
+     25.71908207370182
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     48,
+     48
+    ]
+   },
+   {
+    "mutation": "R_y",
+    "t1": "P(7, -5).rot0",
+    "volumes": [
+     27.324782443140098,
+     27.324782443140105
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     48,
+     48
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "P(7, -5).rot0",
+    "volumes": [
+     27.324782443140105,
+     27.324782443140094
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     48,
+     48
+    ]
+   },
+   {
+    "mutation": "R_y",
+    "t1": "P(-7, 3).rot0*v1*v1",
+    "volumes": [
+     27.45569203956283,
+     27.45569203956282
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "contains negatively oriented tetrahedra"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     44,
+     44
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "P(-7, 3).rot0*v1*v1",
+    "volumes": [
+     27.455692039562834,
+     27.455692039562837
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "contains negatively oriented tetrahedra"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     44,
+     46
+    ]
+   },
+   {
+    "mutation": "R_x",
+    "t1": "P(3, -5).rot1",
+    "volumes": [
+     25.48757868499718,
+     25.487578684997175
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     44,
+     44
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "P(3, -5).rot1",
+    "volumes": [
+     25.48757868499718,
+     25.48757868499718
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     44,
+     44
+    ]
+   },
+   {
+    "mutation": "R_y",
+    "t1": "P(5, -3).rot0*v1*v1",
+    "volumes": [
+     25.594979758282754,
+     25.59497975828277
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "contains negatively oriented tetrahedra"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     42,
+     42
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "P(5, -3).rot0*v1*v1",
+    "volumes": [
+     25.594979758282765,
+     25.594979758282765
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     42,
+     42
+    ]
+   },
+   {
+    "mutation": "R_y",
+    "t1": "pretz.rot0",
+    "volumes": [
+     25.487578684997192,
+     25.48757868499718
+    ],
+    "solution": [
+     "contains negatively oriented tetrahedra",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     44,
+     44
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "pretz.rot0",
+    "volumes": [
+     25.487578684997175,
+     25.487578684997175
+    ],
+    "solution": [
+     "contains negatively oriented tetrahedra",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     44,
+     44
+    ]
+   },
+   {
+    "mutation": "R_x",
+    "t1": "mont.rot1",
+    "volumes": [
+     30.225796107781143,
+     30.225796107781143
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     47,
+     47
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "mont.rot1",
+    "volumes": [
+     30.225796107781147,
+     30.22579610778116
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     47,
+     47
+    ]
+   },
+   {
+    "mutation": "R_x",
+    "t1": "P(3, -7).rot1",
+    "volumes": [
+     26.14866915991433,
+     26.148669159914334
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     46,
+     46
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "P(3, -7).rot1",
+    "volumes": [
+     26.148669159914334,
+     26.148669159914345
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     46,
+     46
+    ]
+   },
+   {
+    "mutation": "R_y",
+    "t1": "P(-5, 7).rot0*v1*v1",
+    "volumes": [
+     28.482098229959607,
+     28.48209822995958
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "contains negatively oriented tetrahedra"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     46,
+     46
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "P(-5, 7).rot0*v1*v1",
+    "volumes": [
+     28.482098229959586,
+     28.48209822995959
+    ],
+    "solution": [
+     "contains negatively oriented tetrahedra",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     46,
+     50
+    ]
+   },
+   {
+    "mutation": "R_y",
+    "t1": "P(-3, 7).rot0",
+    "volumes": [
+     25.47078499163525,
+     25.470784991635238
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     46,
+     46
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "P(-3, 7).rot0",
+    "volumes": [
+     25.470784991635256,
+     25.47078499163524
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     46,
+     46
+    ]
+   },
+   {
+    "mutation": "R_y",
+    "t1": "P(3, -3).rot0*v-1*v-1",
+    "volumes": [
+     23.253670521908212,
+     23.25367052190822
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     44,
+     44
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "P(3, -3).rot0*v-1*v-1",
+    "volumes": [
+     23.253670521908205,
+     23.25367052190822
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     44,
+     44
+    ]
+   },
+   {
+    "mutation": "R_y",
+    "t1": "pretz.rot0*v1*v1",
+    "volumes": [
+     25.594979758282758,
+     25.594979758282758
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     44,
+     42
+    ]
+   },
+   {
+    "mutation": "R_z",
+    "t1": "pretz.rot0*v1*v1",
+    "volumes": [
+     25.594979758282765,
+     25.594979758282765
+    ],
+    "solution": [
+     "all tetrahedra positively oriented",
+     "all tetrahedra positively oriented"
+    ],
+    "isometric": false,
+    "D_reproduced": true,
+    "crossings": [
+     42,
+     42
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "0": {
+  "matching": "V",
+  "slopes": {
+   "0/1": 72,
+   "1/2": 46,
+   "1/0": 8
+  },
+  "exact": true,
+  "consistent": true
+ },
+ "1": {
+  "matching": "H",
+  "slopes": {
+   "-2/1": 46,
+   "0/1": 8,
+   "1/0": 72
+  },
+  "exact": true,
+  "consistent": true
+ },
+ "2": {
+  "matching": "V",
+  "slopes": {
+   "0/1": 72,
+   "1/2": 46,
+   "1/0": 8
+  },
+  "exact": true,
+  "consistent": true
+ },
+ "3": {
+  "matching": "H",
+  "slopes": {
+   "-2/1": 46,
+   "0/1": 8,
+   "1/0": 72
+  },
+  "exact": true,
+  "consistent": true
+ }
+}
