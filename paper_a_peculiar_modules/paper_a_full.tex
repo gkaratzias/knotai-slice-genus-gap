@@ -1,6 +1,6 @@
 \documentclass[11pt,reqno]{amsart}
 
-\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref,geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,hyperref,geometry}
 \geometry{margin=1in}
 
 \newtheorem{theorem}{Theorem}[section]
@@ -86,7 +86,7 @@ Section~\ref{sec:prelim} gives full definitions of $\Ad$, the bigrading $(d_2, a
 
 Throughout this paper, the ground field is $\FF_2$. All tensor products and vector-space dimensions are taken over $\FF_2$ unless explicitly indicated otherwise.
 
-\subsection{The Peculiar Algebra $\Ad$ and Curved Type~D Structures}
+\subsection{The Peculiar Algebra \texorpdfstring{$\Ad$}{A\^{}d} and Curved Type~D Structures}
 
 \begin{definition}[The peculiar algebra $\Ad$]\label{def:Ad}
 Let $\mathcal{I}^\partial = \bigoplus_{x \in \{a,b,c,d\}} \FF_2 \cdot e_x$ be the idempotent ring on four orthogonal idempotents $e_a, e_b, e_c, e_d$ corresponding to the four arcs between the tangle ends $\{1,2,3,4\}$ on the boundary sphere $S^2 \setminus 4$ arranged cyclically in counterclockwise order:
@@ -143,7 +143,7 @@ Given two curved type~D structures $M, N$ over $\Ad$, their \emph{morphism compl
 where terms with $\alpha\beta = 0$ or $\gamma\alpha = 0$ in $\Ad$ are dropped. Here path concatenation is written left-to-right: if $\alpha \in e_{\mathrm{id}(x)} \Ad e_{\mathrm{id}(y)}$ starts at $\mathrm{id}(x)$ and ends at $\mathrm{id}(y)$, then for $y \xrightarrow{\beta} y'$ the algebra element $\beta$ starts at $\mathrm{id}(y)$ and ends at $\mathrm{id}(y')$, so $\alpha\beta \in e_{\mathrm{id}(x)} \Ad e_{\mathrm{id}(y')}$ is composable; likewise, for $x' \xrightarrow{\gamma} x$ the element $\gamma$ starts at $\mathrm{id}(x')$ and ends at $\mathrm{id}(x)$, so $\gamma\alpha \in e_{\mathrm{id}(x')} \Ad e_{\mathrm{id}(y)}$ is composable. We refer to the first sum as the \emph{out-$N$} terms and the second sum as the \emph{in-$M$} terms. Because $\delta_M^2 = \delta_N^2 = U$ is central, $\partial^2(x, y, \alpha) = (x, y, \alpha U + U\alpha) = 0$ over $\FF_2$. The homology is denoted $\HF(M, N) := H_*(\Mor(M, N), \partial)$.
 \end{definition}
 
-\subsection{Balanced Weightings, $\Gamma_0(2)$, and the Bigrading $(d_2, a_H)$}
+\subsection{Balanced Weightings, \texorpdfstring{$\Gamma_0(2)$}{Gamma0(2)}, and the Bigrading \texorpdfstring{$(d_2, a_H)$}{(d2, aH)}}
 
 \begin{definition}[Balanced lattice and slope classes]\label{def:balanced}
 Define the \emph{balanced lattice}
@@ -204,7 +204,7 @@ and symmetrically $a_H(q_2 : c \to a) = +2$, $a_H(q_2 : d \to b) = 0$. Therefore
 The Alexander grading $a_H$ on any peculiar module $M$ is determined by requiring every arrow $x \xrightarrow{\gamma} x'$ in $\delta_M$ to satisfy $a_H(x') + a_H(\gamma) = a_H(x)$ (equivalently, $\delta_M$ preserves $a_H$) and $d_2(x') + d_2(\gamma) = d_2(x) + 2$ (so $d_2$ is shifted by $+2$ under $\delta_M$, matching $\Delta d = +1$). When comparing conventions with the opposite sign on $w_H$ (i.e.\ replacing $w_H$ by $-w_H$), all $a_H$ gradings negate identically; the half-width and symmetry statements are invariant under $w_H \mapsto -w_H$. For concreteness, in Section~\ref{sec:single-d2} we list the explicit bigrading $(d_2, a_H)$ of every generator of $b_1$ and $\mathfrak{r}(p/q)$ directly.
 \end{remark}
 
-\subsection{Standard Curves $b_m$, $d_m$, Rational Curves $\mathfrak{r}_X(s)$, and Half-Width}
+\subsection{Standard Curves \texorpdfstring{$b_m$}{bm}, \texorpdfstring{$d_m$}{dm}, Rational Curves \texorpdfstring{$\mathfrak{r}_X(s)$}{rX(s)}, and Half-Width}
 
 \begin{definition}[Standard irrational curves $b_m$ and $d_m$]\label{def:bm-dm}
 For every integer $m \ge 1$, the standard length-$m$ horizontal irrational curve $b_m := \mathfrak{i}_m(0/1; \{2,3\})$ is the curved type~D structure over $\Ad$ with $4m + 2$ generators:
@@ -292,7 +292,7 @@ where $\mathrm{hw}(f) := \max\{|k| : [u^k]f(u) \neq 0\}$ for a symmetric Laurent
 \end{definition}
 
 %==============================================================================
-\section{Single-$d_2$ Vanishing and Exact Closed Forms}\label{sec:single-d2}
+\section{Single-\texorpdfstring{$d_2$}{d2} Vanishing and Exact Closed Forms}\label{sec:single-d2}
 %==============================================================================
 
 Throughout this section, let $(p,q)$ be coprime integers with $p$ odd and $q \ge 0$ (including negative $p$ and the slope $1/0$). Equip $b_1 = \mathfrak{i}_1(0/1;2,3)$ with the bigrading of Definition~\ref{def:bm-dm} and $\mathfrak{r}(p/q)$ with the canonical $d_2$-normalization~\eqref{eq:r-d2-norm}. Write $C := \Mor(\mathfrak{r}(p/q), b_1) = \bigoplus_{k \in \ZZ} C_k$, where $C_k$ is the subspace of homogeneous degree $d_2 = k$, and denote by $d_k : C_k \to C_{k+2}$ the restriction of the differential $\partial$ of~\eqref{eq:mor-diff}. We grade $C$ by homological degree $d := d_2/2 - 1$, so that $d_2 = 2k$ sits in homological degree $k - 1$ (in particular $d_2 = 2$ has $d = 0$, $d_2 = 4$ has $d = 1$) and $\partial$ raises $d$ by $+1$.
@@ -598,7 +598,7 @@ completing the proof for all coprime $r_s \in \ZZ$.
 \end{proof}
 
 %==============================================================================
-\section{$\Gamma_0(2)$-Equivariant Rank and Half-Width Laws}\label{sec:h3b}
+\section{\texorpdfstring{$\Gamma_0(2)$}{Gamma0(2)}-Equivariant Rank and Half-Width Laws}\label{sec:h3b}
 %==============================================================================
 
 This section proves the linear intersection rank lemma via the double branched cover $T^2 \to S^2$ (resolving the forward reference in Lemma~\ref{lem:squeeze}), the exact three-term curved mapping cone $\Cone(\psi_n : b_1 \to b_{n-1}) \simeq b_n$ producing the $\chi_n(u)$ factorization, the $\Gamma_0(2)$ stabilizer invariance of $\mathrm{hw}_r(p/q)$, and Theorem~\ref{thm:h3b}.
@@ -644,7 +644,7 @@ We first prove bigon-freeness for $n = 1$. Any immersed bigon $D \to S^2 \setmin
 For general $n \ge 2$ in the parallel case $v_s = v_w$, the rank identity $\mathrm{rk}\,\HF(\mathfrak{r}(p/q), \mathfrak{i}_n(s; P)) = 4n|pq_s - qp_s|$ follows directly from Lemma~\ref{lem:chin-factor} (which uses only the $n = 1$ rank $\dim H_*(\Mor(\mathfrak{r}(p/q), b_1)) = 4|p|$ established above) together with $\Gamma_0(2)$ transport~\cite[Theorem~0.2]{Zib23}: mapping $s \mapsto 0/1$ and $\mathfrak{i}_n(s; P) \mapsto b_n$ gives $\mathrm{rk} = \chi_n(1)\cdot 4|p'| = 4n|pq_s - qp_s|$. (We do not claim the rank formula for $v_s \neq v_w$ and $n \ge 2$ in this lemma; it is not needed for Theorem~\ref{thm:h3b}.)
 \end{proof}
 
-\subsection{Three-Term Curved Mapping Cone and $\chi_n(u)$ Factorization}
+\subsection{Three-Term Curved Mapping Cone and \texorpdfstring{$\chi_n(u)$}{chi\_n(u)} Factorization}
 
 For every integer $n \ge 2$, write $m := n - 1$ and define the $3$-term morphism $\psi_n \in \Mor(b_1, b_m)$ over $\FF_2$ by
 \begin{equation}\label{eq:psi-n}
@@ -753,9 +753,10 @@ and symmetrically $\HF(\mathfrak{r}(p/q), d_n) = V_t^2 \chi_n(u)\, B_{p/q}(u)$.
 We induct on $n \ge 1$. The base case $n = 1$ holds by Corollary~\ref{cor:single-d2} (with $\chi_1(u) = 1$), and Theorem~\ref{thm:single-d2} shows that $\HF(\mathfrak{r}(p/q), b_1)$ is concentrated in the single homological degree $d_2 = 2$ (i.e.\ $d = 0$).
 
 For $n \ge 2$, apply $\Mor(\mathfrak{r}(p/q), -)$ to the mapping cone exact triangle $b_{n-1} \xrightarrow{\mathrm{inc}} K_n \xrightarrow{\mathrm{proj}} b_1$ and substitute the homotopy equivalence $K_n \simeq b_n$ of Lemma~\ref{lem:cone-iso}. This yields the long exact sequence
-\[
-\cdots \longrightarrow \HF_d\bigl(\mathfrak{r}(p/q), b_1\bigr) \xrightarrow{\;(\psi_n)_*\;} \HF_{d+1}\bigl(\mathfrak{r}(p/q), b_{n-1}\bigr) \longrightarrow \HF_{d+1}\bigl(\mathfrak{r}(p/q), b_n\bigr) \longrightarrow \HF_{d+1}\bigl(\mathfrak{r}(p/q), b_1\bigr) \longrightarrow \cdots.
-\]
+\begin{multline*}
+\cdots \to \HF_d\bigl(\mathfrak{r}(p/q), b_1\bigr) \xrightarrow{\;(\psi_n)_*\;} \HF_{d+1}\bigl(\mathfrak{r}(p/q), b_{n-1}\bigr) \\
+\to \HF_{d+1}\bigl(\mathfrak{r}(p/q), b_n\bigr) \to \HF_{d+1}\bigl(\mathfrak{r}(p/q), b_1\bigr) \to \cdots.
+\end{multline*}
 By the induction hypothesis, $\HF(\mathfrak{r}(p/q), b_{n-1})$ is concentrated in the single homological degree $d = 0$. Since $\psi_n$ has homological degree $\Delta d = +1$ (Lemma~\ref{lem:psi-closed}), the connecting map $(\psi_n)_* : \HF_0(\mathfrak{r}(p/q), b_1) \to \HF_1(\mathfrak{r}(p/q), b_{n-1}) = 0$ vanishes identically. Therefore the long exact sequence splits into a short exact sequence in degree $d = 0$, proving that $\HF(\mathfrak{r}(p/q), b_n)$ is again concentrated in the single degree $d = 0$.
 
 In the centered Alexander grading $\tilde{a}_H(b_k) = a_H(b_k) - 2k$ (Definition~\ref{def:bm-dm}), the subcomplex $b_{n-1} \subset b_n$ is shifted by $u^{-2}$ (since $\tilde{a}_H(b_0^{(n-1)}) = -2(n-1)$ whereas $\tilde{a}_H(b_0^{(n)}) = -2n$), and the quotient $b_1$ is shifted by $u^{+2(n-1)}$ (since $\tilde{a}_H(b_{\mathrm{top}}^{(1)}) = +2$ whereas $\tilde{a}_H(b_{\mathrm{top}}^{(n)}) = +2n$, matching $\Delta a_H(\psi_n) = +4(n-1)$). Hence
@@ -767,7 +768,7 @@ In the centered Alexander grading $\tilde{a}_H(b_k) = a_H(b_k) - 2k$ (Definition
 because $u^{-2}\sum_{k=0}^{n-2} u^{2(n-2-2k)} + u^{2(n-1)} = \sum_{j=0}^{n-1} u^{2(n-1-2j)} = \chi_n(u)$. Applying the involution $\iota$ of Corollary~\ref{cor:single-d2} gives $\HF(\mathfrak{r}(p/q), d_n) = \chi_n(u)\,\HF(\mathfrak{r}(p/q), d_1) = V_t^2 \chi_n(u)\, B_{p/q}(u)$.
 \end{proof}
 
-\subsection{$\Gamma_0(2)$ Stabilizer Invariance and Proof of Theorem~\ref{thm:h3b}}
+\subsection{\texorpdfstring{$\Gamma_0(2)$}{Gamma0(2)} Stabilizer Invariance and Proof of Theorem~\ref{thm:h3b}}
 
 \begin{lemma}[Stabilizer invariance of $\mathrm{hw}_r(p/q)$ in the non-parallel case]\label{lem:stab-inv}
 For every coprime slope $p/q$ with $v_{p/q} \neq v_{w_H}$ ($p$ odd, $q \ge 0$) and every integer $k \in \ZZ$, the matrix $h_k := \bigl(\begin{smallmatrix} 1 & 0 \\ 2k & 1 \end{smallmatrix}\bigr) \in \Gamma_0(2)$ sends $(q, p) \mapsto (q, p + 2kq)$ and preserves $\mathrm{hw}_r(p/q)$:
@@ -821,11 +822,10 @@ For~(2), apply the unique lift $g_s \in \Gamma_0(2)$ mapping $s \mapsto 0/1$ and
 = V_t^2 \chi_n(u)\,\bigl(D_{p'/q'}(u) + B_{p'/q'}(u)\bigr).
 \]
 Since $D_{p'/q'}$ and $B_{p'/q'}$ have non-negative integer coefficients and $B_{p'/q'}(u) = D_{p'/q'}(u^{-1})$, no cancellation can occur in the sum. Evaluating at $u = 1$ (since $V_t^2(1) = 4$, $\chi_n(1) = n$, and $(D_{p'/q'} + B_{p'/q'})(1) = 2|p'|$) yields total rank $4 \cdot n \cdot 2|p'| = 8n|p'| = 8n|pq_s - qp_s|$ (since $\det g_s = 1$ implies $|p'| = |\det(g_s(p/q), 0/1)| = |\det(p/q, s)| = |pq_s - qp_s|$). For the half-width, observe that $V_t^2$, $\chi_n(u)$, and $D_{p'/q'}(u) + B_{p'/q'}(u)$ are each palindromic about exponent~$0$ with non-negative integer coefficients (so no cancellation occurs); therefore the half-width of their product equals the sum of the half-widths of its factors. Moreover, since $B_{p'/q'}(u) = D_{p'/q'}(u^{-1})$ and $D_{p'/q'}$ has non-negative coefficients, $\mathrm{supp}(D_{p'/q'} + B_{p'/q'}) = \mathrm{supp}(D_{p'/q'}) \cup (-\mathrm{supp}(D_{p'/q'}))$, which is symmetric about~$0$, so $\mathrm{hw}(D_{p'/q'} + B_{p'/q'}) = \mathrm{hw}(D_{p'/q'})$. Thus the three factors contribute additively:
-\[
-\mathrm{hw}\bigl(V_t^2\bigr) = 2, \qquad
-\mathrm{hw}\bigl(\chi_n(u)\bigr) = 2(n - 1), \qquad
-\mathrm{hw}\bigl(D_{p'/q'}(u) + B_{p'/q'}(u)\bigr) = \mathrm{hw}\bigl(D_{p'/q'}(u)\bigr) = \mathrm{hw}_r(p'/q'),
-\]
+\begin{align*}
+\mathrm{hw}\bigl(V_t^2\bigr) &= 2, \qquad \mathrm{hw}\bigl(\chi_n(u)\bigr) = 2(n - 1), \\
+\mathrm{hw}\bigl(D_{p'/q'}(u) + B_{p'/q'}(u)\bigr) &= \mathrm{hw}\bigl(D_{p'/q'}(u)\bigr) = \mathrm{hw}_r(p'/q'),
+\end{align*}
 where the last equality invokes the computationally verified identification of Definition~\ref{def:hwr} (explicitly noted in Section~\ref{sec:limitations}; it is \emph{not} used in part~(1)). Summing gives $2 + 2(n - 1) + \mathrm{hw}_r(g_s(p/q)) = \mathrm{hw}_r(g_s(p/q)) + 2n$.
 \end{proof}
 
@@ -840,7 +840,7 @@ For irrational conjugate pairs with $v_s \neq v_w$, the rank identity $\mathrm{r
 
 This section proves Theorems~\ref{thm:parity} and~\ref{thm:3w}. Both proofs are entirely algebraic over $\ZZ$, $\QQ$, and $\FF_2$, and require no geometric bigon or mapping-cone arguments beyond the $\chi_n$ factorization of Lemma~\ref{lem:chin-factor}.
 
-\subsection{The $n$-by-$n$ Parity Constraint for $V$-Tangles}\label{sec:parity}
+\subsection{The \texorpdfstring{$n$}{n}-by-\texorpdfstring{$n$}{n} Parity Constraint for \texorpdfstring{$V$}{V}-Tangles}\label{sec:parity}
 
 \begin{definition}[$V$-tangle multiplicity polynomials]\label{def:vtangle}
 Let $T$ be a $4$-ended tangle whose open-strand matching class is $V$ (i.e.\ $(1, 0) \pmod{2}$ in the slope convention of Definition~\ref{def:balanced}). Under the balanced weighting $w_H = (1, -1, -1, 1)$, the parallel slope class is $v_s = v_{w_H} = H$ (represented by $s = 0/1$). In a fixed $\delta$-grading of the irrational part of $\mathrm{HFT}(T)$ supported on slope $0/1$, let $f_{s,n}(t), \bar{f}_{s,n}(t) \in \ZZ[t^{\pm 1}]$ (with $t = u^2$) denote the Alexander-graded multiplicity polynomials of the conjugate length-$n$ irrational summands $\mathfrak{i}_n(0/1; \{2,3\})$ and $\mathfrak{i}_n(0/1; \{4,1\})$, respectively (even $u$-exponents occur because $T$ is a $V$-tangle). Set
@@ -950,7 +950,7 @@ For a $4$-ended tangle $T$ with two open strands (and no closed components) indu
 
 We work out three explicit rational curves under $w_H = (1, -1, -1, 1)$ to illustrate the generator counts, the $\operatorname{sgn}(p)$ normalization, the single-$d_2$ closed forms, and the failure of the naive determinant-linear half-width formula.
 
-\subsection{Example 1: $\mathfrak{r}(1/2)$ ($p = 1, q = 2$)}
+\subsection{Example 1: \texorpdfstring{$\mathfrak{r}(1/2)$}{r(1/2)} (\texorpdfstring{$p = 1, q = 2$}{p = 1, q = 2})}
 By Definition~\ref{def:rational}, $\mathfrak{r}(1/2)$ has $2(|p| + q) = 6$ generators: $2q = 4$ in $\{a, c\}$ and $2|p| = 2$ in $\{b, d\}$. Since $p = 1 > 0$, the canonical $d_2$-normalization~\eqref{eq:r-d2-norm} sets $d_2 = 0$ on $\{b, d\}$ and $d_2 = +1$ on $\{a, c\}$.
 
 \begin{itemize}
@@ -967,7 +967,7 @@ so $\mathrm{hw}_r(1/2) = 2$.
 \item \emph{Transport under $h_k \in \Gamma_0(2)$ (Lemma~\ref{lem:stab-inv}):} For $k = 1$, $h_1(1/2) = 5/2$ (with $p = 5, q = 2$). Its pairing with $\mathfrak{r}(1/0)$ is again $V_t^2$ (rank $4 = 2|q|$), confirming $\mathrm{hw}_r(5/2) = \mathrm{hw}_r(1/2) = 2$.
 \end{itemize}
 
-\subsection{Example 2: $\mathfrak{r}(-1/2)$ ($p = -1, q = 2$, illustrating $\operatorname{sgn}(p) = -1$)}
+\subsection{Example 2: \texorpdfstring{$\mathfrak{r}(-1/2)$}{r(-1/2)} (\texorpdfstring{$p = -1, q = 2$}{p = -1, q = 2}, illustrating \texorpdfstring{$\operatorname{sgn}(p) = -1$}{sgn(p) = -1})}
 Again $\mathfrak{r}(-1/2)$ has $6$ generators ($4$ in $\{a, c\}$, $2$ in $\{b, d\}$). Because $p = -1 < 0$, the canonical $d_2$-normalization~\eqref{eq:r-d2-norm} sets $d_2 = 0$ on $\{b, d\}$ and $d_2 = \operatorname{sgn}(-1) = -1$ on $\{a, c\}$. In Lemma~\ref{lem:support}, this sign flip keeps $d_2(x, y, \alpha) = d_2(y) - d_2(x) + L(\alpha)$ even and non-negative while removing all $\{a, c\}$ generators of $\mathfrak{r}(-1/2)$ from the $F_3$ family in Lemma~\ref{lem:H0-zero}.
 
 \begin{itemize}
@@ -979,7 +979,7 @@ still concentrated in the single degree $d_2 = 2$, with rank $4 = 4|p|$.
 \item \emph{Pairing with $\mathfrak{r}(1/0)$:} We obtain $\HF(\mathfrak{r}(-1/2), \mathfrak{r}(1/0)) = u^{-2} + 2 + u^2$, so $\mathrm{hw}_r(-1/2) = 2$.
 \end{itemize}
 
-\subsection{Example 3: $\mathfrak{r}(3/4)$ ($p = 3, q = 4$, with $\det = 4$ and $\mathrm{hw}_r = 2$)}
+\subsection{Example 3: \texorpdfstring{$\mathfrak{r}(3/4)$}{r(3/4)} (\texorpdfstring{$p = 3, q = 4$}{p = 3, q = 4}, with \texorpdfstring{$\det = 4$}{det = 4} and \texorpdfstring{$\mathrm{hw}_r = 2$}{hw\_r = 2})}
 Here $\mathfrak{r}(3/4)$ has $2(|p| + q) = 14$ generators: $2q = 8$ in $\{a, c\}$ and $2|p| = 6$ in $\{b, d\}$. This example demonstrates both the rank mismatch between $\HF(\mathfrak{r}(p/q), \mathfrak{r}(1/0))$ and $D_{p/q} + B_{p/q}$ and the failure of the naive half-width estimate $|\det|$.
 
 \begin{itemize}
@@ -1007,7 +1007,8 @@ with total rank $24 = 8 \cdot 1 \cdot 3$ and half-width $4 = 2 + \mathrm{hw}_r(3
 \textbf{All results in this section are strictly independent computational verifications and are \emph{not} used in any proof in Sections~\ref{sec:single-d2}--\ref{sec:parity-3w}} (except for the explicit half-width comparison noted in Definition~\ref{def:hwr} and Section~\ref{sec:limitations}). All computations were executed over $\FF_2$ in the exact morphism-complex engine of the repository at data commit \texttt{cf21763}; script paths are listed in Appendix~\ref{app:repro}.
 
 \begin{center}
-\begin{tabular}{@{}lll@{}}
+\footnotesize
+\begin{tabular}{@{}p{0.34\textwidth}p{0.36\textwidth}p{0.25\textwidth}@{}}
 \toprule
 Claim verified & Scope tested & Observed result \\
 \midrule
@@ -1032,8 +1033,8 @@ Infinite family $\mathfrak{r}(p/(p\pm 1))$ vs.\ $\mathfrak{r}(1/0)$ & Odd $p \in
 \item \textbf{No independent human expert verification yet.} Although every lemma and theorem in Sections~\ref{sec:single-d2}--\ref{sec:parity-3w} is written in full step-by-step form and cross-checked computationally (Section~\ref{sec:comp}), the proofs have not yet been independently refereed by a specialist in Heegaard Floer homology.
 \item \textbf{Half-width identification in Theorem~\ref{thm:h3b}(2).} Theorem~\ref{thm:h3b}(1) depends solely on the definition $\mathrm{hw}_r(p/q) = \mathrm{hw}(\HF(\mathfrak{r}(p/q), \mathfrak{r}(1/0)))$ and Lemma~\ref{lem:stab-inv}. In Theorem~\ref{thm:h3b}(2), the formula $\mathrm{hw} = \mathrm{hw}(D_{p'/q'}(u)) + 2n$ is proved unconditionally; rewriting $\mathrm{hw}(D_{p'/q'}(u))$ as $\mathrm{hw}_r(p'/q')$ relies on the equality $\mathrm{hw}(D_{p/q}(u)) = \mathrm{hw}(\HF(\mathfrak{r}(p/q), \mathfrak{r}(1/0)))$, which is verified computationally for all coprime odd $1 \le p \le 13$, $1 \le q \le 13$ ($0$ exceptions) but not proved here for arbitrary $(p, q)$.
 \item \textbf{Non-parallel irrational pairs ($v_s \neq v_w, n \ge 2$).} The polynomial identity $\HF(\mathfrak{r}(p/q), \mathfrak{i}_n(s;P) \oplus \mathfrak{i}_n(s;Q)) = 2n(u+u^{-1})\HF(\mathfrak{r}(p/q), \mathfrak{r}(s))$ is verified only for $n \in \{1, 2, 3, 4\}$ and lacks a formal cocycle proof for arbitrary $n$; it is excluded from Theorem~\ref{thm:h3b}.
-\item \textbf{No claims about Conway mutation or Lemma~A.1.} This paper does not use any midpoint pullback lemma under half-twists, nor any relative-to-absolute Alexander shift hypothesis. In particular, the failing exploratory script \texttt{missing\_lemma\_a/02\_check\_Dtau\_midpoint\_and\_tangles.py} in the companion repository does not pertain to any result proved in this paper.
-\item \textbf{Compilation environment.} No local LaTeX compiler was available in the Windows environment used to prepare this manuscript; the source \texttt{paper\_a\_full.tex} is standard \texttt{amsart} LaTeX intended for compilation via Overleaf, TeX Live, MiKTeX, or Tectonic (\texttt{pdflatex paper\_a\_full.tex \&\& pdflatex paper\_a\_full.tex}).
+\item \textbf{No claims about Conway mutation or Lemma~A.1.} This paper does not use any midpoint pullback lemma under half-twists, nor any relative-to-absolute Alexander shift hypothesis. In particular, the failing exploratory script \path{missing_lemma_a/02_check_Dtau_midpoint_and_tangles.py} in the companion repository does not pertain to any result proved in this paper.
+\item \textbf{Compilation environment.} No local LaTeX compiler was available in the Windows environment used to prepare this manuscript; the source \path{paper_a_full.tex} is standard \texttt{amsart} LaTeX intended for compilation via Overleaf, TeX Live, MiKTeX, or Tectonic (running \texttt{pdflatex} twice on \path{paper_a_full.tex}).
 \end{enumerate}
 
 %==============================================================================
@@ -1044,16 +1045,17 @@ Infinite family $\mathfrak{r}(p/(p\pm 1))$ vs.\ $\mathfrak{r}(1/0)$ & Odd $p \in
 For traceability, the table below maps each section of this paper to the corresponding verification scripts in the repository \texttt{https://github.com/gkaratzias/knotai-slice-genus-gap} (data commit \texttt{cf21763}). No internal script path is invoked inside any theorem statement or proof.
 
 \begin{center}
-\begin{tabular}{@{}ll@{}}
+\footnotesize
+\begin{tabular}{@{}p{0.37\textwidth}p{0.59\textwidth}@{}}
 \toprule
 Paper section & Repository verification directory / script \\
 \midrule
-Section~\ref{sec:single-d2} (Theorem~\ref{thm:single-d2}, Beatty--Euler) & \texttt{v9\_deep\_structure/proof\_attack\_final4/sub1\_single\_d2\_vanishing/} \\
-Section~\ref{sec:h3b} (Lemma~\ref{lem:cone-iso}, $\chi_n$ cone) & \texttt{v9\_deep\_structure/proof\_attack\_final3/lemma1\_chin\_homology/} \\
-Section~\ref{sec:h3b} (Theorem~\ref{thm:h3b}, $\Gamma_0(2)$ laws) & \texttt{v9\_deep\_structure/proof\_attack\_final6/h3b\_halfwidth\_proof/} \\
-Section~\ref{sec:parity} (Theorem~\ref{thm:parity}, parity law) & \texttt{v9\_deep\_structure/proof\_attack\_final6/exclude\_odd\_ab/} \\
-Section~\ref{sec:3w} (Theorem~\ref{thm:3w}, 3 weightings) & \texttt{v9\_deep\_structure/proof\_attack\_final6/three\_weightings\_and\_2comp/} \\
-Section~\ref{sec:comp} (unified runner \& checksums) & \texttt{run\_reproduce.py}, \texttt{RESULTS.md}, \texttt{LIMITATIONS.md} \\
+Section~\ref{sec:single-d2} (Theorem~\ref{thm:single-d2}, Beatty--Euler) & \path{v9_deep_structure/proof_attack_final4/sub1_single_d2_vanishing/} \\
+Section~\ref{sec:h3b} (Lemma~\ref{lem:cone-iso}, $\chi_n$ cone) & \path{v9_deep_structure/proof_attack_final3/lemma1_chin_homology/} \\
+Section~\ref{sec:h3b} (Theorem~\ref{thm:h3b}, $\Gamma_0(2)$ laws) & \path{v9_deep_structure/proof_attack_final6/h3b_halfwidth_proof/} \\
+Section~\ref{sec:parity} (Theorem~\ref{thm:parity}, parity law) & \path{v9_deep_structure/proof_attack_final6/exclude_odd_ab/} \\
+Section~\ref{sec:3w} (Theorem~\ref{thm:3w}, 3 weightings) & \path{v9_deep_structure/proof_attack_final6/three_weightings_and_2comp/} \\
+Section~\ref{sec:comp} (unified runner \& checksums) & \path{run_reproduce.py}, \path{RESULTS.md}, \path{LIMITATIONS.md} \\
 \bottomrule
 \end{tabular}
 \end{center}
