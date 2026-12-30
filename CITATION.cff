@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or the associated preprints, please cite them using the metadata below."
+title: "Parity, Rank, and Half-Width Laws for Peculiar Modules over F_2: Single-d_2 Vanishing and Gamma_0(2)-Equivariant Structure"
+authors:
+  - family-names: Karatzias
+    given-names: George
+    affiliation: "KnotAI Visuals"
+    email: "georgekaragr@gmail.com"
+doi: "10.5281/zenodo.25798068"
+url: "https://zenodo.org/records/25798068"
+repository-code: "https://github.com/gkaratzias/knotai-slice-genus-gap"
+license: "CC-BY-4.0"
+date-released: "2026-12-30"
+references:
+  - type: article
+    title: "On (t+1)^4-Divisibility of Alexander-Collapsed Knot Floer Differences under Conway Mutation: Proven Reductions, Cross-Slope Grading Calibration, and Computational Evidence"
+    authors:
+      - family-names: Karatzias
+        given-names: George
+        affiliation: "KnotAI Visuals"
+    doi: "10.5281/zenodo.25770101"
+    url: "https://zenodo.org/records/25770101"
+    year: 2026
