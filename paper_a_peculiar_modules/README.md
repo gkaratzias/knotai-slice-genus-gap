@@ -1,0 +1,19 @@
+# `paper_a_peculiar_modules` (Paper A)
+
+**Title:** *Parity, Rank, and Half-Width Laws for Peculiar Modules over `F₂`: Single-`d₂` Vanishing and `Γ₀(2)`-Equivariant Structure*
+
+This folder contains the clean, **self-contained algebraic theorems** split out from the frozen Conway mutation preprint (`paper_mutation_divisibility/`, Zenodo v4.1: `10.5281/zenodo.25770101`).
+
+**Scope:** Paper A contains **no claim about Conway mutation or `(t+1)^4`-divisibility**, and does **not** use Lemma A.1, `Proposition 3.5`, `Theorem 3.6`, or the arbitrary-`n` `v_s ≠ v_w` irrational polynomial identity.
+
+## Files
+- `Paper_A_Peculiar_Modules.pdf` — Compiled 2-page PDF (`build_pdf_a.py`, ReportLab).
+- `paper_a.tex` — Clean `amsart` LaTeX source (no internal filenames in theorem headers; all script paths in Appendix A).
+- `build_pdf_a.py` — Pure-Python PDF builder.
+
+## Reproducibility
+Run the single command from the repository root:
+```powershell
+.venv\Scripts\python.exe run_reproduce.py
+```
+Outputs and SHA-256 checksums are written to `../RESULTS.md`. Known non-passing/exploratory scripts are listed in `../LIMITATIONS.md`.

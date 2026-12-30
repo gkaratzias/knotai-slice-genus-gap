@@ -1,0 +1,21 @@
+{
+  "raw_hits": {
+    "ckmc": 8,
+    "captrivial": 14,
+    "targeted": 34,
+    "sum_raw": 56
+  },
+  "distinct_within_run_by_D_deltaP": {
+    "ckmc": 2,
+    "captrivial": 6,
+    "targeted": 9
+  },
+  "overlaps": {
+    "ckmc_and_targeted": 2,
+    "ckmc_and_captrivial": 0,
+    "targeted_and_captrivial": 0
+  },
+  "dedup_union_ckmc_and_targeted": 9,
+  "dedup_union_all_three": 15,
+  "note": "Deduplication uses the exact mirror-normalized (D(t), delta_P(t,d)) invariant signature. Two distinct knot pairs with identical (D, delta_P) would be merged conservatively (lower bound)."
+}

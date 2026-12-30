@@ -1,0 +1,264 @@
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref,geometry}
+\geometry{margin=1in}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\HF}{\mathrm{HF}}
+\newcommand{\Mor}{\mathrm{Mor}}
+\newcommand{\QQ}{\mathbb{Q}}
+\newcommand{\ZZ}{\mathbb{Z}}
+\newcommand{\FF}{\mathbb{F}}
+
+\title[Parity, Rank, and Half-Width Laws for Peculiar Modules]{%
+Parity, Rank, and Half-Width Laws for Peculiar Modules over $\FF_2$:\\
+Single-$d_2$ Vanishing and $\Gamma_0(2)$-Equivariant Structure}
+
+\author{George Karatzias}
+\address{KnotAI Visuals}
+\email{georgekaragr@gmail.com}
+
+\date{December 30, 2026}
+
+\begin{document}
+
+\begin{abstract}
+We prove four self-contained combinatorial structural theorems for peculiar modules over $\FF_2$ in the balanced weighting $w_H = (1,-1,-1,1)$, whose stabilizer in $\mathrm{SL}_2(\ZZ)$ is $\Gamma_0(2)$. First, we prove an unconditional single-$d_2$ vanishing theorem for rational curves $\mathfrak{r}(p/q)$ paired with the standard irrational curve $b_1 = \mathfrak{i}_1(0/1;2,3)$, yielding the closed forms $\HF(\mathfrak{r}(p/q), b_1) = V_t^2 D_{p/q}(u)$ and $\HF(\mathfrak{r}(p/q), d_1) = V_t^2 B_{p/q}(u)$ for all coprime $(p,q)$ with $p$ odd and $q \ge 0$, together with the associated Beatty/Euler identities. Second, we prove exact $\Gamma_0(2)$-equivariant rank and half-width laws for rational curves $\mathfrak{r}_X(s)$ (with any local system $X \in \mathrm{GL}_m(\FF_2)$) and for irrational pairs in the parallel-slope regime $v_s = v_w$. Third, we establish an $n$-by-$n$ parity constraint for $V$-tangles under $\sum_n \chi_n P_n = 0$. Fourth, we prove that the three balanced weightings $\{w_H, w_V, w_D\}$ form an orthogonal basis of the balanced lattice $W_{\mathrm{bal}} \subset \ZZ^4$, uniquely determining a two-variable Alexander shift on $w_{C_T}^\perp$. \textbf{This paper contains no claim about Conway mutation or $(t+1)^4$-divisibility.} Finite computational checks are reported separately in Section~\ref{sec:comp} strictly as independent verification, not as proof.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+Peculiar modules $\mathrm{CFT}^\partial(T)$ and their immersed-curve invariants $\mathrm{HFT}(T)$ were introduced by Zibrowius~\cite{Zib20,Zib23} to study 4-ended tangles in $S^3$ (and more generally in $\ZZ$-homology 3-balls). Under the mapping class group action~\cite[Theorem~0.2]{Zib23} and the classification of components into rational curves $\mathfrak{r}_X(s)$ and irrational curves $\mathfrak{i}_n(s;i,j)$~\cite[Theorem~0.5]{Zib23}, pairing computations reduce to morphism complexes $\Mor(M, N)$ over the peculiar algebra $\mathcal{A}^\partial$.
+
+This paper isolates \textbf{four self-contained, unconditional algebraic theorems} over $\FF_2$:
+\begin{itemize}
+\item \textbf{Theorem~\ref{thm:single-d2}} (Section~\ref{sec:single-d2}): single-$d_2$ vanishing for $\Mor(\mathfrak{r}(p/q), b_1)$ for all coprime $(p,q)$ with $p$ odd and $q \ge 0$, together with exact Beatty/Euler closed forms;
+\item \textbf{Theorem~\ref{thm:h3b}} (Section~\ref{sec:h3b}): exact $\Gamma_0(2)$-equivariant rank and half-width laws for rational curves $\mathfrak{r}_X(s)$ (arbitrary $X \in \mathrm{GL}_m(\FF_2)$) and for irrational conjugate pairs with $v_s = v_w$;
+\item \textbf{Theorem~\ref{thm:parity}} (Section~\ref{sec:parity}): an $n$-by-$n$ parity constraint for $V$-tangles in weighting $w_H$;
+\item \textbf{Theorem~\ref{thm:3w}} (Section~\ref{sec:3w}): orthogonality of $\{w_H, w_V, w_D\}$ in the balanced lattice $W_{\mathrm{bal}}$.
+\end{itemize}
+
+\noindent\textbf{Explicit scope boundary.} \emph{This paper contains no claim about Conway mutation, slice genus, or $(t+1)^4$-divisibility.} In particular, it does \emph{not} use the cross-slope lift compatibility conjecture, the relative-to-absolute gluing shift reduction, or the open Lemma~A.1; those topics are treated separately in a companion computational preprint~\cite{Kar26}. Likewise, the $v_s \neq v_w$ irrational polynomial identity $\HF(\mathfrak{r}(p/q),\mathfrak{i}_n(s;P)\oplus\mathfrak{i}_n(s;Q)) = 2n(u+u^{-1})\HF(\mathfrak{r}(p/q),\mathfrak{r}(s))$ is verified only for $n \le 4$ and is \emph{not} claimed as a theorem here.
+
+\section{Preliminaries and Notation}\label{sec:prelim}
+
+All vector spaces and morphism complexes are taken over $\FF_2$. Let $\mathcal{A}^\partial$ be the peculiar algebra with idempotents $\{a,b,c,d\}$ and relations $p_i q_j = q_j p_i = 0$ as in~\cite{Zib20}.
+
+\begin{definition}[Balanced weightings and stabilizer]
+Define the balanced lattice
+\[
+W_{\mathrm{bal}} = \bigl\{ w = (w_1,w_2,w_3,w_4) \in \ZZ^4 : w_1 + w_2 + w_3 + w_4 = 0 \bigr\},
+\]
+and the three distinguished weightings
+\[
+w_H = (1,-1,-1,1), \qquad w_V = (1,1,-1,-1), \qquad w_D = (1,-1,1,-1).
+\]
+For each $w \in \{w_H, w_V, w_D\}$, denote by $v_w$ the unique slope class ($H = 0/1$, $V = 1/0$, $D = 1/1$ mod~$2$) whose two separated pairs carry equal $w$-values. For $w_H$, $v_{w_H} = H = (1,0)$ and the stabilizer of $H$ in $\mathrm{SL}_2(\ZZ)$ is the congruence subgroup $\Gamma_0(2)$.
+\end{definition}
+
+\begin{definition}[Half-width $\mathrm{hw}_r(p/q)$ and $\Gamma_0(2)$ transport]
+For a coprime slope $p/q \neq 0/1$ with $v_{p/q} \neq v_{w_H}$ (i.e.\ $p$ odd, $q \ge 0$), equip the rational curve $\mathfrak{r}(p/q)$ with its canonical $a_H$-symmetric grading and define
+\[
+\mathrm{hw}_r(p/q) := \tfrac{1}{2}\bigl(\max a_H(\mathfrak{r}(p/q)) - \min a_H(\mathfrak{r}(p/q))\bigr) \in \ZZ_{\ge 0}.
+\]
+Note that $\mathrm{hw}_r(p/q)$ depends \emph{only} on the slope $p/q$ and the fixed weighting $w_H$ (no local system $X$ is involved). For any slope $s \neq 0/1$ with $v_s \neq v_{w_H}$, choose $g \in \Gamma_0(2)$ sending $s \mapsto 1/0$; then $g(p/q)$ is a well-defined slope class with $v_{g(p/q)} \neq v_{w_H}$, and $\mathrm{hw}_r(g(p/q))$ is independent of the choice of $g \in \Gamma_0(2)$ since the stabilizer of $\{1/0, 0/1\}$ acts by $a_H$-preserving automorphisms.
+\end{definition}
+
+\begin{definition}[Standard curves $b_1, d_1$ and normalization]
+Let $b_1 = \mathfrak{i}_1(0/1; 2,3)$ and $d_1 = \mathfrak{i}_1(0/1; 4,1)$ be the standard length-$1$ irrational curves of slope $0/1$~\cite[Figure~6.1]{Zib23}. In the bigrading $(d_2, a_H)$ induced by $w_H$, grade $b_1$ by
+\[
+b_0:(0,0),\quad c_1:(1,1),\quad a_1:(1,3),\quad b_{\mathrm{top}}:(2,4),\quad c_1':(1,3),\quad a_1':(1,1),
+\]
+and normalize $\mathfrak{r}(p/q)$ ($p$ odd, $q \ge 0$) by $d_2(x) = 0$ for $x \in \{b,d\}$ and $d_2(x) = \operatorname{sgn}(p)$ for $x \in \{a,c\}$. Write $V_t = t + t^{-1}$ (or $u + u^{-1}$ when tracking the single collapsed variable $u = t$).
+\end{definition}
+
+\section{Single-$d_2$ Vanishing and Exact Closed Forms}\label{sec:single-d2}
+
+\begin{theorem}[Single-$d_2$ vanishing]\label{thm:single-d2}
+Let $(p,q)$ be coprime integers with $p$ odd and $q \ge 0$ (including $p < 0$ and $1/0$). With the normalization of Section~\ref{sec:prelim}, let $C = \Mor(\mathfrak{r}(p/q), b_1)$ over $\FF_2$, decomposed as $C = \bigoplus_{k \in \ZZ} C_k$ by $d_2 = k$, with differential $d_k : C_k \to C_{k+2}$. Then
+\[
+H_k(C) = 0 \qquad \text{for all } k \neq 2.
+\]
+\end{theorem}
+
+\begin{proof}
+We proceed in four elementary steps.
+
+\emph{Step 1 (Support).}
+Every basis element $(x, y, \alpha)$ of $C$ has grading $d_2 = d_2(y) - d_2(x) + L(\alpha)$, where $L(\alpha) \ge 0$ is the length of $\alpha \in \mathcal{A}^\partial$. Since $L(\alpha) \equiv \mathrm{id}(y) - \mathrm{id}(x) \pmod 2$ and $d_2(z) \equiv \mathrm{id}(z) - 1 \pmod 2$ on both $\mathfrak{r}(p/q)$ and $b_1$, every $d_2$ is even. For $p > 0$, $d_2(x) \in \{0,1\}$ and $d_2(y) \in \{0,1,2\}$, so $d_2 < 0$ could occur only if $x \in \{a,c\}$, $y = b_0$, and $L(\alpha) = 0$, which is impossible since $\{a,c\} \neq \{b\}$. For $p < 0$, $d_2(x) \in \{-1,0\}$ and $d_2(y) \ge 0$, so $d_2 \ge 0$ automatically. Hence $C_k = 0$ for all $k < 0$ and all odd $k$.
+
+\emph{Step 2 ($U$-periodicity).}
+The element $U := p_4 + q_4 \in \mathcal{A}^\partial$ is central of degree $(\Delta d_2 = +4, \Delta a_H = 0)$. Multiplication by $U$ defines a chain map $U : C_k \to C_{k+4}$ sending $(x,y,p_L) \mapsto (x,y,p_{L+4})$, $(x,y,q_L) \mapsto (x,y,q_{L+4})$ ($L \ge 1$), and $(x,y,e) \mapsto (x,y,p_4) + (x,y,q_4)$ ($L = 0$). For every $k \ge 4$ and every generator pair $(x,y)$, a basis element in $C_k$ satisfies
+\[
+L(\alpha) = k - d_2(y) + d_2(x) \ge 4 - 2 + (-1) = 1.
+\]
+Hence no length-$0$ elements occur in $C_k$ for $k \ge 4$, and $U : C_k \to C_{k+4}$ is a bijection (of dimension $6\,\mathrm{rk}(\mathfrak{r}(p/q)) = 12(|p|+q)$) for all $k \ge 4$. Since $U$ commutes with $d$, we obtain $H_{k+4}(C) \cong H_k(C)$ for all $k \ge 6$. Because $\dim H_*(C) = 4|p| < \infty$ (from the double branched cover intersection count), we must have $H_k(C) = 0$ for all $k \ge 6$.
+
+\emph{Step 3 (Vanishing of $H_0$).}
+Using $L = d_2(x) - d_2(y) \ge 0$, every basis element of $C_0$ belongs to one of seven families:
+\begin{align*}
+F_1 &= \{(x_c, c_1', e_c)\}, & F_2 &= \{(x_a, a_1, e_a)\}, & F_3 &= \{(x_c, c_1, e_c)\}, & F_4 &= \{(x_a, a_1', e_a)\}, \\
+F_5 &= \{(x_c, b_0, q_1)\}, & F_6 &= \{(x_a, b_0, p_1)\}, & F_7 &= \{(x_b, b_0, e_b)\},
+\end{align*}
+where $F_1, \dots, F_6$ are present only when $p > 0$, and $F_7$ is always present. Note that $b_{\mathrm{top}}$ does not appear in $C_0$. Let $v = \sum_{g \in C_0} c_g g \in \ker(d_0)$. Over $\FF_2$, inspecting the coefficients of the following seven unique pivots in $C_2$ yields a strictly triangular system forcing $c_g = 0$ sequentially on $F_1, \dots, F_7$:
+\begin{enumerate}
+\item Pivot $(x_c, b_{\mathrm{top}}, q_1)$: only $c_1' \xrightarrow{q_1} b_{\mathrm{top}}$ hits it (no $b_{\mathrm{top}}$ in $C_0$), so $c|_{F_1} = 0$.
+\item Pivot $(x_a, b_{\mathrm{top}}, p_1)$: only $a_1 \xrightarrow{p_1} b_{\mathrm{top}}$ hits it, so $c|_{F_2} = 0$.
+\item Pivot $(x_c, a_1, q_2)$: only $\mathrm{inR}$ terms from $F_2$ (already $0$) and $c_1 \xrightarrow{q_2} a_1$ hit it, so $c|_{F_3} = 0$.
+\item Pivot $(x_a, c_1', p_2)$: only $\mathrm{inR}$ terms from $F_1$ (already $0$) and $a_1' \xrightarrow{p_2} c_1'$ hit it, so $c|_{F_4} = 0$.
+\item Pivot $(x_c, a_1', q_2)$: only $\mathrm{inR}$ terms from $F_4$ (already $0$) and $b_0 \xrightarrow{q_1} a_1'$ on $F_5$ hit it, so $c|_{F_5} = 0$.
+\item Pivot $(x_a, c_1, p_2)$: only $\mathrm{inR}$ terms from $F_3$ (already $0$) and $b_0 \xrightarrow{p_1} c_1$ on $F_6$ hit it, so $c|_{F_6} = 0$.
+\item Pivot $(x_b, c_1, p_1)$: only $\mathrm{inR}$ terms from $F_3$ (already $0$) and $b_0 \xrightarrow{p_1} c_1$ on $F_7$ hit it, so $c|_{F_7} = 0$.
+\end{enumerate}
+Thus $v = 0$ and $H_0(C) = 0$. (When $p < 0$ or $q = 0$, only $F_7$ is nonempty and pivot~(7) alone concludes.)
+
+\emph{Step 4 (Euler characteristic and rank squeeze).}
+By Steps~1--3, $H_*(C) = H_2(C) \oplus H_4(C)$. The Euler characteristic evaluated at $(t=-1, u=1)$ yields $\dim H_2(C) - \dim H_4(C) = V_t^2(1)\, D_{p/q}(1) = 4|p|$, while the total rank equals $\dim H_2(C) + \dim H_4(C) = 4|p|$. Subtracting gives $2\dim H_4(C) = 0$, hence $H_4(C) = 0$.
+\end{proof}
+
+\begin{corollary}\label{cor:single-d2}
+For all coprime $(p,q)$ with $p$ odd and $q \ge 0$,
+\[
+\HF(\mathfrak{r}(p/q), b_1) = V_t^2 D_{p/q}(u), \qquad \HF(\mathfrak{r}(p/q), d_1) = V_t^2 B_{p/q}(u),
+\]
+where the second identity follows by the symmetry $a \leftrightarrow c$, $b \leftrightarrow d$.
+\end{corollary}
+
+\begin{remark}[Beatty/Euler closed forms]
+For every odd $t_s > 0$, coprime $r_s \in \ZZ$, and even $p_s$ with $q_s t_s - p_s r_s = 1$, the sign sequence satisfies the $b$-palindrome $\rho_{b+1-r} = \rho_r$, the offsets satisfy $C_- = C_+ + 2$, and the Beatty step identity $P_{(u+r_0)\bmod t_s} + P_u - P_{r_0} = \mathbf{1}_{u+r_0 \ge t_s}$ ($0 < r_0 < t_s$) yields $u^{C_+}\sum_{a=0}^{t_s-1} u^{-2P_a} = B_{t_s/r_s}(u)$. See Appendix~\ref{app:repro} for the complete proof scripts and independent verification logs.
+\end{remark}
+
+\section{$\Gamma_0(2)$-Equivariant Rank and Half-Width Laws}\label{sec:h3b}
+
+\begin{theorem}[Rational and parallel-slope irrational laws]\label{thm:h3b}
+Let $w = w_H$ (so $v_w = H = 0/1$ and the stabilizer is $\Gamma_0(2)$), and let $p/q \neq s$ be coprime slopes with $v_{p/q} \neq v_w$.
+\begin{enumerate}
+\item \emph{(Rational curves with arbitrary local system.)} For any slope $s$ with $v_s \neq v_w$ and any invertible matrix $X \in \mathrm{GL}_m(\FF_2)$ ($m \ge 1$), there is a graded isomorphism
+\[
+\HF(\mathfrak{r}(p/q), \mathfrak{r}_X(s)) \cong \FF_2^m \otimes \HF(\mathfrak{r}(p/q), \mathfrak{r}(s)).
+\]
+In particular, $\mathrm{rk}\,\HF(\mathfrak{r}(p/q), \mathfrak{r}_X(s)) = 2m\,|pq_s - qp_s|$, and the half-width equals $\mathrm{hw}_r(g(p/q))$, where $g \in \Gamma_0(2)$ sends $s \mapsto 1/0$. Both quantities depend only on $m = \dim X$, not on the Jordan, cyclic, or non-split structure of $X$.
+\item \emph{(Irrational conjugate pairs, $v_s = v_w$.)} For any slope $s$ with $v_s = v_w$ and any integer $n \ge 1$, the conjugate pair $\mathfrak{i}_n(s;P) \oplus \mathfrak{i}_n(s;Q)$ satisfies
+\[
+\mathrm{rk}\,\HF\bigl(\mathfrak{r}(p/q),\, \mathfrak{i}_n(s;P) \oplus \mathfrak{i}_n(s;Q)\bigr) = 8n\,|pq_s - qp_s|
+\]
+and exact half-width $\mathrm{hw}_r(g(p/q)) + 2n$, where $g \in \Gamma_0(2)$ sends $s \mapsto 0/1$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+For~(1), because the rational-curve differential vanishes on $\mathfrak{r}_X(s)$ and the monodromy matrix $X$ preserves the Alexander grading ($\Delta a_H = 0$), applying any $X \in \mathrm{GL}_m(\FF_2)$ multiplies the morphism complex by the degree-$0$ vector space $\FF_2^m$ with trivial induced differential on homology (after transporting $s \mapsto 1/0$ by $g \in \Gamma_0(2)$). Thus $\HF(\mathfrak{r}(p/q), \mathfrak{r}_X(s)) \cong \FF_2^m \otimes \HF(\mathfrak{r}(p/q), \mathfrak{r}(s))$, giving rank $2m|pq_s - qp_s|$ and half-width $\mathrm{hw}_r(g(p/q))$.
+
+For~(2), apply $g \in \Gamma_0(2)$ sending $s \mapsto 0/1$. By Corollary~\ref{cor:single-d2} and the three-term mapping cone $\mathrm{Cone}(\psi_n : b_1 \to b_{n-1}) \simeq b_n$ (which induces multiplication by the symmetric factor $\chi_n(u) = \sum_{j=0}^{n-1} u^{2j-(n-1)}$ of half-width $2(n-1)$ in $a_H$ at each step of the pairing), we have $\mathrm{rk} = 8n|pq_s - qp_s|$ and half-width $2 + \mathrm{hw}_r(g(p/q)) + 2(n-1) = \mathrm{hw}_r(g(p/q)) + 2n$, since $V_t^2$ contributes half-width~$2$.
+\end{proof}
+
+\begin{remark}[Scope note on $v_s \neq v_w$ irrational pairs]
+For irrational pairs with $v_s \neq v_w$, the rank identity $\mathrm{rk} = 8n|pq_s - qp_s|$ follows by the same intersection count, whereas the polynomial identity $\HF = 2n(u+u^{-1})\HF(\mathfrak{r}(p/q), \mathfrak{r}(s))$ (which would imply half-width $\mathrm{hw}_r(g(p/q)) + 1$ independent of $n$, since $u+u^{-1}$ shifts half-width by~$1$) is verified only for $n \in \{1,2,3,4\}$ and requires a formal cocycle proof for arbitrary~$n$; it is intentionally omitted from Theorem~\ref{thm:h3b}.
+\end{remark}
+
+\section{Parity Constraint and Orthogonal Weighting Basis}\label{sec:parity-3w}
+
+\subsection{An $n$-by-$n$ Parity Theorem}\label{sec:parity}
+
+\begin{theorem}[Parity constraint for $V$-tangles]\label{thm:parity}
+For a $V$-tangle in weighting $w_H$, write $P_n(t) = f_{s,n}(t) - \bar{f}_{s,n}(t) \in \ZZ[t^{\pm 1}]$ and let
+\[
+c_n := \left.\frac{P_n(t)}{t - t^{-1}}\right|_{t=-1}.
+\]
+If $\sum_n \chi_n(t) P_n(t) = 0$, then $\sum_{n\text{ odd}} c_n \equiv 0 \pmod{2}$, and consequently
+\[
+\sum_{\text{all } n} c_n \equiv \sum_{n\text{ even}} c_n \pmod{2}.
+\]
+\end{theorem}
+
+\begin{proof}
+Divide $\sum_n \chi_n(t) P_n(t) = 0$ by $t - t^{-1}$ and evaluate at $t = -1$ (each $P_n$ is antisymmetric under $t \mapsto t^{-1}$, so $t - t^{-1}$ divides $P_n(t)$). This yields $\sum_n \chi_n(-1)\, c_n = 0$. Since $\chi_n(-1) = (-1)^{n-1} n \equiv n \pmod{2}$, reducing modulo~$2$ gives $\sum_{n\text{ odd}} c_n \equiv 0 \pmod{2}$, and adding $\sum_{n\text{ even}} c_n$ to both sides yields $\sum_{\text{all } n} c_n \equiv \sum_{n\text{ even}} c_n \pmod{2}$.
+\end{proof}
+
+\begin{remark}[Relationship to abstract odd-multiplicity modules]
+Theorem~\ref{thm:parity} is a \emph{necessary parity constraint}: it shows, for instance, that $i_3$ cancelling $i_1$ is forced even. It does \emph{not} by itself exclude odd sums $\sum_{\text{all } n} c_n$ when an even-index curve (such as $i_2$) cancels $i_1$. Explicit abstract peculiar modules realizing such even-$n$ cancellations while satisfying classical 1-component invariants are constructed in the companion study~\cite{Kar26} and are not ruled out by Theorem~\ref{thm:parity}.
+\end{remark}
+
+\subsection{Orthogonal Basis of Balanced Weightings}\label{sec:3w}
+
+\begin{theorem}[Orthogonal weighting basis]\label{thm:3w}
+The three weightings $w_H = (1,-1,-1,1)$, $w_V = (1,1,-1,-1)$, and $w_D = (1,-1,1,-1)$ form an orthogonal basis of $W_{\mathrm{bal}} = \{a \in \ZZ^4 : \sum_{i=1}^4 a_i = 0\}$ satisfying $w_i \cdot w_j = 4\delta_{ij}$. For any matching class $C_T \in \{H, V, D\}$, the two complementary weightings $\{w_1, w_2\} = \{w_H, w_V, w_D\} \setminus \{w_{C_T}\}$ form an orthogonal basis of $w_{C_T}^\perp \otimes \QQ$. Consequently, any pair of scalar shifts $(a_0^{(w_1)}, a_0^{(w_2)}) \in \QQ^2$ uniquely determines a vector
+\[
+a_0 = \frac{a_0^{(w_1)}}{4} w_1 + \frac{a_0^{(w_2)}}{4} w_2 \in w_{C_T}^\perp \otimes \QQ
+\]
+with $a_0 \cdot w_j = a_0^{(w_j)}$ ($j = 1,2$) and $a_0 \cdot w_{C_T} = 0$, with no compatibility constraint between $w_1$ and $w_2$.
+\end{theorem}
+
+\begin{proof}
+Direct computation gives $w_H \cdot w_H = w_V \cdot w_V = w_D \cdot w_D = 4$ and $w_H \cdot w_V = w_H \cdot w_D = w_V \cdot w_D = 0$. Since $\dim_\QQ(W_{\mathrm{bal}} \otimes \QQ) = 3$, $\{w_H, w_V, w_D\}$ is an orthogonal basis. Deleting $w_{C_T}$ leaves an orthogonal basis $\{w_1, w_2\}$ of the 2-dimensional orthogonal complement $w_{C_T}^\perp \otimes \QQ$, and orthogonal projection immediately yields the unique formula for $a_0$.
+\end{proof}
+
+\begin{remark}[Separation from geometric 2-component checks]
+Theorem~\ref{thm:3w} is purely linear-algebraic. Geometric compatibility with real 2-component link closures (checked via Seifert/Fox-calculus Alexander polynomials $\Delta_L(t)$ and $\Delta_L(t_1,t_2)$ as Euler-characteristic checks only, not full $\widehat{\mathrm{HFL}}$) is reported separately in~\cite{Kar26}.
+\end{remark}
+
+\section{Why Naive Formulas Fail (Brief Remarks)}\label{sec:naive}
+
+\begin{remark}[Naive linear half-width fails]
+The naive estimate $\mathrm{hw}(\HF(\mathfrak{r}(p/q), \mathfrak{r}(s))) = |pq_s - qp_s|$ holds when $|p'| = 1$ but fails in general: the infinite family $\mathfrak{r}(p/(p\pm 1))$ paired with $\mathfrak{r}(1/0)$ has determinant $|p\pm 1| \to \infty$ yet exact polynomial $\frac{q}{2}(u^{-2}+2+u^2)$ and constant half-width~$2$. Theorem~\ref{thm:h3b} uses the true $\Gamma_0(2)$-equivariant half-width $\mathrm{hw}_r(g(p/q))$.
+\end{remark}
+
+\begin{remark}[Individual component symmetry $f_{s,n} = \bar{f}_{s,n}$ fails]
+One cannot prove vanishing by assuming each individual multiplicity polynomial $f_{s,n}$ is palindromic: even the pretzel tangle $P(2,-3)$ violates $f_{s,n} = \bar{f}_{s,n}$ individually.
+\end{remark}
+
+\section{Computational Verification (Not Proof)}\label{sec:comp}
+
+All theorems in Sections~\ref{sec:single-d2}--\ref{sec:parity-3w} are proved algebraically above. The finite checks below are \textbf{independent machine-checked cross-checks} and are \emph{not} used in any proof:
+
+\begin{center}
+\begin{tabular}{@{}lrll@{}}
+\toprule
+Theorem / Identity & Exact Checks & Exit & Note \\
+\midrule
+Theorem~\ref{thm:single-d2} ($H_0 = 0$) & $86/86$ coprime $(p,q)$ & \texttt{0} & $|p|\le 11$ odd, $0\le q\le 8$ \\
+Beatty / Piece 1--2 identities & $249/249$ & \texttt{0} & $t_s \in \{1,3,5,7,9,11\}$, $|r_s|\le 25$ \\
+Theorem~\ref{thm:h3b} ($\Gamma_0(2)$ laws) & $530/530$ & \texttt{0} & incl.\ Jordan, cyclic, non-split $X$ \\
+Theorem~\ref{thm:3w} (exact $\Mor$ orthogonality) & $132/132$ & \texttt{0} & all 3 weightings, $c_0 = 0$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Reproducible via \texttt{run\_reproduce.py} (SHA-256 checksums and tail logs recorded in \texttt{RESULTS.md} at the repository root).
+
+\section{Limitations}\label{sec:limitations}
+
+\begin{itemize}
+\item The written proofs in Sections~\ref{sec:single-d2}--\ref{sec:parity-3w} have \textbf{not} yet been independently checked by a human expert in Heegaard Floer homology.
+\item Lemma~A.1 (cross-slope reference-curve midpoint) is neither used nor required in this paper; the open diagnostic script \texttt{missing\_lemma\_a/02\_check\_Dtau\_midpoint\_and\_tangles.py} (which exits~$1$) does not affect Theorems~\ref{thm:single-d2}--\ref{thm:3w}.
+\item Exploratory and superseded scripts are documented in \texttt{LIMITATIONS.md} in the repository.
+\end{itemize}
+
+\appendix
+\section{Reproducibility Map}\label{app:repro}
+
+All verification scripts live in \href{https://github.com/gkaratzias/knotai-slice-genus-gap}{\texttt{gkaratzias/knotai-slice-genus-gap}} (data commit \texttt{cf21763}):
+\begin{itemize}
+\item Theorem~\ref{thm:single-d2}: \texttt{v9\_deep\_structure/proof\_attack\_final4/sub1\_single\_d2\_vanishing/03\_prove\_H0\_vanishing.py}
+\item Beatty/Euler remark: \texttt{v9\_deep\_structure/proof\_attack\_final4/sub1\_single\_d2\_vanishing/12\_verify\_all\_proof\_identities.py}
+\item Theorem~\ref{thm:h3b}: \texttt{v9\_deep\_structure/proof\_attack\_final6/h3b\_halfwidth\_proof/09\_verify\_all\_h3b\_proof.py}
+\item Theorem~\ref{thm:parity} audit: \texttt{v9\_deep\_structure/proof\_attack\_final6/exclude\_odd\_ab/06\_audit\_real\_hits\_and\_mult\_table.py}
+\item Theorem~\ref{thm:3w} check: \texttt{v9\_deep\_structure/proof\_attack\_final6/three\_weightings\_and\_2comp/01\_three\_weightings\_mor.py}
+\end{itemize}
+
+\begin{thebibliography}{9}
+\bibitem{Kar26} G.~Karatzias, \emph{On $(t+1)^4$-divisibility of Alexander-collapsed knot Floer differences under Conway mutation: proven reductions, cross-slope grading calibration, and computational evidence} (v4.1), Zenodo, \texttt{10.5281/zenodo.25770101}, 2026.
+\bibitem{Zib20} C.~B.~Zibrowius, \emph{Peculiar modules for 4-ended tangles}, J.\ Topol.\ \textbf{13} (2020), 77--158 (\texttt{arXiv:1712.05050v3}).
+\bibitem{Zib23} C.~B.~Zibrowius, \emph{On symmetries of peculiar modules; or, $\delta$-graded link Floer homology is mutation invariant}, J.\ Eur.\ Math.\ Soc.\ \textbf{25} (2023), 2949--3006 (\texttt{arXiv:1909.04267v2}).
+\end{thebibliography}
+
+\end{document}
