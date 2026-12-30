@@ -2,14 +2,17 @@
 
 **Title:** *Parity, Rank, and Half-Width Laws for Peculiar Modules over `F₂`: Single-`d₂` Vanishing and `Γ₀(2)`-Equivariant Structure*
 
+**Zenodo Preprint (24 pages):** [https://zenodo.org/records/25798068](https://zenodo.org/records/25798068) (DOI: `10.5281/zenodo.25798068`)
+
 This folder contains the clean, **self-contained algebraic theorems** split out from the frozen Conway mutation preprint (`paper_mutation_divisibility/`, Zenodo v4.1: `10.5281/zenodo.25770101`).
 
 **Scope:** Paper A contains **no claim about Conway mutation or `(t+1)^4`-divisibility**, and does **not** use Lemma A.1, `Proposition 3.5`, `Theorem 3.6`, or the arbitrary-`n` `v_s ≠ v_w` irrational polynomial identity.
 
 ## Files
-- `Paper_A_Peculiar_Modules.pdf` — Compiled 2-page PDF (`build_pdf_a.py`, ReportLab).
-- `paper_a.tex` — Clean `amsart` LaTeX source (no internal filenames in theorem headers; all script paths in Appendix A).
-- `build_pdf_a.py` — Pure-Python PDF builder.
+- `paper_a_full.tex` — Complete 24-page `amsart` LaTeX source published on Zenodo (`10.5281/zenodo.25798068`; no internal filenames in theorem headers, all script paths in Appendix A). Compile via Overleaf, TeX Live, MiKTeX, or Tectonic.
+- `Paper_A_Peculiar_Modules.pdf` — Earlier 2-page executive summary PDF (`build_pdf_a.py`, ReportLab).
+- `paper_a.tex` — Earlier 2-page summary LaTeX source.
+- `build_pdf_a.py` — Pure-Python PDF builder for the 2-page summary.
 
 ## Reproducibility
 Run the single command from the repository root:
