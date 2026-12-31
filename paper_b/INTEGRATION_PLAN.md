@@ -14,7 +14,7 @@
 | v4.1 location | Current text | Change for Paper B |
 |---|---|---|
 | Abstract (line 45) | "(v) a slope-independence reduction ... under relative additivity, closed-link conjugation symmetry, and per-slope univariate symmetry" | add: the per-slope univariate symmetry input (**Lemma A.1**) is now established in its corrected **block** form and the cycle closes (Prop. 3.5 / Thm 3.6 no longer conditional on the old Lemma A.1). |
-| §3.5 Prop. (label `prop:lemma-a`, lines 140–142) | "OPEN / conditional on Lemma A.1" | restate with the corrected block form; status **PROVEN** from Zibrowius Thm 0.2 + 0.9/6.1 + functoriality (computationally verified by `01`–`09`). |
+| §3.5 Prop. (label `prop:lemma-a`, lines 140–142) | "OPEN / conditional on Lemma A.1" | restate with the corrected block form; status **PROVEN from the matching naturality (F)** (Zibrowius Thm 0.2 + 0.9/6.1 + the matching argument), **VERIFIED** by `01`–`09`. |
 | Theorem `thm:c0` (lines 144–146) | "PROVEN conditional on (H1)–(H3)" | unchanged; the **Lemma A.1** part of (H3) is now supplied; (H3) still needs the true Γ₀(2) half-width asymptotics and the arbitrary-`n` cocycle. |
 | §6 Open Problem 1 (line 194) | "Lemma A.1: Prove inductively ... the diagnostic script ... currently exits 1 ... not yet resolved" | remove the old diagnostic note; state the corrected lemma and replace the remaining gap by: (a) explicit `D(τ_k)` for the other three half-twists (optional technical check), (b) formal write-up of the functoriality `r∘ρ = ρ∘r`, (c) the other open problems unchanged. |
 | §5 Refuted / §3.5 | — | add a short "Refuted intermediate formulation" remark: individual `b_n,d_n` midpoints need **not** be equal; under `w_D` they are `∓1/2` (`τ`) / `∓m` (`τ^m`), the pair cancels. The old formulation (all individual midpoints equal) and the old script's `w_H` comparison (inadmissible for slope `0/1`) are wrong. |
@@ -44,6 +44,14 @@ need not coincide.
 4. In Case 2 the factors `t_b+t_b⁻¹` and `t_d+t_d⁻¹` both collapse to `t+t⁻¹`
    under `Φ_w` and cancel; they are symmetric and do not move the centre.
 
+**Naturality input (F)** (isolated in `paper_b.tex`): for every half-twist word
+`ρ`, `r(ρ⁻¹(b_n)) = ρ⁻¹(d_n)` and `r(ρ⁻¹(r_X)) = ρ⁻¹(r_{X⁻¹})`; i.e. `ρ⁻¹` maps
+the reference matching at slope `0/1` to the matching of the two parallel pairs at
+the image slope.  Proved by the matching argument (a homeomorphism maps a matching
+to a matching, hence "the other pair" to "the other pair") and verified for 300
+random words in `09`.  Lemma A.1 and Prop. 3.5 are labelled **PROVEN from (F),
+VERIFIED** rather than unconditional "PROVEN".
+
 **Computational verification** (`v9_deep_structure/proof_attack_final7/lemma_a1/`):
 `01`–`02` (corrected `A_4` lifts, full cancellation, block symmetry for `n=1,2,3`),
 `04`–`05` (`A_34` Mor invariants: `τ(b_n)=i_n(-1/1;{2,4})`, `τ(d_n)=i_n(-1/1;{1,3})`),
@@ -57,8 +65,10 @@ With the corrected Lemma A.1, the per-slope symmetric lift `L_s` of Proposition
 `prop:lemma-a` is obtained from Zibrowius Thm 0.2 + 0.9/6.1 and the single-variable
 collapse `Φ_w`; the "single shift `a_s`" is the block centre of Lemma A.1, not equal
 midpoints of `b_n,d_n`.  The Case-2 cancellation is unchanged.  Therefore:
-- `prop:lemma-a`: restate with the block form and mark **PROVEN** (the structural
-  argument) + **VERIFIED** (computations).
+- `prop:lemma-a`: restate with the block form and mark **PROVEN from the matching
+  naturality (F)** + **VERIFIED** (computations).  (F) is proved by the matching
+  argument and verified for 300 random words; the full formal write-up of (F) for
+  arbitrary words is still desirable.
 - `thm:c0`: remains **PROVEN conditional on (H1)–(H3)**; the Lemma A.1 input to (H3)
   is supplied, while (H3)'s rank/half-width asymptotics and the arbitrary-`n` cocycle
   are still needed.

@@ -43,7 +43,7 @@ D(t) = \sum_{\delta} D_\delta(t) \in \ZZ[t^{\pm 1}], \qquad D_\delta(t) = P_\del
 \]
 While $\delta$-graded knot Floer homology is known to be mutation invariant (Zibrowius, \emph{J.\ Eur.\ Math.\ Soc.}\ 25 (2023), 2949--3006), the bigraded difference $D(t)$ is frequently nonzero. Across all verified mutant cohorts tested here---including non-algebraic tangles such as Zibrowius's $T_{\mathrm{CKMC}}$, $T_{16n197566} \mid T_b$, and high-rank pairings up to closure rank $453$---we observe that $(t+1)^4 \mid D_\delta(t)$ on every mirror-aligned $\delta$-slice whenever $D \neq 0$, with zero counterexamples found. Moreover, for single mutations, the quotient $Q(t) = D(t)/((t-1)^2(t+1)^4)$ has fixed sign in all tested examples (whereas fixed sign fails for composite two-mutation knots).
 
-This preprint strictly separates \textbf{proved theorems}, \textbf{primary-source literature audits}, \textbf{refuted intermediate claims}, \textbf{reproducible computational evidence}, and \textbf{open gaps}. In particular, we prove: (i)~unconditional single-$d_2$ vanishing $H_{d_2 \neq 2}(\Mor(\mathfrak{r}(p/q), b_1)) = 0$ for all coprime $(p,q)$ with $p$ odd, $q \ge 0$, closing the $\chi_n(u)$ homology cone and exact Beatty/Euler closed forms; (ii)~the $\Gamma_0(2)$-equivariant rank and half-width law for rational curves $\mathfrak{r}_X(s)$ and for $v_s=v_w$ irrational pairs (while the arbitrary-$n$ identity for $v_s\neq v_w$ is verified computationally at $110/110$ and left open for general $n$); (iii)~an $n$-by-$n$ parity theorem showing that only even-index irrational curves $i_n$ can theoretically yield multiplicity~$2$ at $t=-1$; (iv)~an orthogonal-basis theorem for the three balanced weightings $\{w_H, w_V, w_D\}$ yielding a unique two-variable shift for any 4-ended tangle without closed components; (v)~a corrected midpoint-alignment lemma (Lemma~\ref{lem:A1}, block form): after pullback along any half-twist word the reference set is conjugation-invariant, so every component of a slope block shares a single centre $c(\rho,w)$ independent of $X$ and $n$ --- individual $\mathfrak{b}_n,\mathfrak{d}_n$ midpoints need not agree and their shifts cancel in the conjugate pair (the earlier formulation demanding equal individual midpoints is refuted); and (vi)~a slope-independence reduction showing that the gluing shift $c_0(p/q)$ is independent of $p/q$ under relative additivity, closed-link conjugation symmetry, and the resulting per-slope univariate symmetry. The full conjecture remains \textbf{open}, with the exact remaining gaps listed explicitly in Section~\ref{sec:open}. The finite computations supporting Lemma~\ref{lem:A1} ($A_{34}$ Mor invariants, HF-level pair symmetry for $\tau^m$, $m=1,2,3$, and $300$ random half-twist words) are reported separately as independent verification. Not all formal arguments have been independently checked by a human expert.
+This preprint strictly separates \textbf{proved theorems}, \textbf{primary-source literature audits}, \textbf{refuted intermediate claims}, \textbf{reproducible computational evidence}, and \textbf{open gaps}. In particular, we prove: (i)~unconditional single-$d_2$ vanishing $H_{d_2 \neq 2}(\Mor(\mathfrak{r}(p/q), b_1)) = 0$ for all coprime $(p,q)$ with $p$ odd, $q \ge 0$, closing the $\chi_n(u)$ homology cone and exact Beatty/Euler closed forms; (ii)~the $\Gamma_0(2)$-equivariant rank and half-width law for rational curves $\mathfrak{r}_X(s)$ and for $v_s=v_w$ irrational pairs (while the arbitrary-$n$ identity for $v_s\neq v_w$ is verified computationally at $110/110$ and left open for general $n$); (iii)~an $n$-by-$n$ parity theorem showing that only even-index irrational curves $i_n$ can theoretically yield multiplicity~$2$ at $t=-1$; (iv)~an orthogonal-basis theorem for the three balanced weightings $\{w_H, w_V, w_D\}$ yielding a unique two-variable shift for any 4-ended tangle without closed components; (v)~a corrected midpoint-alignment lemma (Lemma~\ref{lem:A1}, block form): given the naturality input \textup{(F)} (a half-twist word maps the reference matching to the matching at the image slope; proved below by the matching argument and verified for $300$ random words), the pulled-back reference set is conjugation-invariant, so every component of a slope block shares a single centre $c(\rho,w)$ independent of $X$ and $n$ --- individual $\mathfrak{b}_n,\mathfrak{d}_n$ midpoints need not agree and their shifts cancel in the conjugate pair (the earlier formulation demanding equal individual midpoints is refuted); and (vi)~a slope-independence reduction showing that the gluing shift $c_0(p/q)$ is independent of $p/q$ under relative additivity, closed-link conjugation symmetry, and the resulting per-slope univariate symmetry. The full conjecture remains \textbf{open}, with the exact remaining gaps listed explicitly in Section~\ref{sec:open}. The finite computations supporting Lemma~\ref{lem:A1} ($A_{34}$ Mor invariants, HF-level pair symmetry for $\tau^m$, $m=1,2,3$, and $300$ random half-twist words) are reported separately as independent verification. Not all formal arguments have been independently checked by a human expert.
 \end{abstract}
 
 \maketitle
@@ -78,7 +78,7 @@ All code, verification logs, and primary-source audits are committed in the publ
 Direct inspection of the LaTeX e-prints of the relevant papers establishes:
 \begin{enumerate}
 \item \textbf{Zibrowius~\cite{Zib23} (\texttt{arXiv:1909.04267v2}):} Exact theorem numbers verified verbatim are Theorems~0.2 (MCG action), 0.5 (linearity/rational--irrational curves), 0.6 (stabilization), 0.9/6.1 (bigraded conjugation symmetry at slope $0/1$), 1.6 (\texttt{thm:PecMod}), and 1.13 (\texttt{thm:GlueingTheorem:HFT}, citing~\cite[Theorem~5.9]{Zib20}). Immediately after Theorem~0.9 (\texttt{Intro.tex:160}), Zibrowius explicitly notes that extending bigraded conjugation symmetry to arbitrary slopes is beyond the scope of the paper because it requires a better understanding of the Alexander grading on curves of arbitrary slope. Both $\CFTd(T)$ and $\HFT(T)$ are treated exclusively as \emph{relatively} bigraded.
-\item \textbf{Zibrowius~\cite{Zib20} (\texttt{arXiv:1712.05050v3}, [PQMod]):} Theorem~5.9 proves \emph{relative} grading additivity $A_{\mathrm{r}(T_1)} + A_{\mathcal{P}} + A_{T_2}$ with no $p/q$-dependent term, but explicitly warns (\texttt{Remark~\ref{rmk:RelativeGradings}}, \texttt{CFTd.tex:420--422}) that all gradings on $\CFTd$, $\mathrm{CFT}^-$, and glued $\mathrm{CFL}$ are regarded as relative only.
+\item \textbf{Zibrowius~\cite{Zib20} (\texttt{arXiv:1712.05050v3}, [PQMod]):} Theorem~5.9 proves \emph{relative} grading additivity $A_{\mathrm{r}(T_1)} + A_{\mathcal{P}} + A_{T_2}$ with no $p/q$-dependent term, but explicitly warns (\cite[Remark \texttt{rmk:RelativeGradings}]{Zib20}, \texttt{CFTd.tex:420--422}) that all gradings on $\CFTd$, $\mathrm{CFT}^-$, and glued $\mathrm{CFL}$ are regarded as relative only.
 \item \textbf{Broader literature check (\texttt{proof\_attack\_final5/c0\_lit\_audit}):} No theorem promoting relative to absolute Alexander gradings for $\CFTd(T)/\HFT(T)$ across arbitrary slopes $p/q$ was found in Zibrowius's arXiv listing (through June 2026), Kotelskiy--Watson--Zibrowius (\texttt{1910.14584v2}, \texttt{2105.06308v3}), \texttt{LMZ} (\texttt{2006.03521v2}), \texttt{2212.08501v2}, or Hanselman--Rasmussen--Watson (\texttt{1604.03466}). Ozsv\'ath--Szab\'o (\texttt{math/0512286}) provides absolute symmetry for closed links only, and Petkova--V\'ertesi (\texttt{1410.2161}) provides absolute additive $(M,A)$ gradings for horizontal-slice $\mathrm{CT}^-$ with shift $|L|/2$.
 \end{enumerate}
 
@@ -149,7 +149,28 @@ $r(\mathrm{Rat}_X)=\mathrm{Rat}_{X^{-1}}$ and $r(\mathfrak{b}_n)=\mathfrak{d}_n$
 (or, in Case~2, through the factor $(t_b+t_b^{-1})=(t_d+t_d^{-1})$ after
 $\Phi_w$-collapse).
 
-\begin{lemma}[Corrected midpoint alignment, block form; PROVEN, VERIFIED]\label{lem:A1}
+The proof uses the following naturality input for the conjugation involution.
+Write $\mathfrak{b}_n=\mathfrak{i}_n(0/1;2,3)$ and
+$\mathfrak{d}_n=\mathfrak{i}_n(0/1;4,1)$; the two pairs $\{2,3\}$ and $\{1,4\}$
+form the matching of the reference curves at slope $0/1$.
+
+\begin{enumerate}
+\item[\textbf{(F)}] For every half-twist word $\rho$ and every $n\ge 1$ and local
+system $X$,
+\[
+  r\big(\rho^{-1}(\mathfrak{b}_n)\big)=\rho^{-1}(\mathfrak{d}_n),\qquad
+  r\big(\rho^{-1}(\mathfrak{r}_X(0/1))\big)=\rho^{-1}(\mathfrak{r}_{X^{-1}}(0/1)),
+\]
+i.e.\ $\rho^{-1}$ maps the reference matching at slope $0/1$ to the matching of
+the two parallel pairs at the image slope and preserves local systems.
+\end{enumerate}
+(F) is proved by the matching argument in step~(2) below: a homeomorphism of the
+4-punctured sphere maps a matching to a matching, hence sends ``the other pair''
+to ``the other pair'', which is precisely the action of $r$ on the reference set.
+It is also verified explicitly for $300$ random half-twist words in the
+computational part below.
+
+\begin{lemma}[Corrected midpoint alignment, block form; PROVEN from (F), VERIFIED]\label{lem:A1}
 Let $\rho\in\mathrm{Mod}(S^2\setminus 4)$ be any half-twist word and let $w$ be a
 balanced weighting compatible with the target tangle.  Fix the unique lift $L'$ of
 the Alexander grading on $\HFT(\rho T)$ from Theorem~0.9/6.1 of~\cite{Zib23}, and
@@ -176,12 +197,18 @@ and $r(\mathfrak{b}_n)=\mathfrak{d}_n$ in the fixed lift $L'$ (or, in Case~2, th
 two sides differ by $(t_b+t_b^{-1})=(t_d+t_d^{-1})$, which is symmetric under
 $\Phi_w$).
 
-(2)~A mapping class $\rho$ maps the ordered matching of the reference curves at
-slope $0/1$ to the matching at the image slope: it sends the two parallel pairs
-$\{\{2,3\},\{1,4\}\}$ to the two parallel pairs at the new slope.  Hence $\rho$
-(and $\rho^{-1}$) sends ``the other pair'' to ``the other pair''; equivalently,
-$r\circ\rho=\rho\circ r$ on $\mathcal{R}_1$.  Since $r$ is an involution, the same
-holds for $\rho^{-1}$, so $\rho^{-1}(\mathcal{R}_1)$ is $r$-invariant.
+(2)~\emph{This proves (F).} A mapping class $\rho$ maps the ordered matching of the
+reference curves at slope $0/1$ to the matching at the image slope: it sends the
+two parallel pairs $\{\{2,3\},\{1,4\}\}$ to the two parallel pairs at the new
+slope.  The conjugation involution $r$ swaps the two members of each matching
+fiber and acts on local systems by $X\mapsto X^{-1}$; since $\rho$ maps fibers to
+fibers and preserves local systems, it sends ``the other pair'' to ``the other
+pair''.  Hence $r\circ\rho=\rho\circ r$ on the reference set; since $r$ is an
+involution, the same holds for $\rho^{-1}$, so $\rho^{-1}(\mathcal{R}_1)$ is
+$r$-invariant.  (For a general word $\rho$ the mirror word is
+$r\rho r^{-1}$; the point of the matching argument is that on the reference set
+this conjugation is trivial because both $r$ and $\rho$ act fiberwise on the two
+parallel pairs.)
 
 (3)~The pullback of the single lift $L'$ is a single lift $L_\rho$ on $\HFT(T)$;
 for an $r$-invariant set of curves the centre of symmetry $c(\rho,w)$ is common to
@@ -208,7 +235,7 @@ inadmissible weighting $w_H$ ($v_{0/1}=H=v_{w_H}$); both are corrected in the
 verification below.
 \end{remark}
 
-\begin{proposition}[Per-slope symmetric lift; PROVEN; replaces v4.1 Proposition~3.5]\label{prop:lemma-a}
+\begin{proposition}[Per-slope symmetric lift; PROVEN from (F); replaces v4.1 Proposition~3.5]\label{prop:lemma-a}
 For any slope $s=p_s/q_s$, choose $\varphi\in\mathrm{SL}_2(\ZZ)$ sending
 $s\mapsto 0/1$.  With Lemma~\ref{lem:A1} in place, Theorems~0.2 and~0.9/6.1
 of~\cite{Zib23} together with the single-variable collapse $\Phi_w$ yield a
@@ -232,7 +259,7 @@ Assume (H1)~relative gluing additivity~\cite[Theorem~5.9]{Zib20} with an arbitra
 \end{theorem}
 
 \begin{remark}[Updated H3 hypothesis]
-The original write-up of Theorem~\ref{thm:c0} assumed an asymptotic half-width $\alpha_s |\sin(\theta-\theta_s)|\sqrt{p^2+q^2}$, which is refuted by Theorem~\ref{thm:h3b} (e.g.\ $r(p/(p\pm 1))$ vs.\ $r(1/0)$ has constant $\mathrm{hw}=2$). The H3 hypothesis must therefore be stated in terms of the true $\Gamma_0(2)$-equivariant half-width $\mathrm{hw}_r(g_s(p/q))$.  The per-slope symmetry input of (H3) is now supplied by Proposition~\ref{prop:lemma-a}; the rank and half-width asymptotics and the arbitrary-$n$ cocycle remain to be completed.
+The original write-up of Theorem~\ref{thm:c0} assumed an asymptotic half-width $\alpha_s |\sin(\theta-\theta_s)|\sqrt{p^2+q^2}$, which is refuted by Theorem~\ref{thm:h3b} (e.g.\ $r(p/(p\pm 1))$ vs.\ $r(1/0)$ has constant $\mathrm{hw}=2$). The H3 hypothesis must therefore be stated in terms of the true $\Gamma_0(2)$-equivariant half-width $\mathrm{hw}_r(g_s(p/q))$.  The per-slope symmetry input of (H3) is now supplied by Proposition~\ref{prop:lemma-a} (given the matching naturality (F)); the rank and half-width asymptotics and the arbitrary-$n$ cocycle remain to be completed.
 \end{remark}
 
 \subsubsection*{Computational verification}
@@ -318,7 +345,7 @@ New in this version, supporting Lemma~\ref{lem:A1} (Section~\ref{sec:lemmaA}): t
 
 \begin{openproblem}[Exact gaps remaining before an unconditional proof of Conjecture~\ref{conj:main}]
 \begin{enumerate}
-\item \textbf{Midpoint alignment (corrected Lemma~\ref{lem:A1}).} The block-form Lemma~\ref{lem:A1} and the functoriality input $r\circ\rho=\rho\circ r$ are given in Section~\ref{sec:lemmaA} and verified computationally (\texttt{01}--\texttt{09}); the earlier individual-midpoint formulation and the old \texttt{missing\_lemma\_a/02} diagnostic are superseded.  Remaining technical item: explicit bimodules $\mathcal{D}(\tau_k)$ for the other three half-twists.  The construction \texttt{10\_explicit\_generators.py} is exploratory: $k=0,2$ and the non-cyclic word $\tau_2\circ\tau_0$ match the predictions, while $k=1,3$ need the correct cyclic lift (the naive relabeling fails for one of $\mathfrak{b}_1,\mathfrak{d}_1$).  This is optional for the main argument, since the general $(M,\sigma)$ action and $r\circ\rho=\rho\circ r$ are verified without it.
+\item \textbf{Midpoint alignment (corrected Lemma~\ref{lem:A1}).} The block-form Lemma~\ref{lem:A1} and its naturality input (F) are given in Section~\ref{sec:lemmaA} and verified computationally (\texttt{01}--\texttt{09}); the earlier individual-midpoint formulation and the old \texttt{missing\_lemma\_a/02} diagnostic are superseded.  Two items remain here: (a) a fully formal treatment of (F) for arbitrary words (the matching argument is the intended proof; it is verified for $300$ random words); (b) explicit bimodules $\mathcal{D}(\tau_k)$ for the other three half-twists.  The construction \texttt{10\_explicit\_generators.py} is exploratory: $k=0,2$ and the non-cyclic word $\tau_2\circ\tau_0$ match the predictions, while $k=1,3$ need the correct cyclic lift (the naive relabeling fails for one of $\mathfrak{b}_1,\mathfrak{d}_1$).  Item (b) is optional for the main argument, since the general $(M,\sigma)$ action and the matching property (F) are verified without it.
 \item \textbf{Closed-form $\mathrm{hw}_r(p/q)$ and arbitrary-$n$ cocycle:} Give an elementary formula for $\mathrm{hw}_r(p/q)$ without evaluating the Beatty walk, and a formal cocycle proof of $\HF(\mathfrak{r}(p/q), \mathfrak{i}_n(s;P)\oplus\mathfrak{i}_n(s;Q)) = 2n(u+u^{-1})\HF(\mathfrak{r}(p/q),\mathfrak{r}(s))$ for all $n\ge 1$ ($v_s\neq v_w$).
 \item \textbf{Excluding odd $(a,b)$ in real $\HFT(T)$:} Show whether real 4-ended tangles in $B^3$ can realize an even-index curve (e.g.\ $i_2$) cancelling $i_1$ inside $g_s=0$ to yield multiplicity~$2$ at $t=-1$. Candidate tools include 2-component Torres constraints, $\mathrm{CFK}^-$/$U$-action, $d$-invariants of $\Sigma_2$, and direct $\HFT$ computation via \texttt{kht++}/\texttt{PQM.m}.
 \item \textbf{Full $\HFL$ for 2-component closures:} Verify full link Floer homology (beyond $\Delta_L$) on real 2-component closures using a multi-component $\HFL$ solver.

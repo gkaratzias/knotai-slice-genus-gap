@@ -25,9 +25,13 @@ Neither is modified here.
 
 ## Status
 
-- Corrected Lemma A.1 (block form), the functoriality `r∘ρ = ρ∘r`, the `A_34`
-  identification of `τ(b_n), τ(d_n)`, the HF-level pair symmetry for `τ^m`
-  (`m=1,2,3`) and the random-word `(M,σ)` check are in place.
+- Corrected Lemma A.1 (block form), the matching-naturality input (F) for
+  `r∘ρ = ρ∘r` on the reference set, the `A_34` identification of
+  `τ(b_n), τ(d_n)`, the HF-level pair symmetry for `τ^m` (`m=1,2,3`) and the
+  random-word `(M,σ)` check are in place.  Lemma A.1 / Prop. 3.5 are labelled
+  **PROVEN from (F), VERIFIED** (not unconditional).
+- `paper_b.tex` replaces the external `\ref{rmk:RelativeGradings}` with
+  `\cite[Remark \texttt{rmk:RelativeGradings}]{Zib20}`; all `\ref`s resolve.
 - Still open for an unconditional proof of the main conjecture: arbitrary-`n`
   cocycle, odd-`(a,b)` exclusion in real `HFT(T)`, full 2-component `HFL`,
   explicit `D(τ_k)` for the other three half-twists (optional technical check),
