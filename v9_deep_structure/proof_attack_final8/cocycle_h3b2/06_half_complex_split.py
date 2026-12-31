@@ -1,24 +1,31 @@
-"""Explicit half-complex splitting of Mor(r(p/q), i_1(1/0;P/Q)).
+"""Half-complex graded dimensions at s = 1/0 (CORRECTED version).
 
-After the negative leg-only test (04), the correct algebraic splitting is:
+For the type D module M_P of i_1(1/0;P) (gens: connectors 0,3; leg A 1,2 with
+aw=-1; leg B 4,5 with aw=+1), let
 
-  H_*(Mor(r(p/q), M_P))  =  H_A  (+)  H_B,
+  H_A = span of homology classes having a cycle representative supported on
+        y in {0,1,2,3} = {connectors 0,3} U {leg A (aw=-1)},
+  H_B = span of homology classes having a cycle representative supported on
+        y in {0,3,4,5} = {connectors 0,3} U {leg B (aw=+1)}.
 
-where
-  * H_A is spanned by classes having a cycle representative supported on the
-    A-half  y in {0, 1, 2, 3}  = {connectors 0,3} U {leg A (aw = -1)},
-  * H_B is spanned by classes having a cycle representative supported on the
-    B-half  y in {0, 3, 4, 5}  = {connectors 0,3} U {leg B (aw = +1)}.
-The connectors 0,3 are shared by both halves (they are not a contractible
-summand; cf. 04), and the two half-spaces meet only in 0 in homology.
+Verified for 7 probes (1/1, 1/2, 3/1, 1/3, 3/2, 5/2, 1/4) and both pairs P,Q:
 
-Claim (verified below for 7 probes, both puncture pairs):
-  raw aw counts:   H_A(aw) = u_r(aw + 1)          (shift -1),
-                   H_B(aw) = u_r(aw - 1)          (shift +1),
-  and  H(aw) = H_A(aw) + H_B(aw) with the sum direct.
-Hence H_A = u^{-1} u_r, H_B = u^{+1} u_r, and H = (u + u^{-1}) u_r,
-i.e. the single-curve identity of `01_single_curve_identity.py` together with
-the explicit algebraic decomposition of lemma (L) at s = 1/0.
+  * graded dimensions:  dim H_A(aw) = u_r(aw + 1),  dim H_B(aw) = u_r(aw - 1)
+    (so H_A has the graded shape of u^{-1} u_r and H_B of u^{+1} u_r);
+  * the total dimension:  H(aw) = u_r(aw+1) + u_r(aw-1) = (u+u^{-1})u_r.
+
+IMPORTANT CORRECTION.  An earlier version of this script (commit 2b36080)
+claimed the stronger statement H = H_A (+) H_B (direct sum).  That was an
+artifact of a coordinate-mapping bug: cycles were mapped to global generator
+indices instead of `ids` positions.  After the fix:
+
+    dim(H_A + H_B) = H(aw)  only in 312/444 aw-blocks (30 probes x 2 pairs);
+    in 116 blocks overlap=1 and codim=1; in 16 blocks overlap=2 and codim=2.
+
+So the two shifted copies of u_r exist as graded subspaces of the right
+dimensions, but they are NOT independent direct summands: they overlap and
+their sum is not all of H.  The direct-sum splitting is retracted; the
+geometric cover argument (`05`, REPORT 5.5) remains the right route.
 
 Scope: s = 1/0, v_{p/q} != v_w (p odd), w_H, q > 0.
 """
@@ -201,7 +208,8 @@ def half_spans(mod1, mod2, w, maxlen=12):
                 gmask = 0
                 for kk, k in enumerate(subset):
                     if (cb >> kk) & 1:
-                        gmask |= 1 << ids[k]
+                        # cycle coordinates are over `ids` positions (not global indices)
+                        gmask |= 1 << k
                 m = gmask
                 while m:
                     lsb = m & -m
@@ -260,6 +268,8 @@ def main() -> int:
     _, MQ = build_in_pq(1, 0, 1, 1)
 
     ok = True
+    tot = abH = 0
+    stats = {}
     for pair_name, M in [("P", MP), ("Q", MQ)]:
         print(f"\n================ pair {pair_name} ================")
         for pq in probes:
@@ -274,12 +284,22 @@ def main() -> int:
                 expA = ur.get(aw + 1, 0)
                 expB = ur.get(aw - 1, 0)
                 expH = expA + expB
-                good = (H == ui.get(aw, 0) == expH and A == expA and B == expB and AB == H)
-                if not good:
+                good_dims = (H == ui.get(aw, 0) == expH and A == expA and B == expB)
+                if not good_dims:
                     ok = False
+                tot += 1
+                if AB == H:
+                    abH += 1
+                key = (A + B - AB, H - AB)
+                stats[key] = stats.get(key, 0) + 1
                 print(f"  aw={aw:>3}: H={H} (ui={ui.get(aw,0)})  A={A} (exp u^-1: {expA})"
-                      f"  B={B} (exp u^+1: {expB})  A+B={AB}  d2={sorted(set(d2s))} {'OK' if good else 'FAIL'}")
-    print("\n" + ("ALL HALF-COMPLEX SPLITTING CHECKS PASS (EXIT = 0)" if ok else "FAILURES PRESENT"))
+                      f"  B={B} (exp u^+1: {expB})  A+B={AB}  overlap={A+B-AB} codim={H-AB}"
+                      f"  d2={sorted(set(d2s))} {'OK' if good_dims else 'FAIL'}")
+    print(f"\nblocks: {tot}; H_A(aw)=u_r(aw+1): {'all' if ok else 'FAILURES'};"
+          f" A+B==H only in {abH}/{tot} blocks; (overlap,codim) distribution: {stats}")
+    print("NOTE: the direct-sum claim H=H_A(+)H_B is RETRACTED; only the graded")
+    print("dimensions H_A(aw)=u_r(aw+1), H_B(aw)=u_r(aw-1), H(aw)=sum, are verified.")
+    print("GRADED-DIMENSION CHECKS PASS (EXIT = 0)" if ok else "FAILURES PRESENT")
     return 0 if ok else 1
 
 
