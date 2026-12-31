@@ -1,7 +1,8 @@
 # H3b-2 arbitrary-`n` cocycle: single-curve refinement
 
-**Status:** new refinement found and verified; the formal proof for general `n`
-is still open.
+**Status:** refined single-curve identity verified (232/232); (B) formalised in
+§5.1; (A) reduced to `s = 1/0` and a local grading lemma in §5.2; the formal
+proof of (A) for general `p/q` is still open.
 
 **Scope:** `w_H = (1,-1,-1,1)`, `v_s ≠ v_w`, `p/q ≠ s` with `v_{p/q} ≠ v_w`,
 `HF` in the same centered normalization as `proof_attack_final6/h3b_halfwidth_proof/09_verify_all_h3b_proof.py`.
@@ -85,13 +86,17 @@ Then (A) + (B) give the single-curve identity and the pair identity for all
 
 ## 4. What is still open
 
-1. **Formal (A) for general `s`:** show that for every intersection point of
-   `r(p/q)` with the `±ε` loops of `i_1(s;P)` the Alexander grading equals the
-   grading of the corresponding `r(s)` intersection plus `±1`, independent of
-   the point; this is the "line-by-line cocycle" check.
-2. **Formal (B):** write the `n`-fold traversal and the locality of the
-   Alexander grading as a lemma in the curve/`Mor` category (no bigons ⇒
-   `∂ = 0 ⇒ HF =` graded intersections).
+1. **Formal (A) for general `s`:** reduced in §5.2 to the local lemma (L) at
+   `s = 1/0`: the two long legs of the `P`-stadium carry `aw = ∓1` while
+   `r(1/0)` carries `aw = 0`; the line-by-line cocycle check must show that
+   the two long-leg intersection sets are graded copies of the `r(1/0)` set
+   shifted by `±1`.  (The naive puncture-weight count does *not* give this:
+   for `w_H` the pairs at slope `1/0` have weight sums `0`.)
+2. **Formal (B):** §5.1 gives the `n`-fold traversal proof modulo the standard
+   `H_*(Mor) = HF =` graded-intersections identification and the locality of
+   the Alexander grading; the periodic `aw` input is verified (42/42).  A
+   fully formal curve-category write-up of those two standard inputs is
+   desirable.
 3. Extend the computational check to larger `n` and more slopes (e.g. `n = 5,6`,
    larger `|p|+|q|`), and try to extract the chain-level graded intersections
    (not only homology) to match the `n = 1` points explicitly.
@@ -101,9 +106,118 @@ Then (A) + (B) give the single-curve identity and the pair identity for all
    as the `i_n` modules are built for `w_H`; this is expected, not a
    counterexample.)
 
-## 5. Files
+## 5. Attack on (A) and formalisation of (B)
+
+### 5.1 (B): the `n`-fold traversal lemma (formal proof sketch)
+
+**Setup (double cover).** `π: T² = R²/(2Z)² → S²∖4`, with `ι(x,y)=(-x,-y)` and
+the four punctures at the 2-torsion points. For distinct slopes:
+`π⁻¹(r(p/q)) = L ⊔ ιL` and `π⁻¹(r(s)) = L_s ⊔ ιL_s` are pairs of disjoint
+embedded circles; `π⁻¹(i_n(s;P)) = γ̃_n ⊔ ιγ̃_n`, where `γ̃_n` is the stadium
+around the puncture line `Λ_s`:
+top long leg `t ∈ [s₀, 2n+s₀]` on the `+ε` side, connector at `2n+s₀`,
+bottom long leg `t ∈ [2n+s₀, 4n+s₀]` on the `-ε` side, connector at
+`4n+s₀ ≡ s₀`.
+
+**Lemma (B).** For `v_s ≠ v_w`, `v_{p/q} ≠ v_w`, `p/q ≠ s`, and every `n ≥ 1`:
+`HF(r(p/q), i_n(s;P)) = n · HF(r(p/q), i_1(s;P))` as bigraded vector spaces,
+and likewise for `Q`.
+
+*Proof.*
+1. **Same image, `n` traversals.** The long legs of `γ̃_n` cover the long legs
+   of `γ̃_1` exactly `n` times: the lattice line is closed modulo
+   `(2q_s, 2p_s) ∈ (2Z)²`, and the two connectors lie at the same two torus
+   points for every `n`. Hence `γ̃_n` and `γ̃_1` have the same image; `γ̃_n`
+   traverses each point of the long legs `n` times.
+2. **Intersections lie on the long legs.** As in `proof_attack_final3/lemma3_c0_and_rk_4n`
+   (proof of (2b)), a generic representative of `r(p/q)` avoids the two short
+   connectors; all intersections of `r(p/q)` with `γ̃_n` (and with `ιγ̃_n`) lie
+   on the long legs, where the intersection points are exactly `n` copies
+   (one per period) of those with `γ̃_1`, with identical local configuration.
+3. **Local grading repeats.** The Alexander grading of an intersection is the
+   grading of its resolution (dots on the two arcs + algebra element; `[PQMod]`),
+   hence a local invariant of the two crossing segments. In the lattice model
+   the relative grading `aw` is a function of the local segment data, and the
+   long-leg crossing `aw` values of `i_n` are `n` copies of those of `i_1`.
+   Verified: `02_long_legs_and_period.py`, L1: **42/42** cases
+   (`n=2,3,4`, both pairs, 7 slopes). The `aw` values of the two connectors are
+   the only non-periodic data, and they do not meet `r(p/q)`.
+4. **No bigons ⇒ `∂ = 0`.** For `v_s ≠ v_w`, `r(p/q)` and `i_n(s;P)` (or `Q`)
+   form no bigons (`lemma3` (2b), same bigon-free argument). Hence the Floer
+   differential vanishes and `HF` is the graded set of intersections; by
+   (2)–(3) this is `n` copies of the `n=1` graded intersection set. ∎
+
+*Consistency checks:* generator counts `gen(i_n) = 2n·gen(r(s))` for generic
+slopes (`s=1/1`: `4→8,16,24,32`; `s=1/2`: `6→12,24,36,48`) and `4n+2` for
+coordinate slopes (`s=1/0`: `2→6,10,14,18`; the two extra generators are a
+contractible summand); `02_long_legs_and_period.py` L3. The `n`-fold claim is
+also exactly the `u(i_n) = n·u(i_1)` part of `01_single_curve_identity.py`
+(232/232).
+
+### 5.2 (A), `n = 1`: reduction and the remaining local lemma
+
+**Reduction to `s = 1/0`.** By the mapping-class action (`[Zib23]`, Theorem 0.2)
+and `Γ₀(2)`-equivariance (as in `h3b_halfwidth_proof`), choose
+`g ∈ Γ₀(2)` with `g(s) = 1/0`. Then `(r(p/q), i_1(s;P))` maps to
+`(r(p'/q'), i_1(1/0; g(P)))` with `p'` odd, and `w_H` is preserved up to
+orientation, so the graded pairing is unchanged. Thus it suffices to prove:
+
+\[
+  \mathrm{HF}\bigl(\mathfrak{r}(p/q), \mathfrak{i}_1(1/0;P)\bigr)
+  = (u+u^{-1})\,\mathrm{HF}\bigl(\mathfrak{r}(p/q), \mathfrak{r}(1/0)\bigr),
+\]
+for both puncture pairs of slope `1/0`.
+
+**Geometry for `s = 1/0`.** The puncture lines are `x = 0` (`P` or `Q`) and
+`x = 1`; the centered rational curve is `x = 1/2` (its lift `ιL_s` is
+`x = -1/2`). `i_1(1/0;P)` is the stadium around `x = 0`: long legs `x = ±ε`
+and connectors at `y = s₀` and `y = 2+s₀`. The probe `r(p/q)` meets the stadium
+only on the long legs. The exact `aw` data (`02_long_legs_and_period.py`, L2):
+
+| curve | generators | `aw` |
+|---|---|---|
+| `r(1/0)` | `2` | `0, 0` |
+| `i_1(1/0;P)`, `i_1(1/0;Q)` | `6` | long-leg crossings `{-1,-1,+1,+1}`, connectors `{0,0}` |
+
+So the two long legs carry `aw = -1` and `aw = +1` respectively, while the
+centered rational curve carries `aw = 0`: the `±1` shift of the two sides is
+exactly this difference. The two legs are exchanged by `ι` (which flips the
+sign of the Alexander grading), which is why the pair of shifts is symmetric
+`{+1,-1}` rather than `{0,2}`.
+
+**The remaining local lemma (call it (L)).** Prove that for every intersection
+point of `r(p/q)` with the `-ε` leg (resp. `+ε` leg) of the `P`-stadium, the
+Alexander grading equals the grading of the corresponding `r(1/0)` intersection
+shifted by `-1` (resp. `+1`), uniformly over the intersection; equivalently,
+that the two long-leg intersection sets are graded copies of the `r(1/0)`
+intersection set shifted by `±1`.
+
+*What is already clear and what is not.* The naive "crossing a puncture
+contributes its weight `w_i`" rule does **not** by itself give (L): for `w_H`,
+the pairs at slope `1/0` are `{1,2}` and `{3,4}`, whose weight sums are
+`w_1+w_2 = 0` and `w_3+w_4 = 0`. The `±1` must come from the algebra labels of
+the segment/connector path (the `aw` cocycle along the segment sequence), not
+from the weights of the punctures enclosed between the two legs.  A
+line-by-line check of this cocycle for general `p/q` is the remaining step;
+the `aw` data above identifies precisely which local inputs it must use.
+
+**Status.**
+- (B) is proved modulo the standard identification `H_*(Mor) = HF = graded
+  intersections` and the locality of the Alexander grading; the periodic
+  `aw` input is verified (42/42).
+- (A) is reduced to `s = 1/0` and to the local lemma (L); verified
+  `232/232` at the level of the pairing identity, but (L) itself is not yet
+  written out for general `p/q`.
+- Combined: (A) + (B) ⇒ `HF(r(p/q), i_n(s;P)) = n(u+u^{-1})HF(r(p/q), r(s))`
+  for both `P,Q`, hence H3b-2 Part (2) for all `n`.
+
+## 6. Files
 
 - `01_single_curve_identity.py` — reproduces the table above (`EXIT = 0`,
   ≈ 23 s).
+- `02_long_legs_and_period.py` — long-leg `aw` periodicity L1 (42/42),
+  `s=1/0` `aw` table L2, generator counts L3 (`EXIT = 0`).
 - Related: `v9_deep_structure/proof_attack_final6/h3b_halfwidth_proof/09_verify_all_h3b_proof.py`
-  (Test 4, pair identity), `REPORT.md` there (H3b-2 sketch).
+  (Test 4, pair identity), `REPORT.md` there (H3b-2 sketch);
+  `proof_attack_final3/lemma3_c0_and_rk_4n/REPORT.md` (bigon-free proof and
+  double-cover counts).
