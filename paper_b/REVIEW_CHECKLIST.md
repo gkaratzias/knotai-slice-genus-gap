@@ -2,7 +2,35 @@
 
 **Manuscript:** `paper_b/paper_b.tex` (compiled `paper_b/paper_b.pdf`, 9 pp).
 **Frozen references:** Paper A `10.5281/zenodo.25798068`; v4.1 preprint `10.5281/zenodo.25770101`.
+**State reviewed:** Paper B integration commit `84b2bea` (`paper_b/`); evidence in the same repository under `v9_deep_structure/proof_attack_final7/lemma_a1/` and `v9_deep_structure/proof_attack_final8/cocycle_h3b2/`.
 This checklist is for the independent human check requested before any Paper B upload.
+
+## 0. Reviewer quick start
+
+- Paper: `paper_b/paper_b.pdf` (9 pp), `paper_b/paper_b.tex`, Overleaf package
+  `paper_b/paper_b_overleaf.zip` (contains only `paper_b.tex` + `README.md`;
+  no e-print files).
+- Environment: Python 3.10+; the evidence scripts use only the standard library
+  plus modules in `v9_deep_structure/counterexamples_and_audit/` (no pip
+  installs).  On Windows use `.venv\Scripts\python.exe`, elsewhere `python`.
+- Fast reproduction (~30 s total; each script ends with `EXIT = 0`):
+  ```
+  python v9_deep_structure/proof_attack_final8/cocycle_h3b2/01_single_curve_identity.py   # 232/232, ~23 s
+  python v9_deep_structure/proof_attack_final8/cocycle_h3b2/08_half_split_large.py       # 1052/1052, ~7 s
+  python v9_deep_structure/proof_attack_final8/cocycle_h3b2/09_pq12_matching.py          # pq=1/2 example
+  python v9_deep_structure/proof_attack_final7/lemma_a1/01_full_reduction_midpoint.py     # A_4 lifts, F_43 -> D(tau)
+  python v9_deep_structure/proof_attack_final7/lemma_a1/09_general_word_functoriality.py # 300 random words
+  ```
+  Supporting checks: `02`–`07` in `cocycle_h3b2` and `02`–`08` in `lemma_a1`;
+  `10_explicit_generators.py` is exploratory and is not used in any claim.
+- Compile: `paper_b.tex` is self-contained; `pdflatex paper_b.tex` twice (or
+  Tectonic 0.17.0, as used for `paper_b.pdf`).  Expected: 9 pp, 0 unresolved
+  references, no overfull boxes.
+- Reference sources: `arXiv:1712.05050v3` (`[PQMod]`, cited as `[7]`) and
+  `arXiv:1909.04267v2` (`[Zib23]`, cited as `[9]`) are not in the repo; the
+  paper cites them by theorem/definition labels.  The e-print file:line
+  references used during preparation are recorded in the evidence `REPORT.md`
+  files; they are not needed to read the paper.
 
 ## 1. What is new relative to v4.1
 
@@ -53,6 +81,31 @@ This checklist is for the independent human check requested before any Paper B u
    the corrected scripts really do what is claimed.
 8. **Bookkeeping:** all `\ref`s resolve; all scripts named exist and exit `0`;
    `10` is not used in any proof.
+
+### Questions particularly welcome
+
+- **Q1 (Lemma 3.5 / (F)).** Is the matching argument for `r∘ρ = ρ∘r` on the
+  reference set complete for arbitrary half-twist words, or does it need the
+  explicit `(M_ρ,σ_ρ)` action of `09`?  Is the pullback lift `L_ρ` independent of
+  the choices made?
+- **Q2 (Cocycle §3.3, Lemma (L)).** Is the two-fold-cover picture (two long legs
+  `x=±ε` projecting to the same rational circle, sheets `Aw=∓1`, no bigons) a
+  sufficient framework to finish the proof, or is an additional admissibility
+  condition on `w` or on the slope needed?  Can the resolution matching
+  `A(x_+)−A(x_-)=2` be proved uniformly from
+  `[Zib20, Definition 5.1 and §4.5]`?
+- **Q3 (Scope of §3.3).** Are the hypotheses `p` odd, `v_{p/q}≠v_w`, `v_s≠v_w`,
+  `w=w_H` the correct scope for the single-curve identity (2) and the
+  half-space identities (3)?  Are other weightings obtained by `SL_2(ZZ)`
+  conjugation as asserted?
+- **Q4 (Theorem 3.2(2)).** Given (2), does the pair identity (1) follow
+  formally by additivity of `HF`, and is the half-width consequence
+  `hw_r+1` (independent of `n`) then immediate?
+- **Q5 (Lemma A.1 / (F)).** Are the Case-2 factors `(t_b+t_b^{-1})=(t_d+t_d^{-1})`
+  and their cancellation in `ZZ[δ^{±1/2},t^{±1}]` valid in the stated domain?
+- **Q6 (Reproducibility).** Do the scripts in the quick start reproduce the
+  stated counts on an independent machine, and does `paper_b.tex` compile
+  cleanly under pdfLaTeX/Overleaf?
 
 ## 3. Evidence map
 

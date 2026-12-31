@@ -263,6 +263,20 @@ half-twists remains an optional check.  The general functoriality argument
 (`r` commutes with `ρ` on the reference set) does not depend on this
 identification: any mapping class maps the "other pair" to the "other pair".
 
+**Convention search (negative, additional).**  Trying every cyclic bimodule
+shift `k' ∈ {0,1,2,3}` in `tensor_Dtau_k` against the geometric generator
+`(M_k, σ_k)` for `k=1,3`:
+- for `b_1`, a match occurs only for `k'=3` (and then ambiguously `[0,1]`, both
+  standard pairs match the `A_{ij}` shape);
+- for `d_1`, a match occurs only for `k'=1` (again ambiguously `[0,1]`).
+
+No single `k'` makes both `b_1` and `d_1` match for a given `k`, so the naive
+cyclic bimodule relabeling is genuinely inconsistent with the geometric
+`R`-action; the correct `D(τ_k)` for odd `k` requires re-deriving the cyclic
+action on the `A_4` parametrization (arcs/sites and the red/blue quotients),
+not merely a shift.  The item remains optional/exploratory; the general
+`(M,σ)` action of `09` does not depend on it.
+
 ## 9. Status summary
 
 | Item | Status |

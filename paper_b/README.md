@@ -25,6 +25,16 @@ Neither is modified here.
   package.
 - `REVIEW_CHECKLIST.md` — reviewer checklist (claims, evidence map, open items).
 
+## Review packet
+
+For the independent human check: `paper_b.pdf` (9 pp),
+`paper_b_overleaf.zip` (self-contained `paper_b.tex` + `README.md`), and
+`REVIEW_CHECKLIST.md` (reviewer quick start, claim-to-evidence map, specific
+questions, open items).  State reviewed: commit `84b2bea`; evidence scripts in
+`v9_deep_structure/proof_attack_final7/lemma_a1/` and
+`v9_deep_structure/proof_attack_final8/cocycle_h3b2/`.  No e-print files are in
+the repo or the zip.
+
 ## Evidence
 
 - `v9_deep_structure/proof_attack_final7/lemma_a1/` — scripts `01`–`09` verified
