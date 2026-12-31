@@ -7,18 +7,18 @@ This file records the exact boundaries, open blockers, heuristic assumptions, an
 - The written mathematical proofs in both Paper A and Preprint v4.1 have **not** yet been independently checked by a human expert in Heegaard Floer homology.
 
 ## 2. Open Blocker for Conditional Results (Paper B Only)
-- **`v9_deep_structure/proof_attack_final6/missing_lemma_a/02_check_Dtau_midpoint_and_tangles.py`** exits `1`:
-  - `CHECK A` passes (`14/14` arrows of `D(τ)`).
-  - `CHECK C` fails with `AssertionError: FAIL: r(tau(b1)) != tau(d1) for w_H!`.
-  - The accompanying report attributes this to incomplete cancellation beyond `"1"`-arrows (leaving `10` vs. `8` generators in `tau(b_1)`), which has **not** yet been resolved.
-  - Because `Proposition 3.5` (and indirectly `Theorem 3.6` via `H3`) depends on **Lemma A.1**, neither is included in **Paper A**.
+- **Superseded check:** `v9_deep_structure/proof_attack_final6/missing_lemma_a/02_check_Dtau_midpoint_and_tangles.py` still exits `1` (`CHECK C: FAIL: r(tau(b1)) != tau(d1) for w_H!`). The failure was **diagnosed** in `v9_deep_structure/proof_attack_final7/lemma_a1/`:
+  - the old script fed the already-quotiented Figure 6.1 modules `F_31(b_n)` / `F_13(d_n)` into `F_43` (wrong ideal, lost arrows), and compared `r_X(0/1)` under the inadmissible `w_H` (`v_{0/1}=H=v_{w_H}`);
+  - the corrected scripts `01_full_reduction_midpoint.py`, `02_n2_and_set_symmetry.py`, `03_hf_pairing_obstruction.py` all exit `0`: correct `A_4` lifts reproduce Fig. 6.1; `F_43 → D(τ)` with full cancellation gives `d²=0` and `8` generators for both `τ(b_1)` and `τ(d_1)`; for `n=1,2,3` the reference **block** `{τ(r_1), τ(b_n), τ(d_n)}` is symmetric about `0` under all weightings (`τ(d_n) = -τ(b_n)`; the `w_D` individual offsets `∓1/2` cancel in the pair).
+  - **Still open (Paper B):** (i) reconstruct the full `A_4` module of `τ(curve)` (inverse of `F_34` on curves) for a genuine homology-level `HF(r(p/q), τ(curve))` midpoint check and for composing `D(τ)` on words of `≥2` generators; (ii) write out the general functoriality `ρ⁻¹(r(γ)) = r(ρ⁻¹(γ))` for arbitrary words `ρ` (and the mirror-word conjugation `rρr⁻¹`). A probe (`_inv_proto.py` in the same folder) shows the `F_34`-reduced shapes of `τ(b_1)` match `i_1(1/1; pair)`, but module-level arrows do not match (`4` vs `8` arrows), so the inverse is not just a standard-curve lookup.
+  - Because `Proposition 3.5` (and indirectly `Theorem 3.6` via `H3`) depends on **Lemma A.1**, neither is included in **Paper A**; the published Paper A (`10.5281/zenodo.25798068`) and frozen preprint v4.1 (`10.5281/zenodo.25770101`) are unaffected.
 
 ## 3. Non-Passing / Exploratory Scripts (`v9_deep_structure/proof_attack_final4`–`final6`)
 Out of **36** non-sweep scripts audited locally: **29 passed**, **7 exited non-zero** (plus **1** long sweep):
 
 | Script | Exit error | Status |
 |---|---|---|
-| `proof_attack_final6/missing_lemma_a/02_check_Dtau_midpoint_and_tangles.py` | `AssertionError: FAIL: r(tau(b1)) != tau(d1) for w_H!` | **Open blocker (Lemma A.1)** |
+| `proof_attack_final6/missing_lemma_a/02_check_Dtau_midpoint_and_tangles.py` | `AssertionError: FAIL: r(tau(b1)) != tau(d1) for w_H!` | **Superseded** by `proof_attack_final7/lemma_a1/01`–`03` (all exit `0`); wrong `F_31`/`F_13` input + inadmissible `w_H` (see §2) |
 | `proof_attack_final4/sub1_single_d2_vanishing/07_find_p2_bijection.py` | `IndexError: list index out of range` | Exploratory; superseded by `12_verify_all_proof_identities.py` (PASS) |
 | `proof_attack_final6/exclude_odd_ab/02_exact_in_im_and_M_odd_invariants.py` | `AssertionError: Delta(1)=17` | Sign bug; superseded by `03_check_delta1_and_real_M_odd.py` (PASS) |
 | `proof_attack_final6/h3b_halfwidth_proof/04_discover_hw_r_formula.py` | `AssertionError` | Exploratory; superseded by `09_verify_all_h3b_proof.py` (PASS) |

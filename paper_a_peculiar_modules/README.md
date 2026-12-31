@@ -2,7 +2,7 @@
 
 **Title:** *Parity, Rank, and Half-Width Laws for Peculiar Modules over `F₂`: Single-`d₂` Vanishing and `Γ₀(2)`-Equivariant Structure*
 
-**Zenodo Preprint (24 pages):** [https://zenodo.org/records/25798068](https://zenodo.org/records/25798068) (DOI: `10.5281/zenodo.25798068` | Direct PDF: [`Paper_A_Peculiar_Modules_v1.pdf`](https://zenodo.org/records/25798068/files/Paper_A_Peculiar_Modules_v1.pdf))
+**Zenodo Preprint (24 pages):** [https://zenodo.org/records/25798068](https://zenodo.org/records/25798068) (DOI: `10.5281/zenodo.25798068` | Direct PDF: [`Paper_A_Peculiar_Modules.pdf`](https://zenodo.org/records/25798068/files/Paper_A_Peculiar_Modules.pdf))
 
 This folder contains the clean, **self-contained algebraic theorems** split out from the frozen Conway mutation preprint (`paper_mutation_divisibility/`, Zenodo v4.1: `10.5281/zenodo.25770101`).
 
