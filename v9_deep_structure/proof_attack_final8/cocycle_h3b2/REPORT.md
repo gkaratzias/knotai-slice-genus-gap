@@ -5,8 +5,10 @@
 the exact p/q half-leg module data; §5.4 shows the chain-level "connector
 block cancels" splitting is false (2/16 classes); §5.5 gives the geometric
 2-fold-cover reformulation and rules out the module-isomorphism route
-(`HF(M_P,M_Q)=0 ≠ V_t^2 HF(R0,R0)`); the formal proof of (A) for general `p/q`
-remains open.
+(`HF(M_P,M_Q)=0 ≠ V_t^2 HF(R0,R0)`); §5.6 gives the explicit half-complex
+splitting `H = H_A ⊕ H_B` with `H_A = u^{-1}u_r`, `H_B = u^{+1}u_r`, verified
+for 7 probes and both pairs at `s=1/0`; the general-`p/q` proof of this
+splitting remains open.
 
 **Scope:** `w_H = (1,-1,-1,1)`, `v_s ≠ v_w`, `p/q ≠ s` with `v_{p/q} ≠ v_w`,
 `HF` in the same centered normalization as `proof_attack_final6/h3b_halfwidth_proof/09_verify_all_h3b_proof.py`.
@@ -99,7 +101,10 @@ Then (A) + (B) give the single-curve identity and the pair identity for all
    the p/q half-leg structure; §5.4 shows the naive chain-level "connector
    block cancels" splitting is **false** (leg-only cycles span only 2/16 stable
    classes) — the remaining proof must use the geometric curve/Floer model or
-   a non-obvious chain homotopy equivalence.
+   a non-obvious chain homotopy equivalence.  §5.6 supplies the positive
+   algebraic splitting (two half-complexes sharing the connectors, `H_A=u^{-1}u_r`,
+   `H_B=u^{+1}u_r`), verified for 7 probes and both pairs at `s=1/0`; the
+   general-`p/q` proof of that splitting is the remaining step.
 2. **Formal (B):** §5.1 gives the `n`-fold traversal proof modulo the standard
    `H_*(Mor) = HF =` graded-intersections identification and the locality of
    the Alexander grading; the periodic `aw` input is verified (42/42).  A
@@ -319,14 +324,53 @@ the "module direct sum" route:
 | `HF(M_P, M_Q)` | `0` |
 
 `M_P` has the same rational shadow as `R0 ⊗ V_t` and matches it in the
-self-pairing, but `HF(M_P,M_Q) = 0` whereas
+self-pairing, but already `HF(R0,M_P)=0` whereas
+`HF(R0, R0⊗V_t) = V_t HF(R0,R0) ≠ 0`; also `HF(M_P,M_Q) = 0` whereas
 `HF(R0⊗V_t, R0⊗V_t) = V_t^2 HF(R0,R0) ≠ 0`.  So `P` and `Q` are two distinct
 lifts with the same rational shadow, orthogonal to each other; `M_P` is not
-isomorphic to `R0 ⊗ V_t` as an algebraic object.  The remaining line-by-line
-check is the local grading comparison between the two lifts (the two points
-have `x = ±ε` and lie on opposite sides of the vertical grid line `x = 0`, so
-the probe segment and the algebra element may differ; the total grading
-difference is nevertheless `2`).
+isomorphic to `R0 ⊗ V_t` as an algebraic object.
+
+### 5.6 Explicit half-complex splitting at `s = 1/0` (the algebraic form of (L))
+
+After the negative leg-only test (04), the correct algebraic splitting is
+**not** a leg/connector direct sum, but a **sum of two half-complexes that
+share the connectors**:
+
+\[
+  H_*\bigl(\mathrm{Mor}(r(p/q), M_P)\bigr)
+  \;=\; H_A \oplus H_B,
+\]
+where
+- `H_A` is spanned by classes having a cycle representative supported on
+  `y ∈ {0,1,2,3}` = `{connectors 0,3} ∪ {leg A (aw = -1)}`;
+- `H_B` is spanned by classes having a cycle representative supported on
+  `y ∈ {0,3,4,5}` = `{connectors 0,3} ∪ {leg B (aw = +1)}`.
+
+`06_half_complex_split.py` (`EXIT = 0`) verifies, for `pq ∈ {1/1, 1/2, 3/1, 1/3, 3/2, 5/2, 1/4}`
+and **both** puncture pairs `P, Q`:
+
+\[
+  \dim H_A(\mathrm{aw}) = u_r(\mathrm{aw} + 1),\qquad
+  \dim H_B(\mathrm{aw}) = u_r(\mathrm{aw} - 1),
+\]
+and `H = H_A ⊕ H_B` (the two half-spaces meet only in `0`; `A+B = H` in every
+`aw` block).  Example `pq = 1/1`:
+
+| raw `aw` | `u_r` | `H_A = u^{-1}u_r` | `H_B = u^{+1}u_r` | `H = (u+u^{-1})u_r` |
+|---|---|---|---|---|
+| `-3` | 0 | 1 | 0 | 1 |
+| `-2` | 1 | 0 | 0 | 0 |
+| `-1` | 0 | 1 | 1 | 2 |
+| `0` | 1 | 0 | 0 | 0 |
+| `+1` | 0 | 0 | 1 | 1 |
+
+So `H_A = u^{-1} u_r`, `H_B = u^{+1} u_r`, and `H = (u+u^{-1}) u_r`.  This is
+the explicit algebraic splitting underlying (L) at `s = 1/0`: the connectors are
+*shared* by the two halves (they do not cancel), which reconciles the negative
+result of 04 with the positive splitting.  The remaining general proof is to
+show that the same half-complex splitting holds for arbitrary `p/q` (the
+pattern is uniform in all tested probes, with the raw-`aw` profile of `H_A` and
+`H_B` equal to shifted copies of `u_r`).
 
 ## 6. Files
 
@@ -342,6 +386,10 @@ difference is nevertheless `2`).
   `HF(R0,R0)={(0,0):1,(2,0):1}`, `HF(R0,M_P)=HF(R0,M_Q)=0`,
   `HF(M_P,M_P)=HF(M_Q,M_Q)=(1+d)V_t^2`, `HF(M_P,M_Q)=0`; shows `M_P` is not
   isomorphic to `R0⊗V_t`.
+- `06_half_complex_split.py` — explicit half-complex splitting at `s=1/0`
+  (`EXIT = 0`): `H(Mor(r(p/q),M_P)) = H_A ⊕ H_B`, `H_A = u^{-1}u_r`,
+  `H_B = u^{+1}u_r`, for 7 probes and both pairs; `H_A` supported on
+  `{connectors + leg A}`, `H_B` on `{connectors + leg B}`.
 - Related: `v9_deep_structure/proof_attack_final6/h3b_halfwidth_proof/09_verify_all_h3b_proof.py`
   (Test 4, pair identity), `REPORT.md` there (H3b-2 sketch);
   `proof_attack_final3/lemma3_c0_and_rk_4n/REPORT.md` (bigon-free proof and
