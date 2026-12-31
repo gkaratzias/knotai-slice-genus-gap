@@ -211,12 +211,54 @@ the `aw` data above identifies precisely which local inputs it must use.
 - Combined: (A) + (B) ⇒ `HF(r(p/q), i_n(s;P)) = n(u+u^{-1})HF(r(p/q), r(s))`
   for both `P,Q`, hence H3b-2 Part (2) for all `n`.
 
+### 5.3 Line-by-line local data at `s = 1/0`: the p/q half-legs
+
+`03_leg_halves.py` (`EXIT = 0`) extracts the exact type D modules:
+
+```
+r(1/0):       idems [3,1]  aw [0,0]
+              arrows 3->1: p^2, q^2;  1->3: p^2, q^2
+
+i_1(1/0;P):   idems [0,3,1,0,3,1]  aw [0,-1,-1,0,1,1]
+  connectors: gens 0,3 (idem 0, aw 0)
+  leg A:      gens 1,2 (idems 3,1, aw -1) with p^2-arrows both ways
+  leg B:      gens 4,5 (idems 3,1, aw +1) with q^2-arrows both ways
+  connectors supply: q^1/q^3 from leg A, p^1/p^3 from leg B
+
+i_1(1/0;Q):   idems [2,3,1,2,3,1]  aw [0,-1,-1,0,1,1]
+  connectors: gens 0,3 (idem 2, aw 0)
+  leg A:      gens 1,2 (idems 3,1, aw -1) with q^2-arrows both ways
+  leg B:      gens 4,5 (idems 3,1, aw +1) with p^2-arrows both ways
+  connectors supply the complementary arrows
+```
+
+So, in both cases (with the p/q halves exchanged for `Q`):
+
+- the two long legs carry the same idempotents `[3,1]` as `r(1/0)`;
+- one leg is the **p-half** of `r(1/0)` (`p^2` arrows both ways), the other is
+  the **q-half** (`q^2` arrows both ways);
+- the legs are shifted by `aw = -1` and `aw = +1` relative to `r(1/0)`
+  (`aw = 0`);
+- the missing `q`-arrows of the p-half and the missing `p`-arrows of the
+  q-half are supplied by the two connectors (idem `0` for `P`, idem `2` for
+  `Q`), with odd-length labels `q^1/q^3`, `p^1/p^3`.
+
+This is exactly the local input the proof of (L) needs: the `±1` shifts are the
+`aw` values of the p/q half-legs, not the weights of the punctures enclosed
+between the legs (those weights sum to `0` for the pairs `{1,2}` and `{3,4}`
+under `w_H`).  **Next step:** show that for every `r(p/q)` the Mor complex of
+`(r(p/q), i_1(1/0;P))` splits in homology into the p-half contribution
+(`u^{-1}·u_r`) and the q-half contribution (`u^{+1}·u_r`), the connector terms
+forming an acyclic/connecting piece; this is the remaining line-by-line check
+of (L).
+
 ## 6. Files
 
 - `01_single_curve_identity.py` — reproduces the table above (`EXIT = 0`,
   ≈ 23 s).
 - `02_long_legs_and_period.py` — long-leg `aw` periodicity L1 (42/42),
   `s=1/0` `aw` table L2, generator counts L3 (`EXIT = 0`).
+- `03_leg_halves.py` — p/q half-leg module structure at `s=1/0` (`EXIT = 0`).
 - Related: `v9_deep_structure/proof_attack_final6/h3b_halfwidth_proof/09_verify_all_h3b_proof.py`
   (Test 4, pair identity), `REPORT.md` there (H3b-2 sketch);
   `proof_attack_final3/lemma3_c0_and_rk_4n/REPORT.md` (bigon-free proof and
