@@ -1,0 +1,141 @@
+% Paper B — draft LaTeX section for the corrected Lemma A.1 and per-slope symmetry.
+% Meant to replace v4.1's Proposition~\ref{prop:lemma-a} and Open Problem 1.
+% Status: DRAFT, to be integrated into the Paper B manuscript.
+%
+% Requires the macros of paper_mutation_divisibility/paper.tex
+% (\HFK, \HFL, \HFT, \CFTd, \Mor, \HF, \QQ, \ZZ, \FF) and amsmath/amsthm/booktabs.
+
+\section{Corrected Midpoint Alignment and Per-Slope Symmetry}\label{sec:lemmaA}
+
+Let $T$ be a 4-ended tangle in a $\ZZ$-homology 3-ball with a slope-$0/1$ component,
+and let $\mathfrak{b}_n=\mathfrak{i}_n(0/1;2,3)$,
+$\mathfrak{d}_n=\mathfrak{i}_n(0/1;4,1)$, and
+$\mathrm{Rat}_X=\mathfrak{r}_X(0/1)$ be the reference curves of
+Theorem~0.9/6.1 of~\cite{Zib23}.  Write $r$ for the conjugation involution on the
+Alexander grading ($A\mapsto -A$); on the reference set it acts by
+$r(\mathrm{Rat}_X)=\mathrm{Rat}_{X^{-1}}$ and $r(\mathfrak{b}_n)=\mathfrak{d}_n$
+(or, in Case~2, through the factor $(t_b+t_b^{-1})=(t_d+t_d^{-1})$ after
+$\Phi_w$-collapse).
+
+\begin{lemma}[Corrected midpoint alignment, block form]\label{lem:A1}
+Let $\rho\in\mathrm{Mod}(S^2\setminus 4)$ be any half-twist word and let $w$ be a
+balanced weighting compatible with the target tangle.  Fix the unique lift $L'$ of
+the Alexander grading on $\HFT(\rho T)$ from Theorem~0.9/6.1 of~\cite{Zib23}, and
+pull it back along $\rho^{-1}$ to a lift $L_\rho$ on $\HFT(T)$.  Then the
+pulled-back reference set
+\[
+  \mathcal{R}_\rho \;=\; \{\rho^{-1}(\mathfrak{r}_X(0/1))\}_X
+     \;\cup\; \{\rho^{-1}(\mathfrak{b}_n),\,\rho^{-1}(\mathfrak{d}_n)\}_{n\ge 1}
+\]
+is $r$-invariant; hence it is symmetric about a single centre $c(\rho,w)$,
+independent of $X$ and $n$.  Moreover, in the weighting $w$:
+\[
+  \mathrm{mid}_w\big(\rho^{-1}(\mathfrak{r}_X(0/1))\big)=c(\rho,w),\qquad
+  \mathrm{mid}_w\big(\rho^{-1}(\mathfrak{b}_n)\big)=c(\rho,w)+m(\rho,w,n),\qquad
+  \mathrm{mid}_w\big(\rho^{-1}(\mathfrak{d}_n)\big)=c(\rho,w)-m(\rho,w,n).
+\]
+In particular the individual midpoints of $\mathfrak{b}_n$ and $\mathfrak{d}_n$
+need not coincide; their symmetric difference cancels in the conjugate pair.
+\end{lemma}
+
+\begin{proof}
+(1)~By Theorem~0.9/6.1 of~\cite{Zib23}, $r(\mathfrak{r}_X)=\mathfrak{r}_{X^{-1}}$
+and $r(\mathfrak{b}_n)=\mathfrak{d}_n$ in the fixed lift $L'$ (or, in Case~2, the
+two sides differ by $(t_b+t_b^{-1})=(t_d+t_d^{-1})$, which is symmetric under
+$\Phi_w$).
+
+(2)~A mapping class $\rho$ maps the ordered matching of the reference curves at
+slope $0/1$ to the matching at the image slope: it sends the two parallel pairs
+$\{\{2,3\},\{1,4\}\}$ to the two parallel pairs at the new slope.  Hence $\rho$
+(and $\rho^{-1}$) sends ``the other pair'' to ``the other pair''; equivalently,
+$r\circ\rho=\rho\circ r$ on $\mathcal{R}_1$.  Since $r$ is an involution, the same
+holds for $\rho^{-1}$, so $\rho^{-1}(\mathcal{R}_1)$ is $r$-invariant.
+
+(3)~The pullback of the single lift $L'$ is a single lift $L_\rho$ on $\HFT(T)$;
+for an $r$-invariant set of curves the centre of symmetry $c(\rho,w)$ is common to
+all its members.  The individual $\mathfrak{b}_n,\mathfrak{d}_n$ images are
+swapped by $r$, so their midpoints are $c(\rho,w)\pm m(\rho,w,n)$.
+
+(4)~The Case~2 factors $t_b+t_b^{-1}$ and $t_d+t_d^{-1}$ both collapse to
+$t+t^{-1}$ under $\Phi_w$ and cancel in the integral domain
+$\ZZ[\delta^{\pm 1/2},t^{\pm 1}]$; they are symmetric and do not move the centre.
+\end{proof}
+
+\begin{remark}[Status of the old formulation]\label{rem:A1-old}
+The earlier formulation asked for
+$\mathrm{mid}_w(\rho^{-1}(\mathfrak{b}_n))
+ =\mathrm{mid}_w(\rho^{-1}(\mathfrak{d}_n))=c(\rho,w)$ for each pair separately.
+That is too strong: for the generator $\tau$ (adding a crossing, which maps slope
+$0/1$ to $-1/1$) and $w_D=(1,-1,1,-1)$ one finds
+$\mathrm{mid}(\tau(\mathfrak{b}_1))=-\tfrac12$,
+$\mathrm{mid}(\tau(\mathfrak{d}_1))=+\tfrac12$, while the pair is symmetric about
+$0$.  The old diagnostic script compared the Figure~6.1 modules
+$\mathcal{F}_{31}(\Pi(\mathfrak{b}_n))/\mathcal{F}_{13}(\Pi(\mathfrak{d}_n))$
+as if they were $\mathcal{F}_{43}$ inputs and tested $\mathfrak{r}_1$ under the
+inadmissible weighting $w_H$ ($v_{0/1}=H=v_{w_H}$); both are corrected in the
+verification below.
+\end{remark}
+
+\begin{proposition}[Per-slope symmetric lift; replaces v4.1 Proposition~3.5]\label{prop:lemma-a}
+For any slope $s=p_s/q_s$, choose $\varphi\in\mathrm{SL}_2(\ZZ)$ sending
+$s\mapsto 0/1$.  With Lemma~\ref{lem:A1} in place, Theorems~0.2 and~0.9/6.1
+of~\cite{Zib23} together with the single-variable collapse $\Phi_w$ yield a
+per-slope symmetric lift $L_s$ on the slope-$s$ block $M_s$, in which all
+components of $M_s$ are symmetric about one shift $a_s=c(\rho_s,w)$ independent of
+$X$ and $n$.
+\end{proposition}
+
+\begin{proof}
+Apply Lemma~\ref{lem:A1} to $\rho=\varphi$; pull back $L'$ along $\varphi^{-1}$.
+The block $M_s$ is a direct sum of rational curves $\mathfrak{r}_X(s)$ and
+conjugate pairs $\mathfrak{i}_n(s;P)\oplus\mathfrak{i}_n(s;Q)$, whose
+$\varphi^{-1}$-images are the reference curves of Lemma~\ref{lem:A1}; the single
+centre $a_s$ is common to all of them.  In Case~2 the $(t+t^{-1})$ factors cancel
+as in the proof of Lemma~\ref{lem:A1}.
+\end{proof}
+
+\subsection*{Computational verification}
+
+The structural proof is supplemented by exact finite computations over $\FF_2$ in
+\texttt{v9\_deep\_structure/proof\_attack\_final7/lemma\_a1/}:
+\begin{itemize}
+\item \texttt{01}--\texttt{02}: corrected $A_4$ lifts reproduce Figure~6.1 under
+  $\mathcal{F}_{31}/\mathcal{F}_{13}$, full $1$-cancellation of the
+  $\mathcal{F}_{43}\to\mathcal{D}(\tau)$ tensor with $d^2=0$, and the reference
+  block is symmetric about $0$ for $n=1,2,3$ and all balanced weightings
+  (the $w_D$ individual shifts $\pm\tfrac12$ cancel in the pair).
+\item \texttt{04}--\texttt{05}: the $\mathcal{F}_{34}$ output is $\mathcal{F}_{34}$
+  of a standard curve, determined by the finite-dimensional $\mathcal{A}_{34}$
+  Mor homology: $\tau(\mathfrak{b}_n)=\mathfrak{i}_n(-1/1;\{2,4\})$,
+  $\tau(\mathfrak{d}_n)=\mathfrak{i}_n(-1/1;\{1,3\})$ for $n=1,2$ (up to global
+  grading shift; $w_D$ separates the two pairs).
+\item \texttt{06}--\texttt{08}: homology-level pair symmetry for $\tau^m$,
+  $m=1,2,3$, $n=1,2$, all weightings: the pair is symmetric about a
+  probe-independent centre and the individual $w_D$ shifts cancel.
+\item \texttt{09}: for $300$ random half-twist words, the induced
+  $(M_\rho,\sigma_\rho)\in\mathrm{SL}_2(\ZZ)\times S_4$ maps the matching at slope
+  $0/1$ to the matching at $M_\rho(0/1)$ (pairs computed with the standard lattice
+  model), and $r\circ\rho=\rho\circ r$ on the reference set.
+\end{itemize}
+The computations are independent verification, not substitutes for the proof.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+$m$ (generator $\tau^m$) & slope & $\tau^m(\mathfrak{b}_n)$ & $\tau^m(\mathfrak{d}_n)$
+  & $\mathrm{mid}_w(b)/\mathrm{mid}_w(d)$ & pair centre \\
+\midrule
+1 & $-1/1$ & $\mathfrak{i}_n(-1/1;\{2,4\})$ & $\mathfrak{i}_n(-1/1;\{1,3\})$
+  & $w_D:\ \mp\tfrac12$ & $0$ \\
+2 & $-2/1$ & $\mathfrak{i}_n(-2/1;\{2,3\})$ & $\mathfrak{i}_n(-2/1;\{1,4\})$
+  & $w_D:\ \mp m$ & $0$ \\
+3 & $-3/1$ & $\mathfrak{i}_n(-3/1;\{2,4\})$ & $\mathfrak{i}_n(-3/1;\{1,3\})$
+  & $w_D:\ \mp m$ & $0$ \\
+\bottomrule
+\end{tabular}
+\caption{$\tau^m$ on the reference curves ($n=1,2$); $w_V$ and $w_H$ align or
+shift the pair as a unit.  Pair centre is probe-independent for each
+$(n,m,w)$.}
+\end{table}

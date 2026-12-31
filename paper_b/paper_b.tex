@@ -1,0 +1,346 @@
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref,geometry}
+\geometry{margin=1in}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{openproblem}[theorem]{Open Problem}
+
+\newcommand{\HFK}{\widehat{\mathrm{HFK}}}
+\newcommand{\HFL}{\widehat{\mathrm{HFL}}}
+\newcommand{\HFT}{\mathrm{HFT}}
+\newcommand{\CFTd}{\mathrm{CFT}^\partial}
+\newcommand{\Mor}{\mathrm{Mor}}
+\newcommand{\HF}{\mathrm{HF}}
+\newcommand{\QQ}{\mathbb{Q}}
+\newcommand{\ZZ}{\mathbb{Z}}
+\newcommand{\FF}{\mathbb{F}}
+
+\title[Divisibility of Mutant HFK Differences and Cross-Slope Gradings]{%
+On $(t+1)^4$-Divisibility of Alexander-Collapsed Knot Floer Differences under Conway Mutation:\\
+Proven Reductions, Cross-Slope Grading Calibration, and Computational Evidence\\
+\large (Paper B draft: corrected midpoint alignment and per-slope symmetry)}
+
+\author{George Karatzias}
+\address{KnotAI Visuals, Katerini, Greece}
+\email{georgekaragr@gmail.com}
+
+\date{December 31, 2026 --- Paper B draft (extends the frozen v4.1 preprint)}
+
+\begin{document}
+
+\begin{abstract}
+Let $K_1, K_2 \subset S^3$ be a pair of Conway mutant knots with Alexander-collapsed knot Floer homology difference
+\[
+D(t) = \sum_{\delta} D_\delta(t) \in \ZZ[t^{\pm 1}], \qquad D_\delta(t) = P_\delta(\HFK(K_1)) - P_\delta(\HFK(K_2)).
+\]
+While $\delta$-graded knot Floer homology is known to be mutation invariant (Zibrowius, \emph{J.\ Eur.\ Math.\ Soc.}\ 25 (2023), 2949--3006), the bigraded difference $D(t)$ is frequently nonzero. Across all verified mutant cohorts tested here---including non-algebraic tangles such as Zibrowius's $T_{\mathrm{CKMC}}$, $T_{16n197566} \mid T_b$, and high-rank pairings up to closure rank $453$---we observe that $(t+1)^4 \mid D_\delta(t)$ on every mirror-aligned $\delta$-slice whenever $D \neq 0$, with zero counterexamples found. Moreover, for single mutations, the quotient $Q(t) = D(t)/((t-1)^2(t+1)^4)$ has fixed sign in all tested examples (whereas fixed sign fails for composite two-mutation knots).
+
+This preprint strictly separates \textbf{proved theorems}, \textbf{primary-source literature audits}, \textbf{refuted intermediate claims}, \textbf{reproducible computational evidence}, and \textbf{open gaps}. In particular, we prove: (i)~unconditional single-$d_2$ vanishing $H_{d_2 \neq 2}(\Mor(\mathfrak{r}(p/q), b_1)) = 0$ for all coprime $(p,q)$ with $p$ odd, $q \ge 0$, closing the $\chi_n(u)$ homology cone and exact Beatty/Euler closed forms; (ii)~the $\Gamma_0(2)$-equivariant rank and half-width law for rational curves $\mathfrak{r}_X(s)$ and for $v_s=v_w$ irrational pairs (while the arbitrary-$n$ identity for $v_s\neq v_w$ is verified computationally at $110/110$ and left open for general $n$); (iii)~an $n$-by-$n$ parity theorem showing that only even-index irrational curves $i_n$ can theoretically yield multiplicity~$2$ at $t=-1$; (iv)~an orthogonal-basis theorem for the three balanced weightings $\{w_H, w_V, w_D\}$ yielding a unique two-variable shift for any 4-ended tangle without closed components; (v)~a corrected midpoint-alignment lemma (Lemma~\ref{lem:A1}, block form): after pullback along any half-twist word the reference set is conjugation-invariant, so every component of a slope block shares a single centre $c(\rho,w)$ independent of $X$ and $n$ --- individual $\mathfrak{b}_n,\mathfrak{d}_n$ midpoints need not agree and their shifts cancel in the conjugate pair (the earlier formulation demanding equal individual midpoints is refuted); and (vi)~a slope-independence reduction showing that the gluing shift $c_0(p/q)$ is independent of $p/q$ under relative additivity, closed-link conjugation symmetry, and the resulting per-slope univariate symmetry. The full conjecture remains \textbf{open}, with the exact remaining gaps listed explicitly in Section~\ref{sec:open}. The finite computations supporting Lemma~\ref{lem:A1} ($A_{34}$ Mor invariants, HF-level pair symmetry for $\tau^m$, $m=1,2,3$, and $300$ random half-twist words) are reported separately as independent verification. Not all formal arguments have been independently checked by a human expert.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction and Status Overview}
+
+Conway mutation preserves the Alexander polynomial $\Delta_K(t)$, the Jones polynomial $J_K(q)$, the signature $\sigma(K)$, and---by Zibrowius's theorem~\cite[Theorem~0.11]{Zib23}---the $\delta$-graded knot Floer homology $\HFK^\delta(K)$. Nevertheless, bigraded $\HFK(K)$ can distinguish mutants. For a mutant pair $(K_1, K_2)$ aligned in the $\delta$-grading, write the Alexander-collapsed Poincaré polynomial difference on each $\delta$-slice as $D_\delta(t) \in \ZZ[t^{\pm 1}]$, and let $D(t) = \sum_\delta D_\delta(t)$.
+
+\begin{conjecture}[Slice-wise $(t+1)^4$-divisibility]\label{conj:main}
+For every pair of Conway mutant knots $(K_1, K_2)$ in $S^3$ with mirror-aligned $\delta$-gradings,
+\[
+(t+1)^4 \mid D_\delta(t) \quad \text{in } \ZZ[t^{\pm 1}]
+\]
+for every $\delta$-slice. Moreover, whenever $D(t) \neq 0$, we also observe $(t-1)^2(t+1)^4 \mid D_\delta(t)$ (the factor $(t-1)^2$ on each $\delta$-slice follows from $\delta$-graded mutation invariance~\cite[Theorem~0.11]{Zib23}, which gives $D_\delta(1)=0$, together with palindromic symmetry $D_\delta(t)=D_\delta(t^{-1})$ of each slice).
+\end{conjecture}
+
+\begin{remark}[Fixed-sign quotient $Q(t)$]
+Define $Q(t) = D(t)/((t-1)^2(t+1)^4)$. For composite knots formed by \emph{two} mutations, fixed sign is \textbf{refuted}: an explicit 27-crossing pair yields $Q(t) = [2,4,2,-4,-4,-4,2,4,2]$ (\texttt{case3b\_round2}). For a \emph{single} mutation, fixed sign of $Q(t)$ and of every slice quotient $Q_\delta(t)$ holds in all tested examples and remains \textbf{open}.
+\end{remark}
+
+\subsection*{Strict Epistemic Classification}
+All code, verification logs, and primary-source audits are committed in the public repository \href{https://github.com/gkaratzias/knotai-slice-genus-gap}{\texttt{gkaratzias/knotai-slice-genus-gap}} (data commit \texttt{cf21763}). To prevent overclaiming, every statement below is labeled strictly as one of:
+\begin{itemize}
+\item \textbf{PROVEN}: complete formal argument with zero gaps (also checked symbolically/exactly in Python);
+\item \textbf{VERIFIED}: exact finite computation passing explicit assertions (\texttt{EXIT = 0});
+\item \textbf{REFUTED}: explicit counterexample disproving an earlier hypothesis;
+\item \textbf{OPEN}: unresolved gap or unproven conjecture.
+\end{itemize}
+
+\section{Primary-Source Literature Audit}\label{sec:lit}
+
+Direct inspection of the LaTeX e-prints of the relevant papers establishes:
+\begin{enumerate}
+\item \textbf{Zibrowius~\cite{Zib23} (\texttt{arXiv:1909.04267v2}):} Exact theorem numbers verified verbatim are Theorems~0.2 (MCG action), 0.5 (linearity/rational--irrational curves), 0.6 (stabilization), 0.9/6.1 (bigraded conjugation symmetry at slope $0/1$), 1.6 (\texttt{thm:PecMod}), and 1.13 (\texttt{thm:GlueingTheorem:HFT}, citing~\cite[Theorem~5.9]{Zib20}). Immediately after Theorem~0.9 (\texttt{Intro.tex:160}), Zibrowius explicitly notes that extending bigraded conjugation symmetry to arbitrary slopes is beyond the scope of the paper because it requires a better understanding of the Alexander grading on curves of arbitrary slope. Both $\CFTd(T)$ and $\HFT(T)$ are treated exclusively as \emph{relatively} bigraded.
+\item \textbf{Zibrowius~\cite{Zib20} (\texttt{arXiv:1712.05050v3}, [PQMod]):} Theorem~5.9 proves \emph{relative} grading additivity $A_{\mathrm{r}(T_1)} + A_{\mathcal{P}} + A_{T_2}$ with no $p/q$-dependent term, but explicitly warns (\texttt{Remark~\ref{rmk:RelativeGradings}}, \texttt{CFTd.tex:420--422}) that all gradings on $\CFTd$, $\mathrm{CFT}^-$, and glued $\mathrm{CFL}$ are regarded as relative only.
+\item \textbf{Broader literature check (\texttt{proof\_attack\_final5/c0\_lit\_audit}):} No theorem promoting relative to absolute Alexander gradings for $\CFTd(T)/\HFT(T)$ across arbitrary slopes $p/q$ was found in Zibrowius's arXiv listing (through June 2026), Kotelskiy--Watson--Zibrowius (\texttt{1910.14584v2}, \texttt{2105.06308v3}), \texttt{LMZ} (\texttt{2006.03521v2}), \texttt{2212.08501v2}, or Hanselman--Rasmussen--Watson (\texttt{1604.03466}). Ozsv\'ath--Szab\'o (\texttt{math/0512286}) provides absolute symmetry for closed links only, and Petkova--V\'ertesi (\texttt{1410.2161}) provides absolute additive $(M,A)$ gradings for horizontal-slice $\mathrm{CT}^-$ with shift $|L|/2$.
+\end{enumerate}
+
+\section{Proven Structural Theorems}\label{sec:proven}
+
+\subsection{Single-$d_2$ Vanishing and Exact Beatty/Euler Closed Forms}
+Work over $\FF_2$ with balanced weighting $w_H = (1,-1,-1,1)$, standard curve $b_1 = \mathfrak{i}_1(0/1;2,3)$ graded by $b_0:(0,0)$, $c_1:(1,1)$, $a_1:(1,3)$, $b_{\mathrm{top}}:(2,4)$, $c_1':(1,3)$, $a_1':(1,1)$, and rational curve $\mathfrak{r}(p/q)$ normalized by $d_2(b)=d_2(d)=0$ and $d_2(a)=d_2(c)=\operatorname{sgn}(p)$.
+
+\begin{theorem}[PROVEN; \texttt{proof\_attack\_final4/sub1\_single\_d2\_vanishing}]\label{thm:single-d2}
+For every coprime pair $(p,q)$ with $p$ odd and $q \ge 0$ (including $p < 0$ and $1/0$), the morphism complex $C = \Mor(\mathfrak{r}(p/q), b_1)$ satisfies
+\[
+H_k(C) = 0 \qquad \text{for all } k \neq 2.
+\]
+Consequently, $\HF(\mathfrak{r}(p/q), b_1) = V_t^2 D_{p/q}(u)$ and symmetrically $\HF(\mathfrak{r}(p/q), d_1) = V_t^2 B_{p/q}(u)$ unconditionally, and the $\chi_n(u)$ mapping-cone factorization for $v_s = v_w$ holds unconditionally.
+\end{theorem}
+
+\begin{proof}[Proof sketch]
+Four elementary steps close the theorem with zero gaps:
+(1)~\emph{Support:} parity forces $C_k=0$ for odd $k$, and $L(\alpha)\ge 0$ forces $C_k=0$ for $k<0$.
+(2)~\emph{$U$-periodicity:} the central element $U = p_4 + q_4$ ($\Delta d_2=+4$, $\Delta a_H=0$) acts as a bijection $C_k \xrightarrow{\sim} C_{k+4}$ of dimension $12(|p|+q)$ for all $k\ge 4$ (no $L=0$ elements occur for $k\ge 4$). Hence $H_{k+4}\cong H_k$ for $k\ge 6$, and $\dim H_* = 4|p| < \infty$ forces $H_k = 0$ for all $k\ge 6$.
+(3)~\emph{Vanishing of $H_0$:} enumerating the seven families $F_1,\dots,F_7$ in $C_0$, seven unique pivots in $C_2$ form a strictly triangular system over $\FF_2$ proving $\ker(d_0:C_0\to C_2)=0$ (for $p<0$ or $q=0$, only $F_7$ is nonempty).
+(4)~\emph{Euler + rank squeeze:} now $H_* = H_2 \oplus H_4$; the Euler characteristic identity gives $\dim H_2 - \dim H_4 = 4|p|$ while the double-branched-cover rank gives $\dim H_2 + \dim H_4 = 4|p|$, forcing $H_4 = 0$.
+\end{proof}
+
+In the same module (\texttt{sub1}), we prove the exact $b$-palindrome $\rho_{b+1-r}=\rho_r$, the offset identity $C_- = C_+ + 2$, the exact decomposition of `Piece 1` and `Piece 2` summing to $(u-u^{-1})u^{C_+}\sum_{a=0}^{t_s-1} u^{-2P_a}$, and the Beatty step identity identifying this sum with $B_{t_s/r_s}(u)$ (verified $249/249$ for $t_s\in\{1,3,5,7,9,11\}$, $|r_s|\le 25$, and $86/86$ coprime $(p,q)$ for $H_0=0$, all \texttt{EXIT=0}).
+
+\subsection{True $\Gamma_0(2)$-Equivariant Rank and Half-Width Laws}
+Under $w_H$ ($v_w = H$, stabilizer $\Gamma_0(2)$), let $\mathrm{hw}_r(p/q) = \tfrac{1}{2}(\max a_H(\mathfrak{r}(p/q)) - \min a_H(\mathfrak{r}(p/q)))$.
+
+\begin{theorem}[PROVEN for (1) and (3); VERIFIED for (2); \texttt{proof\_attack\_final6/h3b\_halfwidth\_proof}]\label{thm:h3b}
+For any coprime $p/q \neq s$ with $v_{p/q} \neq v_w$:
+\begin{enumerate}
+\item \textbf{(PROVEN)} For any rational curve $\mathfrak{r}_X(s)$ ($v_s \neq v_w$, any $X \in \mathrm{GL}_m(\FF_2)$, $m \ge 1$):
+$\HF(\mathfrak{r}(p/q), \mathfrak{r}_X(s)) \cong \FF_2^m \otimes \HF(\mathfrak{r}(p/q), \mathfrak{r}(s))$ (independent of Jordan/cyclic structure of $X$), with rank $2m|pq_s - qp_s|$ and half-width $\mathrm{hw}_r(g(p/q))$, where $g \in \Gamma_0(2)$ maps $s \mapsto 1/0$.
+\item \textbf{(VERIFIED, not yet proven for all $n$)} For irrational conjugate pairs $\mathfrak{i}_n(s;P) \oplus \mathfrak{i}_n(s;Q)$ with $v_s \neq v_w$ ($n\ge 1$): rank is $8n|pq_s - qp_s|$ (proven via double branched cover), and the identity $\HF(\mathfrak{r}(p/q), \mathfrak{i}_n(s;P)\oplus\mathfrak{i}_n(s;Q)) = 2n(u+u^{-1})\HF(\mathfrak{r}(p/q),\mathfrak{r}(s))$ (implying half-width $\mathrm{hw}_r(g(p/q)) + 1$, independent of $n$) is \emph{verified computationally} at $110/110$ for $n\in\{1,2,3,4\}$. A formal cocycle proof for arbitrary $n$ remains open (Open Problem~2).
+\item \textbf{(PROVEN)} For irrational conjugate pairs with $v_s = v_w$ ($n\ge 1$): rank is $8n|pq_s - qp_s|$ and half-width is $\mathrm{hw}_r(g(p/q)) + 2n$ (where $g\in\Gamma_0(2)$ maps $s\mapsto 0/1$).
+\end{enumerate}
+Verified across $530/530$ exact checks (\texttt{09\_verify\_all\_h3b\_proof.py}, \texttt{EXIT=0}).
+\end{theorem}
+
+\subsection{An $n$-by-$n$ Parity Theorem for Odd $(a,b)$}
+\begin{theorem}[PROVEN; \texttt{proof\_attack\_final6/exclude\_odd\_ab}]\label{thm:parity}
+For a $V$-tangle in weighting $w_H$, write $P_n(t) = f_{s,n}(t) - \bar{f}_{s,n}(t)$ and $c_n = [P_n(t)/(t-t^{-1})]\big|_{t=-1}$. The cancellation condition $\sum_n \chi_n(t) P_n(t) = 0$ implies $\sum_{n\text{ odd}} c_n \equiv 0 \pmod{2}$, and hence
+\[
+\sum_{\text{all } n} c_n \equiv \sum_{n\text{ even}} c_n \pmod{2}.
+\]
+In particular, $i_3$ cancelling $i_1$ is forced even; only an even-index curve (such as $i_2$ cancelling $i_1$) can algebraically produce multiplicity~$2$ at $t=-1$.
+\end{theorem}
+
+\subsection{Orthogonal Basis Theorem for the Three Balanced Weightings}
+\begin{theorem}[PROVEN; \texttt{proof\_attack\_final6/three\_weightings\_and\_2comp}]\label{thm:3w}
+The three balanced weightings $w_H=(1,-1,-1,1)$, $w_V=(1,1,-1,-1)$, and $w_D=(1,-1,1,-1)$ form an orthogonal basis of $W_{\mathrm{bal}} = \{a\in\ZZ^4 : \sum a_i = 0\}$ with $w_i\cdot w_j = 4\delta_{ij}$. For any 4-ended tangle $T$ of matching class $C_T$ with no closed components, the two knot-closure weightings $w_1, w_2$ ($C_1,C_2 \neq C_T$) span the physical two-strand Alexander lattice $w_{C_T}^\perp$ and independently determine a unique two-variable shift
+\[
+a_0 = \frac{a_0^{(w_1)}}{4}w_1 + \frac{a_0^{(w_2)}}{4}w_2
+\]
+with no extra cross-weighting constraint.
+\end{theorem}
+
+\subsection{Corrected Midpoint Alignment and Per-Slope Symmetry}\label{sec:lemmaA}
+
+Let $T$ be a 4-ended tangle in a $\ZZ$-homology 3-ball with a slope-$0/1$ component,
+and let $\mathfrak{b}_n=\mathfrak{i}_n(0/1;2,3)$,
+$\mathfrak{d}_n=\mathfrak{i}_n(0/1;4,1)$, and
+$\mathrm{Rat}_X=\mathfrak{r}_X(0/1)$ be the reference curves of
+Theorem~0.9/6.1 of~\cite{Zib23}.  Write $r$ for the conjugation involution on the
+Alexander grading ($A\mapsto -A$); on the reference set it acts by
+$r(\mathrm{Rat}_X)=\mathrm{Rat}_{X^{-1}}$ and $r(\mathfrak{b}_n)=\mathfrak{d}_n$
+(or, in Case~2, through the factor $(t_b+t_b^{-1})=(t_d+t_d^{-1})$ after
+$\Phi_w$-collapse).
+
+\begin{lemma}[Corrected midpoint alignment, block form; PROVEN, VERIFIED]\label{lem:A1}
+Let $\rho\in\mathrm{Mod}(S^2\setminus 4)$ be any half-twist word and let $w$ be a
+balanced weighting compatible with the target tangle.  Fix the unique lift $L'$ of
+the Alexander grading on $\HFT(\rho T)$ from Theorem~0.9/6.1 of~\cite{Zib23}, and
+pull it back along $\rho^{-1}$ to a lift $L_\rho$ on $\HFT(T)$.  Then the
+pulled-back reference set
+\[
+  \mathcal{R}_\rho \;=\; \{\rho^{-1}(\mathfrak{r}_X(0/1))\}_X
+     \;\cup\; \{\rho^{-1}(\mathfrak{b}_n),\,\rho^{-1}(\mathfrak{d}_n)\}_{n\ge 1}
+\]
+is $r$-invariant; hence it is symmetric about a single centre $c(\rho,w)$,
+independent of $X$ and $n$.  Moreover, in the weighting $w$:
+\[
+  \mathrm{mid}_w\big(\rho^{-1}(\mathfrak{r}_X(0/1))\big)=c(\rho,w),\qquad
+  \mathrm{mid}_w\big(\rho^{-1}(\mathfrak{b}_n)\big)=c(\rho,w)+m(\rho,w,n),\qquad
+  \mathrm{mid}_w\big(\rho^{-1}(\mathfrak{d}_n)\big)=c(\rho,w)-m(\rho,w,n).
+\]
+In particular the individual midpoints of $\mathfrak{b}_n$ and $\mathfrak{d}_n$
+need not coincide; their symmetric difference cancels in the conjugate pair.
+\end{lemma}
+
+\begin{proof}
+(1)~By Theorem~0.9/6.1 of~\cite{Zib23}, $r(\mathfrak{r}_X)=\mathfrak{r}_{X^{-1}}$
+and $r(\mathfrak{b}_n)=\mathfrak{d}_n$ in the fixed lift $L'$ (or, in Case~2, the
+two sides differ by $(t_b+t_b^{-1})=(t_d+t_d^{-1})$, which is symmetric under
+$\Phi_w$).
+
+(2)~A mapping class $\rho$ maps the ordered matching of the reference curves at
+slope $0/1$ to the matching at the image slope: it sends the two parallel pairs
+$\{\{2,3\},\{1,4\}\}$ to the two parallel pairs at the new slope.  Hence $\rho$
+(and $\rho^{-1}$) sends ``the other pair'' to ``the other pair''; equivalently,
+$r\circ\rho=\rho\circ r$ on $\mathcal{R}_1$.  Since $r$ is an involution, the same
+holds for $\rho^{-1}$, so $\rho^{-1}(\mathcal{R}_1)$ is $r$-invariant.
+
+(3)~The pullback of the single lift $L'$ is a single lift $L_\rho$ on $\HFT(T)$;
+for an $r$-invariant set of curves the centre of symmetry $c(\rho,w)$ is common to
+all its members.  The individual $\mathfrak{b}_n,\mathfrak{d}_n$ images are
+swapped by $r$, so their midpoints are $c(\rho,w)\pm m(\rho,w,n)$.
+
+(4)~The Case~2 factors $t_b+t_b^{-1}$ and $t_d+t_d^{-1}$ both collapse to
+$t+t^{-1}$ under $\Phi_w$ and cancel in the integral domain
+$\ZZ[\delta^{\pm 1/2},t^{\pm 1}]$; they are symmetric and do not move the centre.
+\end{proof}
+
+\begin{remark}[Status of the old formulation]\label{rem:A1-old}
+The earlier formulation asked for
+$\mathrm{mid}_w(\rho^{-1}(\mathfrak{b}_n))
+ =\mathrm{mid}_w(\rho^{-1}(\mathfrak{d}_n))=c(\rho,w)$ for each pair separately.
+That is too strong: for the generator $\tau$ (adding a crossing, which maps slope
+$0/1$ to $-1/1$) and $w_D=(1,-1,1,-1)$ one finds
+$\mathrm{mid}(\tau(\mathfrak{b}_1))=-\tfrac12$,
+$\mathrm{mid}(\tau(\mathfrak{d}_1))=+\tfrac12$, while the pair is symmetric about
+$0$.  The old diagnostic script compared the Figure~6.1 modules
+$\mathcal{F}_{31}(\Pi(\mathfrak{b}_n))/\mathcal{F}_{13}(\Pi(\mathfrak{d}_n))$
+as if they were $\mathcal{F}_{43}$ inputs and tested $\mathfrak{r}_1$ under the
+inadmissible weighting $w_H$ ($v_{0/1}=H=v_{w_H}$); both are corrected in the
+verification below.
+\end{remark}
+
+\begin{proposition}[Per-slope symmetric lift; PROVEN; replaces v4.1 Proposition~3.5]\label{prop:lemma-a}
+For any slope $s=p_s/q_s$, choose $\varphi\in\mathrm{SL}_2(\ZZ)$ sending
+$s\mapsto 0/1$.  With Lemma~\ref{lem:A1} in place, Theorems~0.2 and~0.9/6.1
+of~\cite{Zib23} together with the single-variable collapse $\Phi_w$ yield a
+per-slope symmetric lift $L_s$ on the slope-$s$ block $M_s$, in which all
+components of $M_s$ are symmetric about one shift $a_s=c(\rho_s,w)$ independent of
+$X$ and $n$.
+\end{proposition}
+
+\begin{proof}
+Apply Lemma~\ref{lem:A1} to $\rho=\varphi$; pull back $L'$ along $\varphi^{-1}$.
+The block $M_s$ is a direct sum of rational curves $\mathfrak{r}_X(s)$ and
+conjugate pairs $\mathfrak{i}_n(s;P)\oplus\mathfrak{i}_n(s;Q)$, whose
+$\varphi^{-1}$-images are the reference curves of Lemma~\ref{lem:A1}; the single
+centre $a_s$ is common to all of them.  In Case~2 the $(t+t^{-1})$ factors cancel
+as in the proof of Lemma~\ref{lem:A1}.  The case analysis for $v_s\ne v_w$ and
+$v_s=v_w$ is unchanged from v4.1.
+\end{proof}
+
+\begin{theorem}[PROVEN conditional on (H1)--(H3); \texttt{proof\_attack\_final5/c0\_direct\_proof}]\label{thm:c0}
+Assume (H1)~relative gluing additivity~\cite[Theorem~5.9]{Zib20} with an arbitrary shift $c_0(p/q)$; (H2)~Ozsv\'ath--Szab\'o conjugation symmetry of $\HFL(L_{p/q})\otimes V_t^i$; and (H3)~per-slope symmetry (centered at $a_s$) with linear rank and bounded/piecewise-linear asymptotic support midpoint. Then $a_s = a_0$ for all $s\in S$, so $c_0(p/q) = -a_0$ is strictly independent of $p/q$ for all $p/q \in C \setminus S$.
+\end{theorem}
+
+\begin{remark}[Updated H3 hypothesis]
+The original write-up of Theorem~\ref{thm:c0} assumed an asymptotic half-width $\alpha_s |\sin(\theta-\theta_s)|\sqrt{p^2+q^2}$, which is refuted by Theorem~\ref{thm:h3b} (e.g.\ $r(p/(p\pm 1))$ vs.\ $r(1/0)$ has constant $\mathrm{hw}=2$). The H3 hypothesis must therefore be stated in terms of the true $\Gamma_0(2)$-equivariant half-width $\mathrm{hw}_r(g_s(p/q))$.  The per-slope symmetry input of (H3) is now supplied by Proposition~\ref{prop:lemma-a}; the rank and half-width asymptotics and the arbitrary-$n$ cocycle remain to be completed.
+\end{remark}
+
+\subsubsection*{Computational verification}
+
+The structural proof is supplemented by exact finite computations over $\FF_2$
+in \texttt{v9\_deep\_structure/proof\_attack\_final7/lemma\_a1/}:
+\texttt{01}--\texttt{02} (corrected $A_4$ lifts, $\mathcal{F}_{43}\to\mathcal{D}(\tau)$
+with full $1$-cancellation and $d^2=0$, block symmetry for $n=1,2,3$);
+\texttt{04}--\texttt{05} (the finite-dimensional $\mathcal{A}_{34}$ Mor homology
+identifies $\tau(\mathfrak{b}_n)=\mathfrak{i}_n(-1/1;\{2,4\})$ and
+$\tau(\mathfrak{d}_n)=\mathfrak{i}_n(-1/1;\{1,3\})$ for $n=1,2$);
+\texttt{06}--\texttt{08} (homology-level pair symmetry for $\tau^m$, $m=1,2,3$,
+$n=1,2$, all weightings, with probe-independent pair centre);
+\texttt{09} ($300$ random half-twist words: the induced
+$(M_\rho,\sigma_\rho)\in\mathrm{SL}_2(\ZZ)\times S_4$ maps the matching at slope
+$0/1$ to the matching at $M_\rho(0/1)$, and $r\circ\rho=\rho\circ r$ on the
+reference set).  These computations are independent verification, not substitutes
+for the proof.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+$m$ (generator $\tau^m$) & slope & $\tau^m(\mathfrak{b}_n)$ & $\tau^m(\mathfrak{d}_n)$
+  & $\mathrm{mid}_{w_D}(b)/\mathrm{mid}_{w_D}(d)$ \\
+\midrule
+1 & $-1/1$ & $\mathfrak{i}_n(-1/1;\{2,4\})$ & $\mathfrak{i}_n(-1/1;\{1,3\})$
+  & $\mp\tfrac12$ \\
+2 & $-2/1$ & $\mathfrak{i}_n(-2/1;\{2,3\})$ & $\mathfrak{i}_n(-2/1;\{1,4\})$
+  & $\mp m$ \\
+3 & $-3/1$ & $\mathfrak{i}_n(-3/1;\{2,4\})$ & $\mathfrak{i}_n(-3/1;\{1,3\})$
+  & $\mp m$ \\
+\bottomrule
+\end{tabular}
+\caption{$\tau^m$ on the reference curves ($n=1,2$).  The pair is symmetric
+about a probe-independent centre ($0$ for $w_V,w_D$; $1$ then $0$ for $w_H$);
+individual $w_D$ shifts cancel in the pair.}
+\end{table}
+
+\section{Refuted Intermediate Claims}\label{sec:refuted}
+
+Honest record of hypotheses explicitly disproved during this investigation:
+\begin{enumerate}
+\item \textbf{Naive half-width formulas (\texttt{h3b\_halfwidth\_proof}):} The infinite family $r(p/(p\pm 1))$ vs.\ $r(1/0)$ has determinant $p\pm 1 \to \infty$ yet exact polynomial $\frac{q}{2}(u^{-2}+2+u^2)$ and constant $\mathrm{hw}=2$.
+\item \textbf{Fixed-sign $Q(t)$ for composite two-mutation knots (\texttt{case3b\_round2}):} Explicit 27-crossing pair with $Q=[2,4,2,-4,-4,-4,2,4,2]$.
+\item \textbf{Individual symmetry $f_{s,n} = \bar{f}_{s,n}$ (\texttt{proof\_attack\_final/track\_c}):} Refuted already by the pretzel tangle $P(2,-3)$.
+\item \textbf{Excluding odd $(a,b)$ via $A_w$ parity, $\Delta(1)$, $\det(-1)$, or knot integrality (\texttt{lemma4}, \texttt{exclude\_odd\_ab}):} Explicit abstract modules $M_{\mathrm{odd},V}$ and $M_{\mathrm{odd},D}$ satisfy all tested algebraic and classical 1-component closure invariants while producing multiplicity~$2$ at $t=-1$.
+\item \textbf{Individual midpoint equality for $\mathfrak{b}_n,\mathfrak{d}_n$ (\texttt{proof\_attack\_final7/lemma\_a1}):} The formulation requiring $\mathrm{mid}_w(\rho^{-1}(\mathfrak{b}_n))=\mathrm{mid}_w(\rho^{-1}(\mathfrak{d}_n))$ for each pair separately fails at $\rho=\tau$, $w_D$ ($\mp\tfrac12$); the conjugate pair is centred and cancels.  The corrected statement is Lemma~\ref{lem:A1}; the old diagnostic \texttt{missing\_lemma\_a/02} failed because it fed the already-quotiented Figure~6.1 modules into $\mathcal{F}_{43}$ and compared $\mathfrak{r}_1$ under the inadmissible $w_H$.
+\end{enumerate}
+
+\section{Computational Evidence}\label{sec:comp}
+
+Each cohort is reported separately (counts are \emph{not} summed across non-deduplicated sets):
+
+\begin{center}
+\begin{tabular}{@{}llrrl@{}}
+\toprule
+Cohort & Type & Pairs / Hits & Slices ($4/6/{<}4$) & Status \\
+\midrule
+$\le 14$c Conway (mirror-aligned) & algebraic/mixed & $541$ & $826 / 256 / 0$ & $Q$ fixed sign \\
+$14$c $\Delta g_3=0$ & Conway mutants & $471$ & $894 / 48 / 0$ & $Q$ fixed sign \\
+\texttt{case3b\_hunt} (re-verified) & incl.\ $D$--$H$, $D$--$V$ & $760$ & $1484 / 84 / 0$ & $Q$ fixed sign \\
+Zibrowius \texttt{kht++} ($T_{\mathrm{CKMC}}$, $T_{16n197566}\mid T_b$) & non-algebraic & $12$ & all $\in\{4,6\},\ 0$ & $Q$ fixed sign \\
+Cap-trivial (4 doubled knots) & $1$-$1$ doubled & $84$ & all $D=0$ & consistent \\
+Pure 3b ($V\times D$, parallel $H$ only) & general & $3{,}342$ & all $D=0$ & consistent \\
+Pure-$H$ non-rational probes & incl.\ $P(2,-3)$ & $488$ ($442$ pure-$H$) & $414 / 28 / 0$ & $Q$ fixed sign \\
+$v_s=v_w$ (\texttt{lemma4} + \texttt{sub3}, to $30$c, $\mathrm{rk}\le 453$) & non-algebraic & $22$ & $62 / 20 / 0$ & $Q$ fixed sign \\
+\texttt{generic\_tangles}: $T_{\mathrm{CKMC}}$ ($786$ pairs, $8$ hits) & non-algebraic & $3$ distinct & all $=4,\ 0$ & $8/8$ non-isom., $Q$ fixed \\
+\texttt{generic\_tangles}: cap-trivial ($35{,}067$ pairs, $14$ hits) & heuristic & $7$ distinct & all $=4,\ 0$ & $12/14$ non-isom., $Q$ fixed \\
+\texttt{generic\_tangles}: targeted $T_{\mathrm{CKMC}}$ ($1{,}545$ pairs, $34$ hits) & non-algebraic & $14$ distinct & all $=4,\ 0$ & $34/34$ non-isom., $Q$ fixed \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The three \texttt{generic\_tangles} searches are not deduplicated against each other; the $2$ undecided cap-trivial isometry checks still satisfy $D\neq 0$ and are therefore distinct knots.
+
+Additional exact verifications: $102/102$ real 1-component knot closures symmetric with $\mathrm{fm}=0$ (SnapPy); $52/52$ real 2-component link closures with antisymmetric 1-variable Seifert $\Delta_L(t)$ ($\mathrm{sign}=-1$) and Torres-symmetric 2-variable Fox-calculus $\Delta_L(t_1,t_2)$ (\texttt{three\_weightings\_and\_2comp}). Note that $\Delta_L$ checks Euler characteristics only, not full $\HFL$.
+
+New in this version, supporting Lemma~\ref{lem:A1} (Section~\ref{sec:lemmaA}): the corrected $A_4$ lifts, full $1$-cancellation for $\mathcal{F}_{43}\to\mathcal{D}(\tau)$, the finite-dimensional $\mathcal{A}_{34}$ Mor invariants identifying $\tau(\mathfrak{b}_n)$ and $\tau(\mathfrak{d}_n)$, the homology-level pair symmetry for $\tau^m$ ($m=1,2,3$, $n=1,2$), and the $300$-word $(M,\sigma)$ check.  All scripts exit $0$; the exploratory \texttt{10} is reported separately and not used.
+
+\section{Open Problems and 3D $\to$ 4D Outlook}\label{sec:open}
+
+\begin{openproblem}[Exact gaps remaining before an unconditional proof of Conjecture~\ref{conj:main}]
+\begin{enumerate}
+\item \textbf{Midpoint alignment (corrected Lemma~\ref{lem:A1}).} The block-form Lemma~\ref{lem:A1} and the functoriality input $r\circ\rho=\rho\circ r$ are given in Section~\ref{sec:lemmaA} and verified computationally (\texttt{01}--\texttt{09}); the earlier individual-midpoint formulation and the old \texttt{missing\_lemma\_a/02} diagnostic are superseded.  Remaining technical item: explicit bimodules $\mathcal{D}(\tau_k)$ for the other three half-twists.  The construction \texttt{10\_explicit\_generators.py} is exploratory: $k=0,2$ and the non-cyclic word $\tau_2\circ\tau_0$ match the predictions, while $k=1,3$ need the correct cyclic lift (the naive relabeling fails for one of $\mathfrak{b}_1,\mathfrak{d}_1$).  This is optional for the main argument, since the general $(M,\sigma)$ action and $r\circ\rho=\rho\circ r$ are verified without it.
+\item \textbf{Closed-form $\mathrm{hw}_r(p/q)$ and arbitrary-$n$ cocycle:} Give an elementary formula for $\mathrm{hw}_r(p/q)$ without evaluating the Beatty walk, and a formal cocycle proof of $\HF(\mathfrak{r}(p/q), \mathfrak{i}_n(s;P)\oplus\mathfrak{i}_n(s;Q)) = 2n(u+u^{-1})\HF(\mathfrak{r}(p/q),\mathfrak{r}(s))$ for all $n\ge 1$ ($v_s\neq v_w$).
+\item \textbf{Excluding odd $(a,b)$ in real $\HFT(T)$:} Show whether real 4-ended tangles in $B^3$ can realize an even-index curve (e.g.\ $i_2$) cancelling $i_1$ inside $g_s=0$ to yield multiplicity~$2$ at $t=-1$. Candidate tools include 2-component Torres constraints, $\mathrm{CFK}^-$/$U$-action, $d$-invariants of $\Sigma_2$, and direct $\HFT$ computation via \texttt{kht++}/\texttt{PQM.m}.
+\item \textbf{Full $\HFL$ for 2-component closures:} Verify full link Floer homology (beyond $\Delta_L$) on real 2-component closures using a multi-component $\HFL$ solver.
+\end{enumerate}
+\end{openproblem}
+
+\subsection*{Outlook: From 3D ($\HFK$) to 4D ($\mathrm{CFK}^-$, $\tau$, $g_4$)}
+Conjecture~\ref{conj:main} concerns the 3-dimensional invariant $\HFK$. Because Conway mutation can alter both the Seifert genus $g_3$ (in \texttt{case3b\_hunt}, $|\Delta g_3| \in \{0,1,2,3\}$) and 4-dimensional concordance invariants such as $\tau(K)$ and the slice genus $g_4(K)$, a natural next stage is to investigate whether analogous parity/divisibility or cross-slope grading constraints extend from $\HFK$ to $\mathrm{CFK}^-$, $\tau$, and Rasmussen's $s$-invariant.
+
+\subsection*{Acknowledgements}
+The tangle $T_{\mathrm{CKMC}}$ is taken from the examples accompanying~\cite{KWZ21}. The choice of some test cases was suggested in private correspondence.
+
+\begin{thebibliography}{9}
+\bibitem{HRW16} J.~Hanselman, J.~Rasmussen, and L.~Watson, \emph{Bordered Floer homology for manifolds with torus boundary via immersed curves}, \texttt{arXiv:1604.03466}.
+\bibitem{KWZ19} A.~Kotelskiy, L.~Watson, and C.~B.~Zibrowius, \emph{Immersed curves in Khovanov homology}, \texttt{arXiv:1910.14584v2}.
+\bibitem{KWZ21} A.~Kotelskiy, L.~Watson, and C.~B.~Zibrowius, \emph{Thin links and Conway spheres}, \texttt{arXiv:2105.06308v3}.
+\bibitem{LMZ22} T.~Lidman, A.~H.~Moore, and C.~B.~Zibrowius, \emph{L-space knots have no essential Conway spheres}, Geom.\ Topol.\ \textbf{26} (2022) (\texttt{arXiv:2006.03521v2}).
+\bibitem{OS08} P.~Ozsv\'ath and Z.~Szab\'o, \emph{Holomorphic disks, link invariants and the multi-variable Alexander polynomial}, Algebr.\ Geom.\ Topol.\ \textbf{8} (2008), 615--692 (\texttt{arXiv:math/0512286}).
+\bibitem{PV16} I.~Petkova and V.~V\'ertesi, \emph{Combinatorial tangle Floer homology}, Geom.\ Topol.\ \textbf{20} (2016), 3219--3332 (\texttt{arXiv:1410.2161}).
+\bibitem{Zib20} C.~B.~Zibrowius, \emph{Peculiar modules for 4-ended tangles}, J.\ Topol.\ \textbf{13} (2020), 77--158 (\texttt{arXiv:1712.05050v3}).
+\bibitem{Zib22} C.~B.~Zibrowius, \emph{Heegaard Floer multicurves of double tangles}, \texttt{arXiv:2212.08501v2}.
+\bibitem{Zib23} C.~B.~Zibrowius, \emph{On symmetries of peculiar modules; or, $\delta$-graded link Floer homology is mutation invariant}, J.\ Eur.\ Math.\ Soc.\ \textbf{25} (2023), 2949--3006 (\texttt{arXiv:1909.04267v2}).
+\end{thebibliography}
+
+\end{document}

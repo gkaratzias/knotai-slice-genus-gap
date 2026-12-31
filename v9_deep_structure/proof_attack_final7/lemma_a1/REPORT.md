@@ -197,7 +197,7 @@ the geometric assignment does.
 `08_words_hf_symmetry.py` then checks the HF-level statement for `τ^m`,
 `m=1,2,3`, `n=1,2`, all three weightings:
 
-- `pair_sym = True` for **every** probe (all 42 checks);
+- `pair_sym = True` for **every** probe (all 54 checks: 3 weights × 2 values of `n` × 3 values of `m` × 3 probes);
 - the pair centre is **independent of the probe** `p/q` for fixed `(n,m,w)`:
   `w_V`: `0`; `w_D`: `0`; `w_H`: `1` for `m=1`, `0` for `m=2,3`;
 - individual `b/d` midpoints are shifted by `±m'` and cancel in the pair
@@ -238,7 +238,32 @@ matching; a mapping class `ρ` maps matchings to matchings (condition 2/3), so
 the reference set is preserved by any word `ρ`.  This is the general
 `ρ^{-1}(r(γ))=r(ρ^{-1}(γ))` needed for Lemma A.1.
 
-## 8. Status summary
+## 8. Explicit `D(τ_k)` for the other three half-twists (exploratory)
+
+`10_explicit_generators.py` constructs `D(τ_k)` by cyclic relabeling of `D(τ)`
+(arc/site/letter shift by `k`, `r_pair = (3+k,4+k)`, blue quotient kills
+`p_{4+k}, q_{3+k}`, red kills `p_{3+k}, q_{4+k}`) and computes the corresponding
+`A_{ij}` Mor invariant.
+
+| generator | predicted on `b_1, d_1` | module-level result |
+|---|---|---|
+| `τ_0` | `-1/1`, pairs `0,1` | matches uniquely |
+| `τ_2` | `-1/1`, pairs `1,0` | matches uniquely |
+| `τ_1` | `0/1`, pairs `0,1` | `d_1` matches; `b_1` does **not** match any standard curve searched |
+| `τ_3` | `0/1`, pairs `0,1` | `b_1` matches; `d_1` does **not** match |
+| `τ_2 ∘ τ_0` | `-2/1`, pair `1` (b) / `0` (d) | slope `-2/1` matches (pair ambiguous in the invariant) |
+
+So the naive cyclic relabeling is **not** the geometric conjugation for odd
+`k`.  Likely causes: (i) the red-idempotent / new-parametrization naming under
+the cyclic symmetry is not a plain `+k`; (ii) the half-twist along arc
+`(4,1)`/`(2,3)` may act on slopes by a different integer lift of the same mod-2
+matrix than `S T S^{-1}`.  The four-generator `(M,σ)` action of `09` is exact
+as a group action; identifying its `k=1,3` generators with the geometric
+half-twists remains an optional check.  The general functoriality argument
+(`r` commutes with `ρ` on the reference set) does not depend on this
+identification: any mapping class maps the "other pair" to the "other pair".
+
+## 9. Status summary
 
 | Item | Status |
 |---|---|
@@ -252,6 +277,6 @@ the reference set is preserved by any word `ρ`.  This is the general
 | $n=2$ homology-level | **done** |
 | Words $\tau^m$, $m=1,2,3$ | **done** (`07`, `08`): $\tau^m(b_n)=i_n(-m/1;\text{pair }0)$, $\tau^m(d_n)=i_n(-m/1;\text{pair }1)$; HF pair symmetric, centre probe-independent |
 | General words / functoriality | **verified for 300 random words** (`09`): $(M,\sigma)$ action on slopes/pairs, matching compatibility, $r\circ\rho=\rho\circ r$ on the reference set; structural argument written |
-| Explicit $D(\tau_k)$ for the other three half-twists | not computed; follows by cyclic conjugacy and the $(M,\sigma)$ action (next optional check) |
-| Full formal proof write-up | open: assemble §5–§7 into the companion Paper B argument |
+| Explicit $D(\tau_k)$ for the other three half-twists | **exploratory** (`10`): `k=0,2` and `τ_2∘τ_0` match; `k=1,3` fail for one curve (cyclic relabeling / slope lift needs care) |
+| Full formal proof write-up | open: assemble §5–§8 into the companion Paper B argument (main remaining deliverable) |
 | General half-twist words | structural argument; functoriality $r\circ\rho=\rho\circ r$ on the reference set to be written; explicit 2-generator computation needs full $A_4$ lift |
