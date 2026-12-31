@@ -177,7 +177,68 @@ individual `b/d` supports are shifted by `±m`, the conjugate pair is centred,
 and the pair centre matches the reference rational curve after the global
 lift normalization.
 
-## 6. Status summary
+## 6. Words of length `≥ 2` (`07`, `08`)
+
+`07_second_generator.py` applies `F_43 → D(τ) → full cancellation` to the full
+`A_4` modules of `τ^m(b_n)`, `τ^m(d_n)` (starting from `i_n(0/1; pair)` and
+continuing from the identified standard curve at each step).  Identification
+against `i_n(-m/1; pair)` via the `A_34` Mor invariant:
+
+| `m` | slope | `τ^m(b_n)` | `τ^m(d_n)` | output gens (`n=1`/`n=2`) |
+|---:|---|---|---|---|
+| 1 | `-1/1` | `i_n(-1/1; pair 0)` (unique) | `i_n(-1/1; pair 1)` (unique) | 8 / 16 |
+| 2 | `-2/1` | pair 0 (pair 1 also matches the invariant) | pair 1 | 12 / 24 |
+| 3 | `-3/1` | `i_n(-3/1; pair 0)` (unique) | `i_n(-3/1; pair 1)` (unique) | 16 / 32 |
+
+The pair is predicted geometrically by `σ^m({2,3})` / `σ^m({1,4})` with
+`σ=(3 4)`; at `m=2` the `A_34` invariant does not separate the conjugate pairs,
+the geometric assignment does.
+
+`08_words_hf_symmetry.py` then checks the HF-level statement for `τ^m`,
+`m=1,2,3`, `n=1,2`, all three weightings:
+
+- `pair_sym = True` for **every** probe (all 42 checks);
+- the pair centre is **independent of the probe** `p/q` for fixed `(n,m,w)`:
+  `w_V`: `0`; `w_D`: `0`; `w_H`: `1` for `m=1`, `0` for `m=2,3`;
+- individual `b/d` midpoints are shifted by `±m'` and cancel in the pair
+  (e.g. `w_D`, `n=1`: `m=1` → `±1`/`±2`, `m=2` → `0`, `m=3` → `±2`;
+  `n=2`: `±3`/`±4`, `0`, `0` for `m=1,2,3`).
+
+## 7. General half-twist words and functoriality (`09`)
+
+The four half-twists are conjugates of `τ=(3 4)` by the cyclic rotation `R`:
+
+$$T=\begin{pmatrix}1&0\\-1&1\end{pmatrix},\quad
+  S=\begin{pmatrix}0&-1\\1&0\end{pmatrix},\quad
+  \tau_k=R^k\tau R^{-k},\quad M_k=S^kTS^{-k},\quad \sigma_k=R^k(3\,4)R^{-k}.$$
+
+For a word `ρ` built from `τ_k^{±1}`:
+$$\rho(\mathfrak{b}_n)=\mathfrak{i}_n(M_\rho(0/1);\,\sigma(\{2,3\})),\qquad
+  \rho(\mathfrak{d}_n)=\mathfrak{i}_n(M_\rho(0/1);\,\sigma(\{1,4\})),$$
+the two pairs being the two parallel pairs at the image slope.
+
+`09_general_word_functoriality.py` checks, for **300 random words**:
+1. `det M = 1`;
+2. the mod-2 action of `M` on the matching classes `{H,V,D}` equals the action
+   of `σ` on the three matchings;
+3. `σ` maps the matching `{{2,3},{1,4}}` at slope `0/1` to the matching of the
+   two pairs at slope `M(0/1)` (pairs computed with `build_in_pq`);
+4. `r` (the conjugation swapping the two pairs at a fixed slope) commutes with
+   `ρ` on the reference set: `r(ρ(b_n)) = ρ(d_n)`, `r(ρ(d_n)) = ρ(b_n)`.
+
+All 300 words pass.  For the cyclic subgroup these predictions reproduce the
+actual `D(τ)^m` computations of `07`:
+`m=1`: `-1/1`, pairs `{2,4}`→0, `{1,3}`→1; `m=2`: `-2/1`, `{2,3}`→0, `{1,4}`→1;
+`m=3`: `-3/1`, `{2,4}`→0, `{1,3}`→1.
+
+**Functoriality argument.**  At a fixed slope the two pairs `P,P'` form a
+matching; a mapping class `ρ` maps matchings to matchings (condition 2/3), so
+`σ` sends "the other pair" to "the other pair": `σ(P')=(σ(P))'`.  Hence
+`r(ρ^{-1}(P))=ρ^{-1}(r(P))` for the reference pairs, and the `r`-invariance of
+the reference set is preserved by any word `ρ`.  This is the general
+`ρ^{-1}(r(γ))=r(ρ^{-1}(γ))` needed for Lemma A.1.
+
+## 8. Status summary
 
 | Item | Status |
 |---|---|
@@ -189,6 +250,8 @@ lift normalization.
 | Inverse $F_{34}$ for $\tau(b_n),\tau(d_n)$ | **done**: $\tau(b_n)=i_n(-1/1;\{2,4\})$, $\tau(d_n)=i_n(-1/1;\{1,3\})$; full $A_4$ modules `build_in_pq(-1,1,n,0/1)` |
 | Homology-level check for $\tau$ | **done** (`06`): conjugate pair symmetric; $w_D$ individual shifts $\pm m$ cancel; $w_H$ centre shift matches the global lift |
 | $n=2$ homology-level | **done** |
-| Second generator / words $\ge 2$ | **next**: apply $D(\tau)$ to the full $A_4$ module `build_in_pq(-1,1,n,0/1)`; no longer blocked |
-| General functoriality $\rho^{-1}(r(\gamma))=r(\rho^{-1}(\gamma))$ | open: write out (incl. mirror word $r\rho r^{-1}$) |
+| Words $\tau^m$, $m=1,2,3$ | **done** (`07`, `08`): $\tau^m(b_n)=i_n(-m/1;\text{pair }0)$, $\tau^m(d_n)=i_n(-m/1;\text{pair }1)$; HF pair symmetric, centre probe-independent |
+| General words / functoriality | **verified for 300 random words** (`09`): $(M,\sigma)$ action on slopes/pairs, matching compatibility, $r\circ\rho=\rho\circ r$ on the reference set; structural argument written |
+| Explicit $D(\tau_k)$ for the other three half-twists | not computed; follows by cyclic conjugacy and the $(M,\sigma)$ action (next optional check) |
+| Full formal proof write-up | open: assemble §5–§7 into the companion Paper B argument |
 | General half-twist words | structural argument; functoriality $r\circ\rho=\rho\circ r$ on the reference set to be written; explicit 2-generator computation needs full $A_4$ lift |
