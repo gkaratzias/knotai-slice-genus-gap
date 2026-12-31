@@ -10,8 +10,10 @@ dimensions `dim H_A(aw)=u_r(aw+1)`, `dim H_B(aw)=u_r(aw-1)`, `dim H(aw)=sum`
 (1052/1052 blocks over 62 probes × 2 pairs, `08`) and **retracts** the earlier
 direct-sum claim `H = H_A ⊕ H_B` (`A+B=H` only 712/1052; overlap/codim
 (1,1)/(2,2)/(3,3)); §5.7 states (L) precisely via the resolution definition from
-`[PQMod]` and identifies the remaining term-by-term resolution matching; the
-general-`p/q` proof remains open.
+`[PQMod]` and gives two worked examples of the resolution matching (`pq=1/1`,
+`pq=1/2`, `09`): extreme resolutions are termwise lifts, middle blocks have an
+`A∩B` overlap class and a `mixed` cokernel class; the general-`p/q` proof
+remains open.
 
 **Scope:** `w_H = (1,-1,-1,1)`, `v_s ≠ v_w`, `p/q ≠ s` with `v_{p/q} ≠ v_w`,
 `HF` in the same centered normalization as `proof_attack_final6/h3b_halfwidth_proof/09_verify_all_h3b_proof.py`.
@@ -521,10 +523,50 @@ This is the first explicit instance of the term-by-term statement
 matching is by the half (A/B) and the graded shift, not term by term in the
 same `x`; the general proof has to explain this.
 
+**Second worked example `pq = 1/2` (`09_pq12_matching.py`, `EXIT = 0`).**
+Here `u_r = HF(r(1/2), r(1/0))` has raw classes `-4:1, -2:2, 0:1`, and
+`u_i = HF(r(1/2), M_P)` has `-5:1, -3:3, -1:3, +1:1`.  The stable classes are
+canonically reduced mod boundaries and classified by half membership:
+
+| raw `aw` | `H` | `A` | `B` | `A+B` | overlap | codim | class types (`P`) |
+|---|---|---|---|---|---|---|---|
+| `-5` | 1 | 1 | 0 | 1 | 0 | 0 | `A-only` |
+| `-3` | 3 | 2 | 1 | 2 | 1 | 1 | `A&B`, `mixed`, `A-only` |
+| `-1` | 3 | 1 | 2 | 2 | 1 | 1 | `B-only`, `A&B`, `mixed` |
+| `+1` | 1 | 0 | 1 | 1 | 0 | 0 | `B-only` |
+
+The shift matching is again by half and graded shift:
+- `A`-classes at `aw` are the lifts of `u_r` classes at `aw+1`
+  (`-5 ← -4`, `-3 ← -2` (2 classes), `-1 ← 0`);
+- `B`-classes at `aw` are the lifts of `u_r` classes at `aw-1`
+  (`-3 ← -4`, `-1 ← -2` (2 classes), `+1 ← 0`).
+
+Concretely, the extreme classes are **termwise parallel** to the `u_r`
+classes:
+- `A-only` at `-5`: `(x=2,y=2,0p1)+(x=3,y=1,3e0)+(x=4,y=0,2q2)`, a lift of
+  `u_r(-4) = (x=2,y=1,0p1)+(x=3,y=0,3e0)+(x=4,y=1,2q1)` with the same probe
+  generators `x ∈ {2,3,4}`;
+- `B-only` at `+1`: `(x=0,y=5,1e0)+(x=1,y=0,2p2)+(x=5,y=4,0q1)`, a lift of
+  `u_r(0) = (x=0,y=1,1e0)+(x=1,y=0,2p1)+(x=5,y=0,0q1)` with the same
+  `x ∈ {0,1,5}`.
+
+In the middle blocks (`aw = -3`, `-1`) the resolutions mix: there is one
+class in `A ∩ B` (e.g. at `-3`: `(x=2,y=5,0p1)+(x=3,y=0,3p1)`), one `mixed`
+class outside `A+B` (e.g. `(x=1,y=2,2q1)+(x=2,y=3,0e0)+(x=3,y=4,3e0)+(x=4,y=5,2q1)`),
+and one class in only one of `A`, `B`.  This is the explicit mechanism behind
+`overlap = codim = 1` at `pq = 1/2`: the `A`- and `B`-lifts of the two
+`u_r(-2)` classes are not four independent classes — one pair collides in
+`A ∩ B` and one `mixed` class appears outside `A + B`.  For pair `Q` the same
+dimension table holds, with the class types permuted (e.g. at `-3`:
+`A-only`, `A&B`, `mixed`; at `-1`: `A&B`, `mixed`, `B-only`).
+
 The aggregate consequence is verified (`07_half_split_broad.py`: graded
 dimensions `444/444`; `08_half_split_large.py`: `1052/1052`; `01`:
 single-curve identity `232/232`); the term-by-term
-resolution matching for general `p/q` is the remaining open step.  It is a
+resolution matching for general `p/q` is the remaining open step.  The two
+worked examples show what a general proof must explain: the extreme
+resolutions are termwise lifts, while the middle blocks have the `A∩B`
+overlap and the `mixed` cokernel class.  It is a
 finite combinatorial statement about the explicit curves, but it requires a
 uniform description of the resolution components (source/target dots and path
 labels) for arbitrary slope, which is not yet written.
@@ -555,6 +597,10 @@ labels) for arbitrary slope, which is not yet written.
   (`p ∈ {±1,±3,±5,±7,±9,±11}`, `q ∈ {1,...,6}`, `gcd=1`; 1052 `aw`-blocks,
   `EXIT = 0`): graded dimensions 1052/1052, no exceptions; `A+B=H` in
   712/1052; `(overlap,codim)` = `(0,0):712, (1,1):292, (2,2):24, (3,3):24`.
+- `09_pq12_matching.py` — second worked example `pq = 1/2`: prints canonical
+  stable resolutions of `u_r` and `u_i` for both pairs, classifies each `u_i`
+  class as `A-only`, `B-only`, `A&B` or `mixed`, and checks the shifted
+  dimensions (`EXIT = 0`).
 - `[PQMod]` source (`arXiv:1712.05050v3`) — extracted to a temporary directory
   for §5.7 (`def:ImmersedCurveInvariantspqMod` = Definition 5.1;
   `def:resolution`, `def:gradingVIAresolution` in `Classification.tex` §4.5);
