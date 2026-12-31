@@ -23,6 +23,25 @@ Neither is modified here.
 `v9_deep_structure/proof_attack_final7/lemma_a1/` — scripts `01`–`09` verified
 (`EXIT=0`), `10` exploratory; details in `REPORT.md` there.
 
+## Compilation (local check)
+
+Compiled with **Tectonic 0.17.0** (temp install, not part of the repo):
+
+- `paper_b.pdf` — **8 pages**, 0 unresolved references (`??` count 0), **0
+  out-of-margin spans** (left/right text limits); §3.5 is on pp. 4–5.
+- Fixes applied after the first compile: split the Lemma A.1 display
+  (`gather*`), converted the computational-evidence table to `p{}` columns and
+  tuned the column widths (`array`), shortened the `thm:h3b` heading (moved the
+  script path into the body), moved the Open Problems `enumerate` outside the
+  `openproblem` environment (label placement), added `array` and
+  `\emergencystretch=3em`, and added `\allowbreak` in long `\texttt` strings.
+- No LaTeX errors and **no overfull boxes** remain; the log retains only
+  underfull-box notes and harmless `hyperref` bookmark warnings from math in
+  section headings.
+- Overleaf upload/compile is still recommended for the final visual pass
+  (the local renderer was used only for text/margin checks; images were not
+  visually inspected by the agent).
+
 ## Status
 
 - Corrected Lemma A.1 (block form), the matching-naturality input (F) for

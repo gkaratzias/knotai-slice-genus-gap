@@ -1,7 +1,8 @@
 \documentclass[11pt,reqno]{amsart}
 
-\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref,geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref,geometry,array}
 \geometry{margin=1in}
+\setlength{\emergencystretch}{3em}
 
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
@@ -29,7 +30,7 @@ Proven Reductions, Cross-Slope Grading Calibration, and Computational Evidence\\
 \large (Paper B draft: corrected midpoint alignment and per-slope symmetry)}
 
 \author{George Karatzias}
-\address{KnotAI Visuals, Katerini, Greece}
+\address{KnotAI Visuals}
 \email{georgekaragr@gmail.com}
 
 \date{December 31, 2026 --- Paper B draft (extends the frozen v4.1 preprint)}
@@ -108,7 +109,7 @@ In the same module (\texttt{sub1}), we prove the exact $b$-palindrome $\rho_{b+1
 \subsection{True $\Gamma_0(2)$-Equivariant Rank and Half-Width Laws}
 Under $w_H$ ($v_w = H$, stabilizer $\Gamma_0(2)$), let $\mathrm{hw}_r(p/q) = \tfrac{1}{2}(\max a_H(\mathfrak{r}(p/q)) - \min a_H(\mathfrak{r}(p/q)))$.
 
-\begin{theorem}[PROVEN for (1) and (3); VERIFIED for (2); \texttt{proof\_attack\_final6/h3b\_halfwidth\_proof}]\label{thm:h3b}
+\begin{theorem}[PROVEN for (1) and (3); VERIFIED for (2)]\label{thm:h3b}
 For any coprime $p/q \neq s$ with $v_{p/q} \neq v_w$:
 \begin{enumerate}
 \item \textbf{(PROVEN)} For any rational curve $\mathfrak{r}_X(s)$ ($v_s \neq v_w$, any $X \in \mathrm{GL}_m(\FF_2)$, $m \ge 1$):
@@ -116,7 +117,7 @@ $\HF(\mathfrak{r}(p/q), \mathfrak{r}_X(s)) \cong \FF_2^m \otimes \HF(\mathfrak{r
 \item \textbf{(VERIFIED, not yet proven for all $n$)} For irrational conjugate pairs $\mathfrak{i}_n(s;P) \oplus \mathfrak{i}_n(s;Q)$ with $v_s \neq v_w$ ($n\ge 1$): rank is $8n|pq_s - qp_s|$ (proven via double branched cover), and the identity $\HF(\mathfrak{r}(p/q), \mathfrak{i}_n(s;P)\oplus\mathfrak{i}_n(s;Q)) = 2n(u+u^{-1})\HF(\mathfrak{r}(p/q),\mathfrak{r}(s))$ (implying half-width $\mathrm{hw}_r(g(p/q)) + 1$, independent of $n$) is \emph{verified computationally} at $110/110$ for $n\in\{1,2,3,4\}$. A formal cocycle proof for arbitrary $n$ remains open (Open Problem~2).
 \item \textbf{(PROVEN)} For irrational conjugate pairs with $v_s = v_w$ ($n\ge 1$): rank is $8n|pq_s - qp_s|$ and half-width is $\mathrm{hw}_r(g(p/q)) + 2n$ (where $g\in\Gamma_0(2)$ maps $s\mapsto 0/1$).
 \end{enumerate}
-Verified across $530/530$ exact checks (\texttt{09\_verify\_all\_h3b\_proof.py}, \texttt{EXIT=0}).
+Verified across $530/530$ exact checks (\texttt{09\_verify\_all\_h3b\_proof.py}, \texttt{EXIT=0}); scripts in \texttt{proof\_attack\_final6/}\allowbreak\texttt{h3b\_halfwidth\_proof}.
 \end{theorem}
 
 \subsection{An $n$-by-$n$ Parity Theorem for Odd $(a,b)$}
@@ -182,11 +183,11 @@ pulled-back reference set
 \]
 is $r$-invariant; hence it is symmetric about a single centre $c(\rho,w)$,
 independent of $X$ and $n$.  Moreover, in the weighting $w$:
-\[
-  \mathrm{mid}_w\big(\rho^{-1}(\mathfrak{r}_X(0/1))\big)=c(\rho,w),\qquad
+\begin{gather*}
+  \mathrm{mid}_w\big(\rho^{-1}(\mathfrak{r}_X(0/1))\big)=c(\rho,w),\\
   \mathrm{mid}_w\big(\rho^{-1}(\mathfrak{b}_n)\big)=c(\rho,w)+m(\rho,w,n),\qquad
   \mathrm{mid}_w\big(\rho^{-1}(\mathfrak{d}_n)\big)=c(\rho,w)-m(\rho,w,n).
-\]
+\end{gather*}
 In particular the individual midpoints of $\mathfrak{b}_n$ and $\mathfrak{d}_n$
 need not coincide; their symmetric difference cancels in the conjugate pair.
 \end{lemma}
@@ -316,14 +317,16 @@ Honest record of hypotheses explicitly disproved during this investigation:
 Each cohort is reported separately (counts are \emph{not} summed across non-deduplicated sets):
 
 \begin{center}
-\begin{tabular}{@{}llrrl@{}}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.9cm}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{1.8cm}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{2.9cm}@{}}
 \toprule
 Cohort & Type & Pairs / Hits & Slices ($4/6/{<}4$) & Status \\
 \midrule
 $\le 14$c Conway (mirror-aligned) & algebraic/mixed & $541$ & $826 / 256 / 0$ & $Q$ fixed sign \\
 $14$c $\Delta g_3=0$ & Conway mutants & $471$ & $894 / 48 / 0$ & $Q$ fixed sign \\
 \texttt{case3b\_hunt} (re-verified) & incl.\ $D$--$H$, $D$--$V$ & $760$ & $1484 / 84 / 0$ & $Q$ fixed sign \\
-Zibrowius \texttt{kht++} ($T_{\mathrm{CKMC}}$, $T_{16n197566}\mid T_b$) & non-algebraic & $12$ & all $\in\{4,6\},\ 0$ & $Q$ fixed sign \\
+Zibrowius \texttt{kht++} ($T_{\mathrm{CKMC}}$, $T_{16n197566}$ $\mid$ $T_b$) & non-algebraic & $12$ & all $\in\{4,6\},\ 0$ & $Q$ fixed sign \\
 Cap-trivial (4 doubled knots) & $1$-$1$ doubled & $84$ & all $D=0$ & consistent \\
 Pure 3b ($V\times D$, parallel $H$ only) & general & $3{,}342$ & all $D=0$ & consistent \\
 Pure-$H$ non-rational probes & incl.\ $P(2,-3)$ & $488$ ($442$ pure-$H$) & $414 / 28 / 0$ & $Q$ fixed sign \\
@@ -344,13 +347,13 @@ New in this version, supporting Lemma~\ref{lem:A1} (Section~\ref{sec:lemmaA}): t
 \section{Open Problems and 3D $\to$ 4D Outlook}\label{sec:open}
 
 \begin{openproblem}[Exact gaps remaining before an unconditional proof of Conjecture~\ref{conj:main}]
+\end{openproblem}
 \begin{enumerate}
-\item \textbf{Midpoint alignment (corrected Lemma~\ref{lem:A1}).} The block-form Lemma~\ref{lem:A1} and its naturality input (F) are given in Section~\ref{sec:lemmaA} and verified computationally (\texttt{01}--\texttt{09}); the earlier individual-midpoint formulation and the old \texttt{missing\_lemma\_a/02} diagnostic are superseded.  Two items remain here: (a) a fully formal treatment of (F) for arbitrary words (the matching argument is the intended proof; it is verified for $300$ random words); (b) explicit bimodules $\mathcal{D}(\tau_k)$ for the other three half-twists.  The construction \texttt{10\_explicit\_generators.py} is exploratory: $k=0,2$ and the non-cyclic word $\tau_2\circ\tau_0$ match the predictions, while $k=1,3$ need the correct cyclic lift (the naive relabeling fails for one of $\mathfrak{b}_1,\mathfrak{d}_1$).  Item (b) is optional for the main argument, since the general $(M,\sigma)$ action and the matching property (F) are verified without it.
+\item \textbf{Midpoint alignment (corrected Lemma~\ref{lem:A1}).} The block-form Lemma~\ref{lem:A1} and its naturality input (F) are given in Section~\ref{sec:lemmaA} and verified computationally (\texttt{01}--\texttt{09}); the earlier individual-midpoint formulation and the old \texttt{missing\_lemma\_a/}\allowbreak\texttt{02} diagnostic are superseded.  Two items remain here: (a) a fully formal treatment of (F) for arbitrary words (the matching argument is the intended proof; it is verified for $300$ random words); (b) explicit bimodules $\mathcal{D}(\tau_k)$ for the other three half-twists.  The construction \texttt{10\_explicit\_}\allowbreak\texttt{generators.py} is exploratory: $k=0,2$ and the non-cyclic word $\tau_2\circ\tau_0$ match the predictions, while $k=1,3$ need the correct cyclic lift (the naive relabeling fails for one of $\mathfrak{b}_1,\mathfrak{d}_1$).  Item (b) is optional for the main argument, since the general $(M,\sigma)$ action and the matching property (F) are verified without it.
 \item \textbf{Closed-form $\mathrm{hw}_r(p/q)$ and arbitrary-$n$ cocycle:} Give an elementary formula for $\mathrm{hw}_r(p/q)$ without evaluating the Beatty walk, and a formal cocycle proof of $\HF(\mathfrak{r}(p/q), \mathfrak{i}_n(s;P)\oplus\mathfrak{i}_n(s;Q)) = 2n(u+u^{-1})\HF(\mathfrak{r}(p/q),\mathfrak{r}(s))$ for all $n\ge 1$ ($v_s\neq v_w$).
 \item \textbf{Excluding odd $(a,b)$ in real $\HFT(T)$:} Show whether real 4-ended tangles in $B^3$ can realize an even-index curve (e.g.\ $i_2$) cancelling $i_1$ inside $g_s=0$ to yield multiplicity~$2$ at $t=-1$. Candidate tools include 2-component Torres constraints, $\mathrm{CFK}^-$/$U$-action, $d$-invariants of $\Sigma_2$, and direct $\HFT$ computation via \texttt{kht++}/\texttt{PQM.m}.
 \item \textbf{Full $\HFL$ for 2-component closures:} Verify full link Floer homology (beyond $\Delta_L$) on real 2-component closures using a multi-component $\HFL$ solver.
 \end{enumerate}
-\end{openproblem}
 
 \subsection*{Outlook: From 3D ($\HFK$) to 4D ($\mathrm{CFK}^-$, $\tau$, $g_4$)}
 Conjecture~\ref{conj:main} concerns the 3-dimensional invariant $\HFK$. Because Conway mutation can alter both the Seifert genus $g_3$ (in \texttt{case3b\_hunt}, $|\Delta g_3| \in \{0,1,2,3\}$) and 4-dimensional concordance invariants such as $\tau(K)$ and the slice genus $g_4(K)$, a natural next stage is to investigate whether analogous parity/divisibility or cross-slope grading constraints extend from $\HFK$ to $\mathrm{CFK}^-$, $\tau$, and Rasmussen's $s$-invariant.
