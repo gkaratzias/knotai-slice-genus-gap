@@ -9,7 +9,9 @@ block cancels" splitting is false (2/16 classes); §5.5 gives the geometric
 dimensions `dim H_A(aw)=u_r(aw+1)`, `dim H_B(aw)=u_r(aw-1)`, `dim H(aw)=sum`
 (444/444 blocks over 30 probes × 2 pairs) and **retracts** the earlier
 direct-sum claim `H = H_A ⊕ H_B` (`A+B=H` only 312/444; overlap/codim
-(1,1)/(2,2)); the general-`p/q` proof remains open.
+(1,1)/(2,2)); §5.7 states (L) precisely via the resolution definition from
+`[PQMod]` and identifies the remaining term-by-term resolution matching; the
+general-`p/q` proof remains open.
 
 **Scope:** `w_H = (1,-1,-1,1)`, `v_s ≠ v_w`, `p/q ≠ s` with `v_{p/q} ≠ v_w`,
 `HF` in the same centered normalization as `proof_attack_final6/h3b_halfwidth_proof/09_verify_all_h3b_proof.py`.
@@ -374,6 +376,66 @@ mixing mechanism.  The general-`p/q` proof of the graded-dimension statement
 (444/444 finite evidence) and the identification of the overlap/cokernel remain
 open.
 
+### 5.7 Precise form of the local grading lemma (L) from the resolution definition
+
+The full source of the companion paper `[PQMod]` (`arXiv:1712.05050v3`) was
+extracted to a temporary directory for this check (not committed).  It contains
+the exact definitions needed for the "line-by-line" statement:
+
+- **Definition 5.1** (`def:ImmersedCurveInvariantspqMod`, `PeculiarModulesAsCurves.tex`):
+  the Alexander grading on a curve assigns to intersection points with the
+  four parametrizing arcs values such that `A(y) - A(x) + A(p^s_t) = 0` for a
+  curve segment labelled `p^s_t` from `x` to `y`; the Alexander grading on
+  `HF` is defined via **resolutions of intersection points**.
+- **`def:resolution`** (`Classification.tex`, §4.5, lines 1762 ff.): for an
+  intersection point `x` of two curves `C, C'` in pairing position, the
+  resolution `φ(x)` is the sum (mod 2) of paths from a dot on `C` to `x` and
+  from `x` to a dot on `C'` that turn left at `x` and follow the orientations;
+  each path is labelled `p^s_{s'}`.
+- **`def:gradingVIAresolution`** (`Classification.tex`, §4.5, lines 1811 ff.):
+  the (δ-, and similarly Alexander) grading of an intersection point is the
+  grading of its resolution.
+
+Hence for an intersection `x` of `C = r(p/q)` with `C'`:
+
+\[
+  A(x) \;=\; A(\varphi(x))
+  \;=\; \sum_{\text{components } \alpha}
+     \Bigl( A(\mathrm{dot}'_\alpha) - A(\mathrm{dot}_\alpha)
+            + A\bigl(p^{s_\alpha}_{t_\alpha}\bigr) \Bigr),
+\]
+where the sum runs over the (at most two) components of the resolution and
+`A(p^s_t)` is the sum of the weights `w_i` of the punctures enclosed by the
+path (the `alg_alex`·w term used in all computations).
+
+**Precise local lemma (L).**  Let `x` be an intersection of `r(p/q)` with
+`r(1/0)`, and let `x_+`, `x_-` be its two lifts to the two sheets of
+`i_1(1/0;P)` (equivalently the two intersections of `r(p/q)` with the
+`+ε` and `-ε` long legs).  Then
+
+\[
+  A(x_+) - A(x_-) \;=\; 2 .
+\]
+
+**What must be checked line by line.**  Insert the resolutions `φ(x_±)` into
+the formula above and compare term by term:
+1. the target dots on the two sheets carry the two `aw` values `∓1`
+   (`03_leg_halves.py`), contributing the constant `2`;
+2. the source dots on the probe and the path labels `p^s_t` must be matched
+   under the deck transformation `ι` (the two lifts lie on `L` and `ιL`, on
+   opposite sides of the grid line `x=0`); the path contributions around the
+   shared connectors are the weights of the punctures along the connector
+   labels (`q^3`, `p^1`, ...; cf. §5.3), which is where the earlier naive
+   "sum of puncture weights of the pair" failed;
+3. the at-most-two components of each resolution must be paired consistently.
+
+The aggregate consequence is verified (`07_half_split_broad.py`: graded
+dimensions `444/444`; `01`: single-curve identity `232/232`); the term-by-term
+resolution matching for general `p/q` is the remaining open step.  It is a
+finite combinatorial statement about the explicit curves, but it requires a
+uniform description of the resolution components (source/target dots and path
+labels) for arbitrary slope, which is not yet written.
+
 ## 6. Files
 
 - `01_single_curve_identity.py` — reproduces the table above (`EXIT = 0`,
@@ -396,6 +458,10 @@ open.
 - `07_half_split_broad.py` — same corrected check on 30 probes × 2 pairs
   (444 `aw`-blocks, `EXIT = 0`): graded dimensions 444/444; `A+B=H` in
   312/444; `(overlap,codim)` = `(0,0):312, (1,1):116, (2,2):16`.
+- `[PQMod]` source (`arXiv:1712.05050v3`) — extracted to a temporary directory
+  for §5.7 (`def:ImmersedCurveInvariantspqMod` = Definition 5.1;
+  `def:resolution`, `def:gradingVIAresolution` in `Classification.tex` §4.5);
+  not committed.
 - Related: `v9_deep_structure/proof_attack_final6/h3b_halfwidth_proof/09_verify_all_h3b_proof.py`
   (Test 4, pair identity), `REPORT.md` there (H3b-2 sketch);
   `proof_attack_final3/lemma3_c0_and_rk_4n/REPORT.md` (bigon-free proof and
