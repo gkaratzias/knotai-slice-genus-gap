@@ -2,9 +2,11 @@
 
 **Status:** refined single-curve identity verified (232/232); (B) formalised in
 §5.1; (A) reduced to `s = 1/0` and a local grading lemma in §5.2; §5.3 gives
-the exact p/q half-leg module data and §5.4 shows the chain-level "connector
-block cancels" splitting is false (2/16 classes); the formal proof of (A) for
-general `p/q` remains open.
+the exact p/q half-leg module data; §5.4 shows the chain-level "connector
+block cancels" splitting is false (2/16 classes); §5.5 gives the geometric
+2-fold-cover reformulation and rules out the module-isomorphism route
+(`HF(M_P,M_Q)=0 ≠ V_t^2 HF(R0,R0)`); the formal proof of (A) for general `p/q`
+remains open.
 
 **Scope:** `w_H = (1,-1,-1,1)`, `v_s ≠ v_w`, `p/q ≠ s` with `v_{p/q} ≠ v_w`,
 `HF` in the same centered normalization as `proof_attack_final6/h3b_halfwidth_proof/09_verify_all_h3b_proof.py`.
@@ -289,6 +291,43 @@ Raw stable gradings (before centering): `r(1/0)` classes at raw `aw ∈ {-2,0}`;
 `i_1(1/0;P)` classes at raw `aw ∈ {-3 (×1), -1 (×2), +1 (×1)}`, i.e. centered
 `{-2,0,0,2} = (u+u^{-1})u_r` (the centering shift is `+1`).
 
+### 5.5 Geometric reformulation of (L): `i_1(1/0;P)` as a 2-fold cover of `r(1/0)`
+
+In `S²∖4`, the two long legs `x = ±ε` of `i_1(1/0;P)` are exchanged by `ι`, so
+they project under `π` to the *same* rational circle `C_ε`; the annulus between
+`C_ε` and `r(1/0) = π({x=1/2})` contains no punctures, so `C_ε` is isotopic to
+`r(1/0)`.  Thus `i_1(1/0;P)` is a **2-fold cover of the rational curve `r(1/0)`**
+(the two sheets are the two long legs; the connectors are the switch arcs),
+and the two sheets carry `aw = -1` and `aw = +1` (`03_leg_halves.py`).
+
+Consequently (L) becomes the geometric statement:
+
+> each intersection `x` of `r(p/q)` with `r(1/0)` has two lifts to the two
+> sheets of `i_1(1/0;P)`; their Alexander gradings differ by `2` (so the
+> centered shifts are `±1`); the connectors are avoided and contribute no
+> geometric generators.
+
+Same-slope pairings (`05_same_slope_pairings.py`, `EXIT = 0`) show that this
+2-fold-cover structure is **not** an algebraic module isomorphism, ruling out
+the "module direct sum" route:
+
+| pairing | result |
+|---|---|
+| `HF(R0, R0)` | `{(0,0):1, (2,0):1}` |
+| `HF(R0, M_P)`, `HF(R0, M_Q)` | `0` |
+| `HF(M_P, M_P)`, `HF(M_Q, M_Q)` | `(1+d)(u^{-2}+2+u^2) = (1+d)V_t^2` |
+| `HF(M_P, M_Q)` | `0` |
+
+`M_P` has the same rational shadow as `R0 ⊗ V_t` and matches it in the
+self-pairing, but `HF(M_P,M_Q) = 0` whereas
+`HF(R0⊗V_t, R0⊗V_t) = V_t^2 HF(R0,R0) ≠ 0`.  So `P` and `Q` are two distinct
+lifts with the same rational shadow, orthogonal to each other; `M_P` is not
+isomorphic to `R0 ⊗ V_t` as an algebraic object.  The remaining line-by-line
+check is the local grading comparison between the two lifts (the two points
+have `x = ±ε` and lie on opposite sides of the vertical grid line `x = 0`, so
+the probe segment and the algebra element may differ; the total grading
+difference is nevertheless `2`).
+
 ## 6. Files
 
 - `01_single_curve_identity.py` — reproduces the table above (`EXIT = 0`,
@@ -299,6 +338,10 @@ Raw stable gradings (before centering): `r(1/0)` classes at raw `aw ∈ {-2,0}`;
 - `04_connector_block_test.py` — negative test of the chain-level
   "connector block cancels" splitting (`EXIT = 0`): leg-only cycles span
   2/16 stable classes.
+- `05_same_slope_pairings.py` — same-slope pairings at `s=1/0` (`EXIT = 0`):
+  `HF(R0,R0)={(0,0):1,(2,0):1}`, `HF(R0,M_P)=HF(R0,M_Q)=0`,
+  `HF(M_P,M_P)=HF(M_Q,M_Q)=(1+d)V_t^2`, `HF(M_P,M_Q)=0`; shows `M_P` is not
+  isomorphic to `R0⊗V_t`.
 - Related: `v9_deep_structure/proof_attack_final6/h3b_halfwidth_proof/09_verify_all_h3b_proof.py`
   (Test 4, pair identity), `REPORT.md` there (H3b-2 sketch);
   `proof_attack_final3/lemma3_c0_and_rk_4n/REPORT.md` (bigon-free proof and
