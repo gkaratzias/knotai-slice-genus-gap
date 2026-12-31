@@ -7,9 +7,9 @@ block cancels" splitting is false (2/16 classes); §5.5 gives the geometric
 2-fold-cover reformulation and rules out the module-isomorphism route
 (`HF(M_P,M_Q)=0 ≠ V_t^2 HF(R0,R0)`); §5.6 gives the graded half-space
 dimensions `dim H_A(aw)=u_r(aw+1)`, `dim H_B(aw)=u_r(aw-1)`, `dim H(aw)=sum`
-(444/444 blocks over 30 probes × 2 pairs) and **retracts** the earlier
-direct-sum claim `H = H_A ⊕ H_B` (`A+B=H` only 312/444; overlap/codim
-(1,1)/(2,2)); §5.7 states (L) precisely via the resolution definition from
+(1052/1052 blocks over 62 probes × 2 pairs, `08`) and **retracts** the earlier
+direct-sum claim `H = H_A ⊕ H_B` (`A+B=H` only 712/1052; overlap/codim
+(1,1)/(2,2)/(3,3)); §5.7 states (L) precisely via the resolution definition from
 `[PQMod]` and identifies the remaining term-by-term resolution matching; the
 general-`p/q` proof remains open.
 
@@ -106,9 +106,9 @@ Then (A) + (B) give the single-curve identity and the pair identity for all
    classes) — the remaining proof must use the geometric curve/Floer model or
    a non-obvious chain homotopy equivalence.  §5.6 gives the graded half-space
    dimensions `dim H_A(aw)=u_r(aw+1)`, `dim H_B(aw)=u_r(aw-1)`, `dim H(aw)=sum`
-   (444/444 blocks), but the direct-sum claim `H=H_A⊕H_B` is **retracted**
-   (overlap/codim (1,1)/(2,2) in 132/444 blocks); the general-`p/q` proof and
-   the structure of the overlap remain open.
+   (1052/1052 blocks over 62 probes), but the direct-sum claim `H=H_A⊕H_B` is
+   **retracted** (overlap/codim (1,1)/(2,2)/(3,3) in 340/1052 blocks); the
+   general-`p/q` proof and the structure of the overlap remain open.
 2. **Formal (B):** §5.1 gives the `n`-fold traversal proof modulo the standard
    `H_*(Mor) = HF =` graded-intersections identification and the locality of
    the Alexander grading; the periodic `aw` input is verified (42/42).  A
@@ -345,7 +345,8 @@ Let `M_P` be the type D module of `i_1(1/0;P)` (connectors 0,3; leg A 1,2 with
   `y ∈ {0,3,4,5}` = `{connectors 0,3} ∪ {leg B (aw=+1)}`.
 
 **Verified** (`06_half_complex_split.py`, 7 probes; `07_half_split_broad.py`,
-30 probes × 2 pairs = 444 `aw`-blocks, both `EXIT = 0`):
+30 probes × 2 pairs = 444 `aw`-blocks; `08_half_split_large.py`, 62 probes × 2
+pairs = 1052 `aw`-blocks; all `EXIT = 0`):
 
 \[
   \dim H_A(\mathrm{aw}) = u_r(\mathrm{aw} + 1),\qquad
@@ -355,17 +356,23 @@ Let `M_P` be the type D module of `i_1(1/0;P)` (connectors 0,3; leg A 1,2 with
   \dim H(\mathrm{aw}) = u_r(\mathrm{aw}+1) + u_r(\mathrm{aw}-1)
   = (u+u^{-1})\,u_r(\mathrm{aw}),
 \]
-in **444/444** tested blocks.  So the two shifted copies of `u_r` exist as
-graded subspaces of the right dimensions.
+in **444/444** tested blocks (`07`) and **1052/1052** tested blocks (`08`:
+`p ∈ {±1,±3,±5,±7,±9,±11}`, `q ∈ {1,...,6}`, `gcd(|p|,q)=1`, 62 probes, both
+pairs).  So the two shifted copies of `u_r` exist as graded subspaces of the
+right dimensions, with no exceptions in the tested range.
 
 **Correction.**  An earlier version of `06` (commit `2b36080`) claimed the
 stronger direct-sum statement `H = H_A ⊕ H_B` (with `A+B=H` in every block).
 That was an artifact of a coordinate-mapping bug: cycles were mapped to global
 generator indices instead of `ids` positions.  After the fix the direct sum
-fails: `A+B = H` only in **312/444** blocks; the distribution of
+fails: `A+B = H` only in **312/444** blocks (`07`; `08`: **712/1052**); the
+distribution of
 `(overlap, codim) = (dim(H_A∩H_B), dim H - dim(H_A+H_B))` is
-`(0,0): 312`, `(1,1): 116`, `(2,2): 16`.  Hence **`H = H_A ⊕ H_B` is
-retracted**: the two half-spaces overlap and their sum is not all of `H`.
+`(0,0): 312`, `(1,1): 116`, `(2,2): 16` (`07`), and
+`(0,0): 712`, `(1,1): 292`, `(2,2): 24`, `(3,3): 24` (`08`).  Hence
+**`H = H_A ⊕ H_B` is retracted**: the two half-spaces overlap and their sum is
+not all of `H` (note `overlap = codim` automatically because
+`dim H_A + dim H_B = dim H`).
 
 **Interpretation.**  The shifted copies `u^{-1}u_r` and `u^{+1}u_r` are present
 as *graded subspaces* of the homology, but they are not independent direct
@@ -373,8 +380,8 @@ summands; the shared connectors produce a nontrivial overlap/mixing.  This is
 consistent with the geometric picture (§5.5): the two sheets of the 2-fold
 cover carry the two shifts, while the connectors (switch arcs) are exactly the
 mixing mechanism.  The general-`p/q` proof of the graded-dimension statement
-(444/444 finite evidence) and the identification of the overlap/cokernel remain
-open.
+(1052/1052 finite evidence over 62 probes) and the identification of the
+overlap/cokernel remain open.
 
 ### 5.7 Precise form of the local grading lemma (L) from the resolution definition
 
@@ -515,7 +522,8 @@ matching is by the half (A/B) and the graded shift, not term by term in the
 same `x`; the general proof has to explain this.
 
 The aggregate consequence is verified (`07_half_split_broad.py`: graded
-dimensions `444/444`; `01`: single-curve identity `232/232`); the term-by-term
+dimensions `444/444`; `08_half_split_large.py`: `1052/1052`; `01`:
+single-curve identity `232/232`); the term-by-term
 resolution matching for general `p/q` is the remaining open step.  It is a
 finite combinatorial statement about the explicit curves, but it requires a
 uniform description of the resolution components (source/target dots and path
@@ -543,6 +551,10 @@ labels) for arbitrary slope, which is not yet written.
 - `07_half_split_broad.py` — same corrected check on 30 probes × 2 pairs
   (444 `aw`-blocks, `EXIT = 0`): graded dimensions 444/444; `A+B=H` in
   312/444; `(overlap,codim)` = `(0,0):312, (1,1):116, (2,2):16`.
+- `08_half_split_large.py` — large-sample check: 62 probes × 2 pairs
+  (`p ∈ {±1,±3,±5,±7,±9,±11}`, `q ∈ {1,...,6}`, `gcd=1`; 1052 `aw`-blocks,
+  `EXIT = 0`): graded dimensions 1052/1052, no exceptions; `A+B=H` in
+  712/1052; `(overlap,codim)` = `(0,0):712, (1,1):292, (2,2):24, (3,3):24`.
 - `[PQMod]` source (`arXiv:1712.05050v3`) — extracted to a temporary directory
   for §5.7 (`def:ImmersedCurveInvariantspqMod` = Definition 5.1;
   `def:resolution`, `def:gradingVIAresolution` in `Classification.tex` §4.5);
