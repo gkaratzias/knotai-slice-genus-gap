@@ -41,6 +41,13 @@ Compiled with **Tectonic 0.17.0** (temp install, not part of the repo):
 - Overleaf upload/compile is still recommended for the final visual pass
   (the local renderer was used only for text/margin checks; images were not
   visually inspected by the agent).
+- Latest recompile (after the visual review): the author address is
+  `KnotAI Visuals` only (no "Katerini"), and Table 1 is now a 4-column table
+  (`\label{tab:tau-m}`).  The old `∓m` column was removed; the homological
+  `w_D` midpoints are stated precisely in the paragraph following the
+  verification paragraph (at probe `r(1/0)`: `(+1,-1)`/`(+3,-3)` for `m=1`,
+  `(0,0)` for `m=2`, `(+2,-2)`/`(+4,-4)` for `m=3` for `n=1,2`), and the
+  module-level `(-1/2,+1/2)` is flagged as a different normalization.
 
 ## Status
 

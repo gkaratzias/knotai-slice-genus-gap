@@ -283,23 +283,30 @@ for the proof.
 \begin{table}[h]
 \centering
 \small
-\begin{tabular}{@{}lcccc@{}}
+\begin{tabular}{@{}lccc@{}}
 \toprule
-$m$ (generator $\tau^m$) & slope & $\tau^m(\mathfrak{b}_n)$ & $\tau^m(\mathfrak{d}_n)$
-  & $\mathrm{mid}_{w_D}(b)/\mathrm{mid}_{w_D}(d)$ \\
+$m$ (generator $\tau^m$) & slope & $\tau^m(\mathfrak{b}_n)$ & $\tau^m(\mathfrak{d}_n)$ \\
 \midrule
-1 & $-1/1$ & $\mathfrak{i}_n(-1/1;\{2,4\})$ & $\mathfrak{i}_n(-1/1;\{1,3\})$
-  & $\mp\tfrac12$ \\
-2 & $-2/1$ & $\mathfrak{i}_n(-2/1;\{2,3\})$ & $\mathfrak{i}_n(-2/1;\{1,4\})$
-  & $\mp m$ \\
-3 & $-3/1$ & $\mathfrak{i}_n(-3/1;\{2,4\})$ & $\mathfrak{i}_n(-3/1;\{1,3\})$
-  & $\mp m$ \\
+1 & $-1/1$ & $\mathfrak{i}_n(-1/1;\{2,4\})$ & $\mathfrak{i}_n(-1/1;\{1,3\})$ \\
+2 & $-2/1$ & $\mathfrak{i}_n(-2/1;\{2,3\})$ & $\mathfrak{i}_n(-2/1;\{1,4\})$ \\
+3 & $-3/1$ & $\mathfrak{i}_n(-3/1;\{2,4\})$ & $\mathfrak{i}_n(-3/1;\{1,3\})$ \\
 \bottomrule
 \end{tabular}
-\caption{$\tau^m$ on the reference curves ($n=1,2$).  The pair is symmetric
-about a probe-independent centre ($0$ for $w_V,w_D$; $1$ then $0$ for $w_H$);
-individual $w_D$ shifts cancel in the pair.}
+\caption{$\tau^m$ on the reference curves ($n=1,2$).  The conjugate pair is
+symmetric about a probe-independent centre ($0$ for $w_V,w_D$; $1$ for $w_H$ at
+$m=1$ and $0$ for $m=2,3$).}
+\label{tab:tau-m}
 \end{table}
+
+At the probe $r(1/0)$, the homology-level $w_D$ midpoints
+$(\mathrm{mid}(b),\mathrm{mid}(d))$ are $(+1,-1)$ for $n=1$ and $(+3,-3)$ for
+$n=2$ at $m=1$; $(0,0)$ at $m=2$; and $(+2,-2)$ for $n=1$ and $(+4,-4)$ for
+$n=2$ at $m=3$.  They are probe-dependent and cancel in the pair, whose centre
+stays $0$ throughout (compare \texttt{08\_words\_hf\_symmetry.py}).  The
+module-level (generator) values for $\tau(\mathfrak{b}_1),\tau(\mathfrak{d}_1)$
+are $(-\tfrac12,+\tfrac12)$ (Section~\ref{sec:lemmaA}, Remark~\ref{rem:A1-old}),
+a different normalization from the homology-level figures in
+Table~\ref{tab:tau-m}.
 
 \section{Refuted Intermediate Claims}\label{sec:refuted}
 
