@@ -1,0 +1,898 @@
+{
+  "elapsed_s": 120.37,
+  "stats": {
+    "iso_same": 79,
+    "D_eq_0": 129,
+    "link": 155,
+    "HIT": 18,
+    "too_big": 60
+  },
+  "total_hits": 18,
+  "anomalies": 0,
+  "mult_hist": {
+    "4": 18
+  },
+  "slice_mult_hist": {
+    "4": 54,
+    "6": 18
+  },
+  "q_fixed_hist": {
+    "(True, True)": 18
+  },
+  "pair_type_hist": {
+    "HxV": 6,
+    "VxH": 6,
+    "HxD": 6
+  },
+  "anomaly_records": [],
+  "hits": [
+    {
+      "status": "HIT",
+      "label": "rot90(T_b) | P(2,-3)",
+      "pair_type": "HxV",
+      "kind": "R_y",
+      "simp_c": [
+        23,
+        23
+      ],
+      "hfk_s": 0.17,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-4": 4,
+        "-3": 4,
+        "-2": 4,
+        "-1": 6
+      },
+      "Q": [
+        2,
+        4,
+        8,
+        8,
+        8,
+        4,
+        2
+      ],
+      "D": [
+        -2,
+        -8,
+        -14,
+        -12,
+        2,
+        20,
+        28,
+        20,
+        2,
+        -12,
+        -14,
+        -8,
+        -2
+      ]
+    },
+    {
+      "status": "HIT",
+      "label": "rot90(T_b) | P(2,-3)",
+      "pair_type": "HxV",
+      "kind": "R_z",
+      "simp_c": [
+        23,
+        23
+      ],
+      "hfk_s": 0.15,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-4": 4,
+        "-3": 4,
+        "-2": 4,
+        "-1": 6
+      },
+      "Q": [
+        2,
+        4,
+        8,
+        8,
+        8,
+        4,
+        2
+      ],
+      "D": [
+        -2,
+        -8,
+        -14,
+        -12,
+        2,
+        20,
+        28,
+        20,
+        2,
+        -12,
+        -14,
+        -8,
+        -2
+      ]
+    },
+    {
+      "status": "HIT",
+      "label": "rot90(T_b)*v(1) | P(2,-3)",
+      "pair_type": "HxV",
+      "kind": "R_y",
+      "simp_c": [
+        24,
+        24
+      ],
+      "hfk_s": 0.22,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-6": 4,
+        "-5": 4,
+        "-4": 4,
+        "-3": 6
+      },
+      "Q": [
+        2,
+        2,
+        4,
+        6,
+        8,
+        6,
+        4,
+        2,
+        2
+      ],
+      "D": [
+        -2,
+        -6,
+        -6,
+        -4,
+        -6,
+        -2,
+        14,
+        24,
+        14,
+        -2,
+        -6,
+        -4,
+        -6,
+        -6,
+        -2
+      ]
+    },
+    {
+      "status": "HIT",
+      "label": "rot90(T_b)*v(1) | P(2,-3)",
+      "pair_type": "HxV",
+      "kind": "R_z",
+      "simp_c": [
+        24,
+        24
+      ],
+      "hfk_s": 0.24,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-6": 4,
+        "-5": 4,
+        "-4": 4,
+        "-3": 6
+      },
+      "Q": [
+        2,
+        2,
+        4,
+        6,
+        8,
+        6,
+        4,
+        2,
+        2
+      ],
+      "D": [
+        -2,
+        -6,
+        -6,
+        -4,
+        -6,
+        -2,
+        14,
+        24,
+        14,
+        -2,
+        -6,
+        -4,
+        -6,
+        -6,
+        -2
+      ]
+    },
+    {
+      "status": "HIT",
+      "label": "rot90(T_b)*v(-1) | P(2,-3)",
+      "pair_type": "HxV",
+      "kind": "R_y",
+      "simp_c": [
+        24,
+        24
+      ],
+      "hfk_s": 0.16,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-6": 4,
+        "-5": 4,
+        "-4": 4,
+        "-3": 6
+      },
+      "Q": [
+        2,
+        2,
+        4,
+        6,
+        8,
+        6,
+        4,
+        2,
+        2
+      ],
+      "D": [
+        -2,
+        -6,
+        -6,
+        -4,
+        -6,
+        -2,
+        14,
+        24,
+        14,
+        -2,
+        -6,
+        -4,
+        -6,
+        -6,
+        -2
+      ]
+    },
+    {
+      "status": "HIT",
+      "label": "rot90(T_b)*v(-1) | P(2,-3)",
+      "pair_type": "HxV",
+      "kind": "R_z",
+      "simp_c": [
+        24,
+        24
+      ],
+      "hfk_s": 0.18,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-6": 4,
+        "-5": 4,
+        "-4": 4,
+        "-3": 6
+      },
+      "Q": [
+        2,
+        2,
+        4,
+        6,
+        8,
+        6,
+        4,
+        2,
+        2
+      ],
+      "D": [
+        -2,
+        -6,
+        -6,
+        -4,
+        -6,
+        -2,
+        14,
+        24,
+        14,
+        -2,
+        -6,
+        -4,
+        -6,
+        -6,
+        -2
+      ]
+    },
+    {
+      "status": "HIT",
+      "label": "T_b | rot90(P(2,-3))",
+      "pair_type": "VxH",
+      "kind": "R_x",
+      "simp_c": [
+        23,
+        23
+      ],
+      "hfk_s": 0.2,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-4": 4,
+        "-3": 4,
+        "-2": 4,
+        "-1": 6
+      },
+      "Q": [
+        2,
+        4,
+        8,
+        8,
+        8,
+        4,
+        2
+      ],
+      "D": [
+        -2,
+        -8,
+        -14,
+        -12,
+        2,
+        20,
+        28,
+        20,
+        2,
+        -12,
+        -14,
+        -8,
+        -2
+      ]
+    },
+    {
+      "status": "HIT",
+      "label": "T_b | rot90(P(2,-3))",
+      "pair_type": "VxH",
+      "kind": "R_z",
+      "simp_c": [
+        23,
+        23
+      ],
+      "hfk_s": 0.19,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-4": 4,
+        "-3": 4,
+        "-2": 4,
+        "-1": 6
+      },
+      "Q": [
+        2,
+        4,
+        8,
+        8,
+        8,
+        4,
+        2
+      ],
+      "D": [
+        -2,
+        -8,
+        -14,
+        -12,
+        2,
+        20,
+        28,
+        20,
+        2,
+        -12,
+        -14,
+        -8,
+        -2
+      ]
+    },
+    {
+      "status": "HIT",
+      "label": "T_b+h(1) | rot90(P(2,-3))",
+      "pair_type": "VxH",
+      "kind": "R_x",
+      "simp_c": [
+        24,
+        24
+      ],
+      "hfk_s": 0.21,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-6": 4,
+        "-5": 4,
+        "-4": 4,
+        "-3": 6
+      },
+      "Q": [
+        2,
+        2,
+        4,
+        6,
+        8,
+        6,
+        4,
+        2,
+        2
+      ],
+      "D": [
+        2,
+        6,
+        6,
+        4,
+        6,
+        2,
+        -14,
+        -24,
+        -14,
+        2,
+        6,
+        4,
+        6,
+        6,
+        2
+      ]
+    },
+    {
+      "status": "HIT",
+      "label": "T_b+h(1) | rot90(P(2,-3))",
+      "pair_type": "VxH",
+      "kind": "R_z",
+      "simp_c": [
+        24,
+        24
+      ],
+      "hfk_s": 0.26,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-6": 4,
+        "-5": 4,
+        "-4": 4,
+        "-3": 6
+      },
+      "Q": [
+        2,
+        2,
+        4,
+        6,
+        8,
+        6,
+        4,
+        2,
+        2
+      ],
+      "D": [
+        2,
+        6,
+        6,
+        4,
+        6,
+        2,
+        -14,
+        -24,
+        -14,
+        2,
+        6,
+        4,
+        6,
+        6,
+        2
+      ]
+    },
+    {
+      "status": "HIT",
+      "label": "T_b+h(-1) | rot90(P(2,-3))",
+      "pair_type": "VxH",
+      "kind": "R_x",
+      "simp_c": [
+        24,
+        24
+      ],
+      "hfk_s": 0.23,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-6": 4,
+        "-5": 4,
+        "-4": 4,
+        "-3": 6
+      },
+      "Q": [
+        2,
+        2,
+        4,
+        6,
+        8,
+        6,
+        4,
+        2,
+        2
+      ],
+      "D": [
+        2,
+        6,
+        6,
+        4,
+        6,
+        2,
+        -14,
+        -24,
+        -14,
+        2,
+        6,
+        4,
+        6,
+        6,
+        2
+      ]
+    },
+    {
+      "status": "HIT",
+      "label": "T_b+h(-1) | rot90(P(2,-3))",
+      "pair_type": "VxH",
+      "kind": "R_z",
+      "simp_c": [
+        24,
+        24
+      ],
+      "hfk_s": 0.31,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-6": 4,
+        "-5": 4,
+        "-4": 4,
+        "-3": 6
+      },
+      "Q": [
+        2,
+        2,
+        4,
+        6,
+        8,
+        6,
+        4,
+        2,
+        2
+      ],
+      "D": [
+        2,
+        6,
+        6,
+        4,
+        6,
+        2,
+        -14,
+        -24,
+        -14,
+        2,
+        6,
+        4,
+        6,
+        6,
+        2
+      ]
+    },
+    {
+      "status": "HIT",
+      "label": "rot90(T_b) | P(2,-3)*v(1)",
+      "pair_type": "HxD",
+      "kind": "R_x",
+      "simp_c": [
+        24,
+        24
+      ],
+      "hfk_s": 0.23,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-6": 4,
+        "-5": 4,
+        "-4": 4,
+        "-3": 6
+      },
+      "Q": [
+        2,
+        2,
+        4,
+        6,
+        8,
+        6,
+        4,
+        2,
+        2
+      ],
+      "D": [
+        -2,
+        -6,
+        -6,
+        -4,
+        -6,
+        -2,
+        14,
+        24,
+        14,
+        -2,
+        -6,
+        -4,
+        -6,
+        -6,
+        -2
+      ]
+    },
+    {
+      "status": "HIT",
+      "label": "rot90(T_b) | P(2,-3)*v(1)",
+      "pair_type": "HxD",
+      "kind": "R_y",
+      "simp_c": [
+        24,
+        24
+      ],
+      "hfk_s": 0.34,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-6": 4,
+        "-5": 4,
+        "-4": 4,
+        "-3": 6
+      },
+      "Q": [
+        2,
+        2,
+        4,
+        6,
+        8,
+        6,
+        4,
+        2,
+        2
+      ],
+      "D": [
+        -2,
+        -6,
+        -6,
+        -4,
+        -6,
+        -2,
+        14,
+        24,
+        14,
+        -2,
+        -6,
+        -4,
+        -6,
+        -6,
+        -2
+      ]
+    },
+    {
+      "status": "HIT",
+      "label": "rot90(T_b)*v(1) | P(2,-3)*v(1)",
+      "pair_type": "HxD",
+      "kind": "R_x",
+      "simp_c": [
+        25,
+        25
+      ],
+      "hfk_s": 0.21,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-4": 4,
+        "-3": 4,
+        "-2": 4,
+        "-1": 6
+      },
+      "Q": [
+        2,
+        4,
+        8,
+        8,
+        8,
+        4,
+        2
+      ],
+      "D": [
+        -2,
+        -8,
+        -14,
+        -12,
+        2,
+        20,
+        28,
+        20,
+        2,
+        -12,
+        -14,
+        -8,
+        -2
+      ]
+    },
+    {
+      "status": "HIT",
+      "label": "rot90(T_b)*v(1) | P(2,-3)*v(1)",
+      "pair_type": "HxD",
+      "kind": "R_y",
+      "simp_c": [
+        25,
+        25
+      ],
+      "hfk_s": 0.2,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-4": 4,
+        "-3": 4,
+        "-2": 4,
+        "-1": 6
+      },
+      "Q": [
+        2,
+        4,
+        8,
+        8,
+        8,
+        4,
+        2
+      ],
+      "D": [
+        -2,
+        -8,
+        -14,
+        -12,
+        2,
+        20,
+        28,
+        20,
+        2,
+        -12,
+        -14,
+        -8,
+        -2
+      ]
+    },
+    {
+      "status": "HIT",
+      "label": "rot90(T_b)*v(-1) | P(2,-3)*v(1)",
+      "pair_type": "HxD",
+      "kind": "R_x",
+      "simp_c": [
+        23,
+        23
+      ],
+      "hfk_s": 0.19,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-4": 4,
+        "-3": 4,
+        "-2": 4,
+        "-1": 6
+      },
+      "Q": [
+        2,
+        4,
+        8,
+        8,
+        8,
+        4,
+        2
+      ],
+      "D": [
+        -2,
+        -8,
+        -14,
+        -12,
+        2,
+        20,
+        28,
+        20,
+        2,
+        -12,
+        -14,
+        -8,
+        -2
+      ]
+    },
+    {
+      "status": "HIT",
+      "label": "rot90(T_b)*v(-1) | P(2,-3)*v(1)",
+      "pair_type": "HxD",
+      "kind": "R_y",
+      "simp_c": [
+        23,
+        23
+      ],
+      "hfk_s": 0.2,
+      "mult_t_plus_1": 4,
+      "mult_t_minus_1": 2,
+      "delta_bad": 0,
+      "Q_fixed": true,
+      "all_slices_fixed": true,
+      "slice_mults": {
+        "-4": 4,
+        "-3": 4,
+        "-2": 4,
+        "-1": 6
+      },
+      "Q": [
+        2,
+        4,
+        8,
+        8,
+        8,
+        4,
+        2
+      ],
+      "D": [
+        -2,
+        -8,
+        -14,
+        -12,
+        2,
+        20,
+        28,
+        20,
+        2,
+        -12,
+        -14,
+        -8,
+        -2
+      ]
+    }
+  ]
+}
