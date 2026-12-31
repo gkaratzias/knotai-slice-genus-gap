@@ -123,7 +123,61 @@ the quotient.  A genuine homology-level midpoint test needs either the full
 $A_4$ module of $\tau(\text{curve})$ (inverse of $F_{34}$ on curves) or a
 pairing carried out over $A_{34}$.
 
-## 5. Status summary
+## 5. Inverse `F_34` → `A_4` (steps 1–3 done for the `τ` generator)
+
+New scripts:
+- `04_f34_inverse_invariants.py` — computes `H_*(Mor_{A_34}(M,N))` exactly.
+  `A_34` is **finite-dimensional** (16 algebra elements: identity plus `p`-runs
+  avoiding `p_3`, `q`-runs avoiding `q_4`), so the Mor complex is finite.
+  Since `F_34` is the identity on curves, this Mor homology is an invariant of
+  the two curves.
+- `05_inverse_f34_identification.py` — identifies the `D(τ)` output modules
+  against `F_34` of standard curves `i_n(-1/1; pair)`.
+- `06_hf_level_block_symmetry.py` — HF-level check with the reconstructed full
+  `A_4` modules.
+
+### 5.1 Identification
+
+`τ` maps slope `0/1` to `-1/1` (matrix `[[1,0],[-1,1]]` on `(q,p)^T`, matching
+`H↔D`, `V` fixed).  Comparing the `A_34` Mor-homology invariants of the `D(τ)`
+outputs with `F_34(i_n(-1/1; pair))`:
+
+| output | match | rank agreement | u-shift (cand − out) |
+|---|---|---|---|
+| `τ(b_n)`, `n=1,2` | `i_n(-1/1; pair=0)` = `{2,4}` | exact, all tests | `-1` (`w_H`), `0` (`w_V`), `-(2n-1)` (`w_D`) |
+| `τ(d_n)`, `n=1,2` | `i_n(-1/1; pair=1)` = `{1,3}` | exact, all tests | `-1` (`w_H`), `0` (`w_V`), `+(2n-1)` (`w_D`) |
+
+Under `w_H`/`w_V` both pairs match in shape (conjugate curves); `w_D`
+**separates** them (`τ(b_n)` matches pair `0`, `τ(d_n)` matches pair `1`),
+in agreement with the geometric pair map `{2,3} ↦ {2,4}` (half-twist swaps
+punctures `3↔4`).  The modules agree up to a global grading shift, so the
+curves coincide.
+
+**Inverse `F_34` on these curves:**
+$$\tau(\mathfrak{b}_n) = \mathfrak{i}_n(-1/1;\{2,4\}),\qquad
+  \tau(\mathfrak{d}_n) = \mathfrak{i}_n(-1/1;\{1,3\}),$$
+with full `A_4` modules `build_in_pq(-1, 1, n, 0)` and `build_in_pq(-1, 1, n, 1)`.
+This reconstructs the full `A_4` module of `τ(b_n)`, `τ(d_n)` from the `A_34`
+output.
+
+### 5.2 Homology-level check (`06`)
+
+`HF(r(p/q)_can, i_n(-1/1; pair=0) ⊕ i_n(-1/1; pair=1))` (canonical `r`: `aw`
+midpoint 0), for `n=1,2`, all three weightings and admissible probes:
+
+- the **pair** is symmetric about a single centre (`sym=True` for every probe);
+- `w_V`: `mid(b)=mid(d)=0`, pair centre `0`;
+- `w_H`: `mid(b)=mid(d)=1`, pair centre `1` — in the std lift; the global lift
+  shift `-1` from §5.1 sends the pair centre to `0` in the `D(τ)` lift;
+- `w_D`: `mid(b)=+m`, `mid(d)=-m` (`m = 1,2` for `n=1`, `m = 3,4` for `n=2`,
+  probe-dependent), pair centre **`0`**: individual shifts cancel in the pair.
+
+This confirms the block-symmetry resolution at the homology level: the
+individual `b/d` supports are shifted by `±m`, the conjugate pair is centred,
+and the pair centre matches the reference rational curve after the global
+lift normalization.
+
+## 6. Status summary
 
 | Item | Status |
 |---|---|
@@ -132,5 +186,9 @@ pairing carried out over $A_{34}$.
 | Full cancellation + $d^2=0$ | done |
 | $n=1,2,3$, reference-block symmetry about $0$ | done |
 | Individual $b_n,d_n$ midpoints equal | **false in general** (w_D: $\mp 1/2$); replaced by block statement |
-| Homology-level midpoint | blocked: $F_{34}$ output not pairable over $A_4$; need inverse $F_{34}$ |
+| Inverse $F_{34}$ for $\tau(b_n),\tau(d_n)$ | **done**: $\tau(b_n)=i_n(-1/1;\{2,4\})$, $\tau(d_n)=i_n(-1/1;\{1,3\})$; full $A_4$ modules `build_in_pq(-1,1,n,0/1)` |
+| Homology-level check for $\tau$ | **done** (`06`): conjugate pair symmetric; $w_D$ individual shifts $\pm m$ cancel; $w_H$ centre shift matches the global lift |
+| $n=2$ homology-level | **done** |
+| Second generator / words $\ge 2$ | **next**: apply $D(\tau)$ to the full $A_4$ module `build_in_pq(-1,1,n,0/1)`; no longer blocked |
+| General functoriality $\rho^{-1}(r(\gamma))=r(\rho^{-1}(\gamma))$ | open: write out (incl. mirror word $r\rho r^{-1}$) |
 | General half-twist words | structural argument; functoriality $r\circ\rho=\rho\circ r$ on the reference set to be written; explicit 2-generator computation needs full $A_4$ lift |
