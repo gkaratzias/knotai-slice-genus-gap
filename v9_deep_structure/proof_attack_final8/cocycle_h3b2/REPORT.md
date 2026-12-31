@@ -485,6 +485,35 @@ the formula above and compare term by term:
    "sum of puncture weights of the pair" failed;
 3. the at-most-two components of each resolution must be paired consistently.
 
+**Worked example `pq = 1/1` (resolution-level matching).**  The stable
+resolutions of `(r(1/1), r(1/0))` and `(r(1/1), M_P)` are (raw `aw`; the
+`s`-support is the set of probe generators `x` used):
+
+| resolution | raw `aw` | support (x's) |
+|---|---|---|
+| `ρ_A` (for `r(1/0)`) | `-2` | `x ∈ {1,2,3}` |
+| `ρ_B` (for `r(1/0)`) | `0` | `x ∈ {0,1,3}` |
+| `σ_1` (A-half) | `-3` | `x ∈ {1,2,3}` |
+| `σ_2` (A-half) | `-1` | `x ∈ {0,3}` |
+| `σ_3` (B-half) | `-1` | `x ∈ {0,1,2,3}` |
+| `σ_4` (B-half) | `+1` | `x ∈ {0,1,3}` |
+
+Here `H_A = span{σ_1, σ_2}` (classes with representatives supported on
+`{connectors 0,3} ∪ {leg A}`), `H_B = span{σ_3, σ_4}` (representatives on
+`{connectors 0,3} ∪ {leg B}`), and `u_r = span{ρ_A, ρ_B}`.  The shift
+assignment is:
+
+- lifts of `ρ_A` (`raw -2`): `σ_1` (`raw -3`, shift `-1`, A-sheet) and
+  `σ_3` (`raw -1`, shift `+1`, B-sheet) — `A(σ_3) - A(σ_1) = 2`;
+- lifts of `ρ_B` (`raw 0`): `σ_2` (`raw -1`, shift `-1`, A-sheet) and
+  `σ_4` (`raw +1`, shift `+1`, B-sheet) — `A(σ_4) - A(σ_2) = 2`.
+
+This is the first explicit instance of the term-by-term statement
+`A(x_+) - A(x_-) = 2`.  Note that `h_σ` supports need not contain the
+`ρ`-support (`σ_2` uses `x ∈ {0,3}` while `ρ_B` uses `{0,1,3}`), so the
+matching is by the half (A/B) and the graded shift, not term by term in the
+same `x`; the general proof has to explain this.
+
 The aggregate consequence is verified (`07_half_split_broad.py`: graded
 dimensions `444/444`; `01`: single-curve identity `232/232`); the term-by-term
 resolution matching for general `p/q` is the remaining open step.  It is a
