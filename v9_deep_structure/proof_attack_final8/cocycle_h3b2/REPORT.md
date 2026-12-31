@@ -391,6 +391,44 @@ versions):
 | `def:gradingVIAresolution` | `sections/Classification.tex:1811` | `\begin{definition}\label{def:gradingVIAresolution}` |
 | `def:intro:curves` (`[Zib23]`) | `sections/Intro.tex:74` | `\begin{definition}\label{def:intro:curves}` |
 
+**Reproduce independently** (no e-print files are committed to the repo):
+
+```bash
+# [PQMod] arXiv:1712.05050v3
+curl -L -o 1712.05050v3.tar.gz https://arxiv.org/e-print/1712.05050v3
+# sha256: C6673F3FEF0A6EF6C4C3779488FD93F6D3D3ABFE2D014D3932D81692C6678CC5
+tar -xzf 1712.05050v3.tar.gz
+grep -n 'label{def:ImmersedCurveInvariantspqMod}' sections/PeculiarModulesAsCurves.tex   # -> 5
+grep -n 'label{def:resolution}' sections/Classification.tex                              # -> 1762
+grep -n 'label{def:gradingVIAresolution}' sections/Classification.tex                    # -> 1811
+
+# [Zib23] arXiv:1909.04267v2
+curl -L -o 1909.04267v2.tar.gz https://arxiv.org/e-print/1909.04267v2
+# sha256: B1EB0EE673AECA33E8297D6844B8AC76200EEAB827793B944A91302981186EBA
+tar -xzf 1909.04267v2.tar.gz
+grep -n 'label{def:intro:curves}' sections/Intro.tex                                     # -> 74
+```
+
+Quoted anchors (from the extractions):
+- `PeculiarModulesAsCurves.tex` (line 5 and line 8): Definition
+  `def:ImmersedCurveInvariantspqMod`; line 8 contains "the **Alexander grading
+  of a curve** is an Alexander grading $A$ of intersection points of the curve
+  with the four arcs ... such that if $x$ and $y$ are joined by a curve segment
+  corresponding to an algebra element $p^s_t\in\Ad$ from $x$ to $y$,
+  $A(y)-A(x)+A(p^s_t)=0$. The Alexander grading on the Lagrangian intersection
+  Floer homology of two bigraded curves is defined ... via the Alexander
+  grading of resolutions of intersection points, see Definitions
+  `def:resolution` and `def:gradingVIAresolution`."
+- `Classification.tex` lines 1762–1768: Definition `def:resolution`; condition
+  (1) "the restriction of $\gamma$ to $[0,\frac{1}{2}]$ is a path on $C$ from a
+  dot $\bullet(s,i)$ to $x$ ..."; condition (2) "the restriction of $\gamma$
+  to $[\frac{1}{2},1]$ is a path on $C'$ from $x$ to a dot $\bullet(s',i')$ ...";
+  condition (3) "$\gamma$ turns left at the intersection point $x$".
+- `Classification.tex` lines 1811–1813: Definition `def:gradingVIAresolution`;
+  "We endow $\LagrangianFC(C,C')$ with a **$\delta$-grading** by defining the
+  $\delta$-grading of any intersection point to be the $\delta$-grading of its
+  resolution."
+
 The definitions are:
 
 - **Definition 5.1** (`def:ImmersedCurveInvariantspqMod`): the Alexander grading
