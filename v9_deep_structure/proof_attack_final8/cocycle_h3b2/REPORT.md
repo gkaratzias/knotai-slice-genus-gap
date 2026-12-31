@@ -378,23 +378,41 @@ open.
 
 ### 5.7 Precise form of the local grading lemma (L) from the resolution definition
 
-The full source of the companion paper `[PQMod]` (`arXiv:1712.05050v3`) was
-extracted to a temporary directory for this check (not committed).  It contains
-the exact definitions needed for the "line-by-line" statement:
+The full source of the companion paper `[PQMod]` (`arXiv:1712.05050v3`) and of
+`[Zib23]` (`arXiv:1909.04267v2`) were extracted to a temporary directory for
+this check (not committed).  **Source references verified** against the
+e-print extractions (labels are authoritative; line numbers are from these
+versions):
 
-- **Definition 5.1** (`def:ImmersedCurveInvariantspqMod`, `PeculiarModulesAsCurves.tex`):
-  the Alexander grading on a curve assigns to intersection points with the
-  four parametrizing arcs values such that `A(y) - A(x) + A(p^s_t) = 0` for a
-  curve segment labelled `p^s_t` from `x` to `y`; the Alexander grading on
-  `HF` is defined via **resolutions of intersection points**.
-- **`def:resolution`** (`Classification.tex`, §4.5, lines 1762 ff.): for an
-  intersection point `x` of two curves `C, C'` in pairing position, the
-  resolution `φ(x)` is the sum (mod 2) of paths from a dot on `C` to `x` and
-  from `x` to a dot on `C'` that turn left at `x` and follow the orientations;
-  each path is labelled `p^s_{s'}`.
-- **`def:gradingVIAresolution`** (`Classification.tex`, §4.5, lines 1811 ff.):
-  the (δ-, and similarly Alexander) grading of an intersection point is the
-  grading of its resolution.
+| reference | e-print file:line | exact line |
+|---|---|---|
+| Definition 5.1 (`def:ImmersedCurveInvariantspqMod`) | `sections/PeculiarModulesAsCurves.tex:5` | `\begin{definition}\label{def:ImmersedCurveInvariantspqMod}` |
+| `def:resolution` | `sections/Classification.tex:1762` | `\begin{definition}\label{def:resolution}` |
+| `def:gradingVIAresolution` | `sections/Classification.tex:1811` | `\begin{definition}\label{def:gradingVIAresolution}` |
+| `def:intro:curves` (`[Zib23]`) | `sections/Intro.tex:74` | `\begin{definition}\label{def:intro:curves}` |
+
+The definitions are:
+
+- **Definition 5.1** (`def:ImmersedCurveInvariantspqMod`): the Alexander grading
+  on a curve assigns to intersection points with the four parametrizing arcs
+  values such that `A(y) - A(x) + A(p^s_t) = 0` for a curve segment labelled
+  `p^s_t` from `x` to `y`; the Alexander grading on `HF` is defined via
+  **resolutions of intersection points**.
+- **`def:resolution`** (`Classification.tex` §4.5): for an intersection point
+  `x` of two curves `C, C'` in pairing position, the resolution `φ(x)` is the
+  sum (mod 2) of paths from a dot on `C` to `x` and from `x` to a dot on `C'`
+  that turn left at `x` and follow the orientations; each path is labelled
+  `p^s_{s'}`.
+- **`def:gradingVIAresolution`** (`Classification.tex` §4.5): the (δ-, and
+  similarly Alexander) grading of an intersection point is the grading of its
+  resolution.
+- **`def:intro:curves`** (`[Zib23]`, Introduction): a rational curve
+  `Rat(s)` lifts to a straight line of slope `s` avoiding the lattice points;
+  an irrational curve `Irr_n(s; i_1, i_2)` lifts to a small push-off of the
+  line through the two punctures which intersects the line only in the marked
+  intervals (every `2n`-th one), each exactly once.  For `n=1` this is the
+  stadium of §5.5: the two long legs are the two sides of the push-off, and
+  the connectors are the crossings of the marked intervals.
 
 Hence for an intersection `x` of `C = r(p/q)` with `C'`:
 
