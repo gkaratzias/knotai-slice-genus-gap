@@ -1,8 +1,10 @@
 # H3b-2 arbitrary-`n` cocycle: single-curve refinement
 
 **Status:** refined single-curve identity verified (232/232); (B) formalised in
-§5.1; (A) reduced to `s = 1/0` and a local grading lemma in §5.2; the formal
-proof of (A) for general `p/q` is still open.
+§5.1; (A) reduced to `s = 1/0` and a local grading lemma in §5.2; §5.3 gives
+the exact p/q half-leg module data and §5.4 shows the chain-level "connector
+block cancels" splitting is false (2/16 classes); the formal proof of (A) for
+general `p/q` remains open.
 
 **Scope:** `w_H = (1,-1,-1,1)`, `v_s ≠ v_w`, `p/q ≠ s` with `v_{p/q} ≠ v_w`,
 `HF` in the same centered normalization as `proof_attack_final6/h3b_halfwidth_proof/09_verify_all_h3b_proof.py`.
@@ -91,7 +93,11 @@ Then (A) + (B) give the single-curve identity and the pair identity for all
    `r(1/0)` carries `aw = 0`; the line-by-line cocycle check must show that
    the two long-leg intersection sets are graded copies of the `r(1/0)` set
    shifted by `±1`.  (The naive puncture-weight count does *not* give this:
-   for `w_H` the pairs at slope `1/0` have weight sums `0`.)
+   for `w_H` the pairs at slope `1/0` have weight sums `0`.)  §5.3 identifies
+   the p/q half-leg structure; §5.4 shows the naive chain-level "connector
+   block cancels" splitting is **false** (leg-only cycles span only 2/16 stable
+   classes) — the remaining proof must use the geometric curve/Floer model or
+   a non-obvious chain homotopy equivalence.
 2. **Formal (B):** §5.1 gives the `n`-fold traversal proof modulo the standard
    `H_*(Mor) = HF =` graded-intersections identification and the locality of
    the Alexander grading; the periodic `aw` input is verified (42/42).  A
@@ -246,11 +252,42 @@ So, in both cases (with the p/q halves exchanged for `Q`):
 This is exactly the local input the proof of (L) needs: the `±1` shifts are the
 `aw` values of the p/q half-legs, not the weights of the punctures enclosed
 between the legs (those weights sum to `0` for the pairs `{1,2}` and `{3,4}`
-under `w_H`).  **Next step:** show that for every `r(p/q)` the Mor complex of
-`(r(p/q), i_1(1/0;P))` splits in homology into the p-half contribution
-(`u^{-1}·u_r`) and the q-half contribution (`u^{+1}·u_r`), the connector terms
-forming an acyclic/connecting piece; this is the remaining line-by-line check
-of (L).
+under `w_H`).
+
+### 5.4 Test of the proposed "connector block cancels" splitting: negative at the chain level
+
+`04_connector_block_test.py` (`EXIT = 0`) tests the natural chain-level route:
+does `Mor(r(p/q), i_1(1/0;P))` split in homology into the p-half (`u^{-1}u_r`)
+and q-half (`u^{+1}u_r`) with every class represented by a cycle supported only
+on the leg generators `y ∈ {1,2,4,5}`?
+
+**Answer: no.**  For `pq = 1/1, 1/2, 3/1` the stable classes are:
+
+| `pq` | stable `(d2, aw)` | hom dim | leg-only cycles span |
+|---|---|---|---|
+| `1/1` | `(1,-3)`, `(1,-1)`×2, `(1,1)` | 1, 2, 1 | 0/1, 0/2, 0/1 |
+| `1/2` | `(1,-5)`, `(1,-3)`×3, `(1,-1)`×3, `(1,1)` | 1, 3, 3, 1 | 0/1, 1/3, 1/3, 0/1 |
+| `3/1` | `(1,-3)`, `(1,-1)`×2, `(1,1)` | 1, 2, 1 | 0/1, 0/2, 0/1 |
+
+Total: leg-only cycles represent **2 of 16** stable classes.  Every stable
+class in the listed representatives involves a connector generator `y = 0`
+or `3`; e.g. for `pq = 1/1`:
+`(x=1,y=0,2q2) + (x=2,y=1,3e0) + (x=3,y=2,0p1)`.
+
+**Interpretation.**  The connector generators are essential for the algebraic
+cycles of the Mor complex; there is no chain-level direct-sum splitting along
+legs/connectors.  So the `(u^{-1}+u^{+1})u_r` decomposition is a statement
+about the **geometric Floer homology** (the intersections of `r(p/q)` with the
+two long legs; the connectors are avoided by a generic representative of
+`r(p/q)` and contribute no geometric generators), not about a naive
+leg/connector split of the algebraic Mor complex.  The remaining proof of (L)
+should therefore be carried out in the curve model (graded intersections on the
+two long legs, local resolutions), or via a chain homotopy equivalence that is
+*not* the leg/connector projection.
+
+Raw stable gradings (before centering): `r(1/0)` classes at raw `aw ∈ {-2,0}`;
+`i_1(1/0;P)` classes at raw `aw ∈ {-3 (×1), -1 (×2), +1 (×1)}`, i.e. centered
+`{-2,0,0,2} = (u+u^{-1})u_r` (the centering shift is `+1`).
 
 ## 6. Files
 
@@ -259,6 +296,9 @@ of (L).
 - `02_long_legs_and_period.py` — long-leg `aw` periodicity L1 (42/42),
   `s=1/0` `aw` table L2, generator counts L3 (`EXIT = 0`).
 - `03_leg_halves.py` — p/q half-leg module structure at `s=1/0` (`EXIT = 0`).
+- `04_connector_block_test.py` — negative test of the chain-level
+  "connector block cancels" splitting (`EXIT = 0`): leg-only cycles span
+  2/16 stable classes.
 - Related: `v9_deep_structure/proof_attack_final6/h3b_halfwidth_proof/09_verify_all_h3b_proof.py`
   (Test 4, pair identity), `REPORT.md` there (H3b-2 sketch);
   `proof_attack_final3/lemma3_c0_and_rk_4n/REPORT.md` (bigon-free proof and
