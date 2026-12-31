@@ -1,7 +1,9 @@
 # `paper_b` — Paper B (in preparation)
 
 Draft integration of the corrected **Lemma A.1** (block midpoint alignment and
-functoriality) into the companion paper to Paper A and the frozen v4.1 preprint.
+functoriality) and of the **cocycle refinements** (single-curve identity,
+half-space graded dimensions at `s=1/0`) into the companion paper to Paper A
+and the frozen v4.1 preprint.
 
 **Not a published version.** The published records are:
 
@@ -12,23 +14,34 @@ Neither is modified here.
 
 ## Files
 
+- `paper_b.tex` — the manuscript (single self-contained file); `paper_b.pdf` —
+  local build; `paper_b_overleaf.zip` — `paper_b.tex` + `OVERLEAF_README.md`.
 - `INTEGRATION_PLAN.md` — what changes relative to v4.1 (abstract, Prop. 3.5,
   Thm 3.6, refuted formulation, open problems, suggested structure).
 - `lemma_a1_section.tex` — draft LaTeX section (Lemma A.1 in corrected block
   form, proof, replacement Proposition, verification summary and table) to be
   merged into the Paper B manuscript.
+- `OVERLEAF_README.md` — upload/compile/visual-check notes for the Overleaf
+  package.
+- `REVIEW_CHECKLIST.md` — reviewer checklist (claims, evidence map, open items).
 
 ## Evidence
 
-`v9_deep_structure/proof_attack_final7/lemma_a1/` — scripts `01`–`09` verified
-(`EXIT=0`), `10` exploratory; details in `REPORT.md` there.
+- `v9_deep_structure/proof_attack_final7/lemma_a1/` — scripts `01`–`09` verified
+  (`EXIT=0`), `10` exploratory; details in `REPORT.md` there.
+- `v9_deep_structure/proof_attack_final8/cocycle_h3b2/` — cocycle scripts
+  `01`–`09` verified (`EXIT=0`); details in `REPORT.md` there.
 
 ## Compilation (local check)
 
 Compiled with **Tectonic 0.17.0** (temp install, not part of the repo):
 
-- `paper_b.pdf` — **8 pages**, 0 unresolved references (`??` count 0), **0
-  out-of-margin spans** (left/right text limits); §3.5 is on pp. 4–5.
+- `paper_b.pdf` — **9 pages**, 0 unresolved references (`??` count 0), **0
+  out-of-margin spans** (left/right text limits); §3.3 (cocycle) is on p. 4 and
+  §3.6 (Lemma A.1) is on pp. 5–6.
+- Cocycle integration: the half-space display `eq:halfspace` was split into a
+  `gather` environment to remove an overfull box; the 9-page build has 0
+  overfull boxes.
 - Fixes applied after the first compile: split the Lemma A.1 display
   (`gather*`), converted the computational-evidence table to `p{}` columns and
   tuned the column widths (`array`), shortened the `thm:h3b` heading (moved the
@@ -54,11 +67,17 @@ Compiled with **Tectonic 0.17.0** (temp install, not part of the repo):
 - Corrected Lemma A.1 (block form), the matching-naturality input (F) for
   `r∘ρ = ρ∘r` on the reference set, the `A_34` identification of
   `τ(b_n), τ(d_n)`, the HF-level pair symmetry for `τ^m` (`m=1,2,3`) and the
-  random-word `(M,σ)` check are in place.  Lemma A.1 / Prop. 3.5 are labelled
+  random-word `(M,σ)` check are in place.  Lemma 3.5 / Prop. 3.7 are labelled
   **PROVEN from (F), VERIFIED** (not unconditional).
+- Cocycle integrated as §3.3: single-curve refinement (verified `232/232`),
+  `n`-fold traversal (verified `42/42`), reduction to `s=1/0`, and the graded
+  half-space dimensions (verified `1052/1052` over `62` probes × both pairs),
+  plus resolution-level checks for `pq=1/1, 1/2`.  The paper claims only the
+  verified graded-dimension identities; the uniform resolution matching (L)
+  for arbitrary `p/q` is stated as open (Open Problem 2).
 - `paper_b.tex` replaces the external `\ref{rmk:RelativeGradings}` with
   `\cite[Remark \texttt{rmk:RelativeGradings}]{Zib20}`; all `\ref`s resolve.
 - Still open for an unconditional proof of the main conjecture: arbitrary-`n`
-  cocycle, odd-`(a,b)` exclusion in real `HFT(T)`, full 2-component `HFL`,
-  explicit `D(τ_k)` for the other three half-twists (optional technical check),
-  and the 4D extension.
+  cocycle (uniform resolution matching (L)), odd-`(a,b)` exclusion in real
+  `HFT(T)`, full 2-component `HFL`, explicit `D(τ_k)` for the other three
+  half-twists (optional technical check), and the 4D extension.

@@ -100,3 +100,14 @@ midpoints of `b_n,d_n`.  The Case-2 cancellation is unchanged.  Therefore:
   `02` script.
 - §6: updated open problems (as above); remove the old Lemma A.1 note.
 - Appendix: script index for the new evidence (`proof_attack_final7/lemma_a1/`).
+
+## 6. Update: cocycle integration (§3.3)
+
+The cocycle refinements from `v9_deep_structure/proof_attack_final8/cocycle_h3b2/`
+are now integrated into `paper_b.tex` as Section 3.3:
+- refined single-curve identity (2): `HF(r(p/q),i_n(s;P)) = HF(r(p/q),i_n(s;Q)) = n(u+u^{-1})HF(r(p/q),r(s))`, verified `232/232`;
+- reductions (B) (n-fold traversal, verified `42/42`) and (A) (reduction to `s=1/0`, two-fold cover picture);
+- half-space graded dimensions (3): `dim H_A(aw)=u_r(aw+1)`, `dim H_B(aw)=u_r(aw-1)`, verified `1052/1052` over `62` probes × both pairs;
+- resolution-level form (4): `A(x_+)-A(x_-)=2`, checked for `pq=1/1` and `pq=1/2`;
+- the leg-only obstruction `04` (2 of 16 classes) is recorded as a negative result.
+Only the verified graded-dimension identities are claimed; the uniform resolution matching (L) for arbitrary `p/q` remains open (Open Problem 2).

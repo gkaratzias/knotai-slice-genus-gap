@@ -44,7 +44,7 @@ D(t) = \sum_{\delta} D_\delta(t) \in \ZZ[t^{\pm 1}], \qquad D_\delta(t) = P_\del
 \]
 While $\delta$-graded knot Floer homology is known to be mutation invariant (Zibrowius, \emph{J.\ Eur.\ Math.\ Soc.}\ 25 (2023), 2949--3006), the bigraded difference $D(t)$ is frequently nonzero. Across all verified mutant cohorts tested here---including non-algebraic tangles such as Zibrowius's $T_{\mathrm{CKMC}}$, $T_{16n197566} \mid T_b$, and high-rank pairings up to closure rank $453$---we observe that $(t+1)^4 \mid D_\delta(t)$ on every mirror-aligned $\delta$-slice whenever $D \neq 0$, with zero counterexamples found. Moreover, for single mutations, the quotient $Q(t) = D(t)/((t-1)^2(t+1)^4)$ has fixed sign in all tested examples (whereas fixed sign fails for composite two-mutation knots).
 
-This preprint strictly separates \textbf{proved theorems}, \textbf{primary-source literature audits}, \textbf{refuted intermediate claims}, \textbf{reproducible computational evidence}, and \textbf{open gaps}. In particular, we prove: (i)~unconditional single-$d_2$ vanishing $H_{d_2 \neq 2}(\Mor(\mathfrak{r}(p/q), b_1)) = 0$ for all coprime $(p,q)$ with $p$ odd, $q \ge 0$, closing the $\chi_n(u)$ homology cone and exact Beatty/Euler closed forms; (ii)~the $\Gamma_0(2)$-equivariant rank and half-width law for rational curves $\mathfrak{r}_X(s)$ and for $v_s=v_w$ irrational pairs (while the arbitrary-$n$ identity for $v_s\neq v_w$ is verified computationally at $110/110$ and left open for general $n$); (iii)~an $n$-by-$n$ parity theorem showing that only even-index irrational curves $i_n$ can theoretically yield multiplicity~$2$ at $t=-1$; (iv)~an orthogonal-basis theorem for the three balanced weightings $\{w_H, w_V, w_D\}$ yielding a unique two-variable shift for any 4-ended tangle without closed components; (v)~a corrected midpoint-alignment lemma (Lemma~\ref{lem:A1}, block form): given the naturality input \textup{(F)} (a half-twist word maps the reference matching to the matching at the image slope; proved below by the matching argument and verified for $300$ random words), the pulled-back reference set is conjugation-invariant, so every component of a slope block shares a single centre $c(\rho,w)$ independent of $X$ and $n$ --- individual $\mathfrak{b}_n,\mathfrak{d}_n$ midpoints need not agree and their shifts cancel in the conjugate pair (the earlier formulation demanding equal individual midpoints is refuted); and (vi)~a slope-independence reduction showing that the gluing shift $c_0(p/q)$ is independent of $p/q$ under relative additivity, closed-link conjugation symmetry, and the resulting per-slope univariate symmetry. The full conjecture remains \textbf{open}, with the exact remaining gaps listed explicitly in Section~\ref{sec:open}. The finite computations supporting Lemma~\ref{lem:A1} ($A_{34}$ Mor invariants, HF-level pair symmetry for $\tau^m$, $m=1,2,3$, and $300$ random half-twist words) are reported separately as independent verification. Not all formal arguments have been independently checked by a human expert.
+This preprint strictly separates \textbf{proved theorems}, \textbf{primary-source literature audits}, \textbf{refuted intermediate claims}, \textbf{reproducible computational evidence}, and \textbf{open gaps}. In particular, we prove: (i)~unconditional single-$d_2$ vanishing $H_{d_2 \neq 2}(\Mor(\mathfrak{r}(p/q), b_1)) = 0$ for all coprime $(p,q)$ with $p$ odd, $q \ge 0$, closing the $\chi_n(u)$ homology cone and exact Beatty/Euler closed forms; (ii)~the $\Gamma_0(2)$-equivariant rank and half-width law for rational curves $\mathfrak{r}_X(s)$ and for $v_s=v_w$ irrational pairs, together with a refined single-curve cocycle for $v_s\neq v_w$: $\HF(\mathfrak{r}(p/q),\mathfrak{i}_n(s;P))=\HF(\mathfrak{r}(p/q),\mathfrak{i}_n(s;Q))=n(u+u^{-1})\HF(\mathfrak{r}(p/q),\mathfrak{r}(s))$ (verified $232/232$), the $n$-fold traversal lemma, and the graded half-space dimensions at $s=1/0$ (verified $1052/1052$ over $62$ probes), while the uniform resolution matching for arbitrary $p/q$ remains open; (iii)~an $n$-by-$n$ parity theorem showing that only even-index irrational curves $i_n$ can theoretically yield multiplicity~$2$ at $t=-1$; (iv)~an orthogonal-basis theorem for the three balanced weightings $\{w_H, w_V, w_D\}$ yielding a unique two-variable shift for any 4-ended tangle without closed components; (v)~a corrected midpoint-alignment lemma (Lemma~\ref{lem:A1}, block form): given the naturality input \textup{(F)} (a half-twist word maps the reference matching to the matching at the image slope; proved below by the matching argument and verified for $300$ random words), the pulled-back reference set is conjugation-invariant, so every component of a slope block shares a single centre $c(\rho,w)$ independent of $X$ and $n$ --- individual $\mathfrak{b}_n,\mathfrak{d}_n$ midpoints need not agree and their shifts cancel in the conjugate pair (the earlier formulation demanding equal individual midpoints is refuted); and (vi)~a slope-independence reduction showing that the gluing shift $c_0(p/q)$ is independent of $p/q$ under relative additivity, closed-link conjugation symmetry, and the resulting per-slope univariate symmetry. The full conjecture remains \textbf{open}, with the exact remaining gaps listed explicitly in Section~\ref{sec:open}. The finite computations supporting Lemma~\ref{lem:A1} ($A_{34}$ Mor invariants, HF-level pair symmetry for $\tau^m$, $m=1,2,3$, and $300$ random half-twist words) and the cocycle refinements of Section~\ref{sec:cocycle} (single-curve identity, half-space graded dimensions, and resolution-level checks for $pq=1/1,1/2$) are reported separately as independent verification. Not all formal arguments have been independently checked by a human expert.
 \end{abstract}
 
 \maketitle
@@ -114,11 +114,106 @@ For any coprime $p/q \neq s$ with $v_{p/q} \neq v_w$:
 \begin{enumerate}
 \item \textbf{(PROVEN)} For any rational curve $\mathfrak{r}_X(s)$ ($v_s \neq v_w$, any $X \in \mathrm{GL}_m(\FF_2)$, $m \ge 1$):
 $\HF(\mathfrak{r}(p/q), \mathfrak{r}_X(s)) \cong \FF_2^m \otimes \HF(\mathfrak{r}(p/q), \mathfrak{r}(s))$ (independent of Jordan/cyclic structure of $X$), with rank $2m|pq_s - qp_s|$ and half-width $\mathrm{hw}_r(g(p/q))$, where $g \in \Gamma_0(2)$ maps $s \mapsto 1/0$.
-\item \textbf{(VERIFIED, not yet proven for all $n$)} For irrational conjugate pairs $\mathfrak{i}_n(s;P) \oplus \mathfrak{i}_n(s;Q)$ with $v_s \neq v_w$ ($n\ge 1$): rank is $8n|pq_s - qp_s|$ (proven via double branched cover), and the identity $\HF(\mathfrak{r}(p/q), \mathfrak{i}_n(s;P)\oplus\mathfrak{i}_n(s;Q)) = 2n(u+u^{-1})\HF(\mathfrak{r}(p/q),\mathfrak{r}(s))$ (implying half-width $\mathrm{hw}_r(g(p/q)) + 1$, independent of $n$) is \emph{verified computationally} at $110/110$ for $n\in\{1,2,3,4\}$. A formal cocycle proof for arbitrary $n$ remains open (Open Problem~2).
+\item \textbf{(VERIFIED, not yet proven for all $n$)} For irrational conjugate pairs $\mathfrak{i}_n(s;P) \oplus \mathfrak{i}_n(s;Q)$ with $v_s \neq v_w$ ($n\ge 1$): rank is $8n|pq_s - qp_s|$ (proven via double branched cover), and the identity $\HF(\mathfrak{r}(p/q), \mathfrak{i}_n(s;P)\oplus\mathfrak{i}_n(s;Q)) = 2n(u+u^{-1})\HF(\mathfrak{r}(p/q),\mathfrak{r}(s))$ (implying half-width $\mathrm{hw}_r(g(p/q)) + 1$, independent of $n$) is \emph{verified computationally} at $110/110$ for $n\in\{1,2,3,4\}$. The single-curve refinement \eqref{eq:single-curve} is verified at $232/232$ and the half-space graded dimensions at $s=1/0$ at $1052/1052$ (Section~\ref{sec:cocycle}); the reductions (A),(B) are in place, while a formal cocycle proof for arbitrary $n$ remains open (Open Problem~2).
 \item \textbf{(PROVEN)} For irrational conjugate pairs with $v_s = v_w$ ($n\ge 1$): rank is $8n|pq_s - qp_s|$ and half-width is $\mathrm{hw}_r(g(p/q)) + 2n$ (where $g\in\Gamma_0(2)$ maps $s\mapsto 0/1$).
 \end{enumerate}
-Verified across $530/530$ exact checks (\texttt{09\_verify\_all\_h3b\_proof.py}, \texttt{EXIT=0}); scripts in \texttt{proof\_attack\_final6/}\allowbreak\texttt{h3b\_halfwidth\_proof}.
+Verified across $530/530$ exact checks (\texttt{09\_verify\_all\_h3b\_proof.py}, \texttt{EXIT=0}); scripts in \texttt{proof\_attack\_final6/}\allowbreak\texttt{h3b\_halfwidth\_proof}. The cocycle refinements are verified separately: $232/232$ (single-curve), $42/42$ (long-leg periodicity), $1052/1052$ (half-space gradings); scripts in \texttt{proof\_attack\_final8/}\allowbreak\texttt{cocycle\_h3b2}.
 \end{theorem}
+
+\subsection{Cocycle for the irrational pair: single-curve refinement and half-space graded dimensions}\label{sec:cocycle}
+
+Work over $\FF_2$ in the weighting $w_H=(1,-1,-1,1)$; let
+$\mathfrak{i}_n(s;P),\mathfrak{i}_n(s;Q)$ be the two irrational curves of slope
+$s$ through the two pairs of punctures and $\mathfrak{r}(s)$ the rational curve.
+The target of Theorem~\ref{thm:h3b}(2) is
+\begin{equation}\label{eq:cocycle}
+\HF\big(\mathfrak{r}(p/q),\,\mathfrak{i}_n(s;P)\oplus\mathfrak{i}_n(s;Q)\big)
+  = 2n(u+u^{-1})\,\HF\big(\mathfrak{r}(p/q),\mathfrak{r}(s)\big),
+  \qquad v_s\neq v_w,\ v_{p/q}\neq v_w .
+\end{equation}
+
+\paragraph{Single-curve refinement (VERIFIED, $232/232$).}
+Both puncture pairs give the same single-curve identity:
+\begin{equation}\label{eq:single-curve}
+\HF\big(\mathfrak{r}(p/q),\mathfrak{i}_n(s;P)\big)
+ = \HF\big(\mathfrak{r}(p/q),\mathfrak{i}_n(s;Q)\big)
+ = n(u+u^{-1})\,\HF\big(\mathfrak{r}(p/q),\mathfrak{r}(s)\big).
+\end{equation}
+The earlier sketch in which $P$ contributes only $u^{+1}$ and $Q$ only
+$u^{-1}$ is superseded: both curves contribute both shifts.  The check covers
+$7$ slopes, $9$ probes (equal slopes excluded) and $n\in\{1,2,3,4\}$
+($232/232$); \eqref{eq:cocycle} follows by adding the two identities in
+\eqref{eq:single-curve}.
+
+\paragraph{Structure of the proof for $v_s\neq v_w$.}
+Two reductions are formal.
+\begin{enumerate}
+\item[\textbf{(B)}] \emph{$n$-fold traversal.}  The lift of
+$\mathfrak{i}_n(s;P)$ to $T^2=\mathbb{R}^2/(2\mathbb{Z})^2$ is the same curve
+as that of $\mathfrak{i}_1(s;P)$, traversed $n$ times; its long-leg
+$A_w$-multiset is $n$ times that of $\mathfrak{i}_1(s;P)$ (verified
+$42/42$).  At the level of graded intersections this gives
+$\HF(\mathfrak{r}(p/q),\mathfrak{i}_n(s;P))
+ =n\,\HF(\mathfrak{r}(p/q),\mathfrak{i}_1(s;P))$.
+\item[\textbf{(A)}] \emph{Reduction to $s=1/0$.}  By
+$\Gamma_0(2)$-equivariance it suffices to treat $s=1/0$.  In the double cover
+$\pi:T^2\to S^2$ branched at the four punctures, the curve
+$\mathfrak{i}_1(1/0;P)$ lifts to a stadium $\widetilde\gamma$ with two long
+legs $x=\pm\varepsilon$ and two connectors.  The legs are exchanged by the
+elliptic involution $\iota(x,y)=(-x,-y)$ and hence project to the same
+rational circle, isotopic to $\mathfrak{r}(1/0)=x=1/2$ in $S^2\setminus 4$.
+Thus $\mathfrak{i}_1(1/0;P)$ is a two-fold cover of $\mathfrak{r}(1/0)$, its
+two sheets carrying $A_w=\mp 1$ (\texttt{03\_leg\_halves.py}).  For
+$v_s\neq v_w$ the probe meets each sheet in $2|q|$ points and there are no
+bigons (\texttt{lemma3\_c0\_and\_rk\_4n}), so the differential vanishes in the
+geometric model.
+\end{enumerate}
+
+The Mor complex itself does not split along legs and connectors: cycles
+supported on the leg generators alone span only $2$ of the $16$ stable classes
+for $pq=1/1,1/2,3/1$ (\texttt{04\_connector\_block\_test.py}).  The connector
+generators are essential to the algebraic cycles; the geometric cover picture
+above is the right model.
+
+\paragraph{Half-space graded dimensions (VERIFIED, $1052/1052$).}
+Let $M_P$ be the type $D$ module of $\mathfrak{i}_1(1/0;P)$: generators
+$0,3$ are the connectors ($A_w=0$), $1,2$ are leg $A$ ($A_w=-1$) and $4,5$
+are leg $B$ ($A_w=+1$).  Put
+$u_r=\HF(\mathfrak{r}(p/q),\mathfrak{r}(1/0))$.  Let
+$H_A\subset H_*(\Mor(\mathfrak{r}(p/q),M_P))$ be the subspace spanned by
+classes having a cycle representative supported on the $A$-half
+$\{0,1,2,3\}$, and $H_B$ the subspace spanned by classes with a
+representative supported on the $B$-half $\{0,3,4,5\}$.  Then, in every raw
+$A_w$-degree,
+\begin{gather}\label{eq:halfspace}
+\dim H_A(\mathrm{aw}) = u_r(\mathrm{aw}+1),\qquad
+\dim H_B(\mathrm{aw}) = u_r(\mathrm{aw}-1),\\
+\dim H_*\big(\Mor(\mathfrak{r}(p/q),M_P)\big)(\mathrm{aw})
+ = u_r(\mathrm{aw}+1)+u_r(\mathrm{aw}-1).\notag
+\end{gather}
+Thus the two shifts of \eqref{eq:single-curve} are realised as graded
+subspaces: $H_A$ has the graded shape of the $u^{-1}$-shift and $H_B$ that of
+the $u^{+1}$-shift.  The identities are verified in all $1052$ $A_w$-blocks
+over $62$ probes ($p\in\{\pm1,\pm3,\pm5,\pm7,\pm9,\pm11\}$,
+$q\in\{1,\dots,6\}$, $\gcd(|p|,q)=1$) and both pairs $P,Q$
+(\texttt{08\_half\_split\_large.py}); the smaller runs \texttt{06} and
+\texttt{07} agree.
+
+\paragraph{Resolution-level form.}
+By \cite[Definition~5.1 and \S4.5]{Zib20}, the Alexander grading of an
+intersection point is the grading of its resolution: paths from dots on the
+two curves to the intersection and away from it, turning left at the
+intersection, labelled $p^s_t$, with $A(p^s_t)$ the weighted count of
+punctures passed.  For an intersection
+$x\in\mathfrak{r}(p/q)\cap\mathfrak{r}(1/0)$ with lifts $x_\pm$ to the two
+sheets of $\mathfrak{i}_1(1/0;P)$, the local statement behind
+\eqref{eq:single-curve} is
+\begin{equation}\label{eq:local-L}
+A(x_+)-A(x_-)=2 .
+\end{equation}
+We checked \eqref{eq:local-L} at the resolution level for $pq=1/1$ and
+$pq=1/2$; the uniform matching of the resolution components for arbitrary
+$p/q$ is the remaining open step (Open Problem~2).
 
 \subsection{An $n$-by-$n$ Parity Theorem for Odd $(a,b)$}
 \begin{theorem}[PROVEN; \texttt{proof\_attack\_final6/exclude\_odd\_ab}]\label{thm:parity}
@@ -260,7 +355,7 @@ Assume (H1)~relative gluing additivity~\cite[Theorem~5.9]{Zib20} with an arbitra
 \end{theorem}
 
 \begin{remark}[Updated H3 hypothesis]
-The original write-up of Theorem~\ref{thm:c0} assumed an asymptotic half-width $\alpha_s |\sin(\theta-\theta_s)|\sqrt{p^2+q^2}$, which is refuted by Theorem~\ref{thm:h3b} (e.g.\ $r(p/(p\pm 1))$ vs.\ $r(1/0)$ has constant $\mathrm{hw}=2$). The H3 hypothesis must therefore be stated in terms of the true $\Gamma_0(2)$-equivariant half-width $\mathrm{hw}_r(g_s(p/q))$.  The per-slope symmetry input of (H3) is now supplied by Proposition~\ref{prop:lemma-a} (given the matching naturality (F)); the rank and half-width asymptotics and the arbitrary-$n$ cocycle remain to be completed.
+The original write-up of Theorem~\ref{thm:c0} assumed an asymptotic half-width $\alpha_s |\sin(\theta-\theta_s)|\sqrt{p^2+q^2}$, which is refuted by Theorem~\ref{thm:h3b} (e.g.\ $r(p/(p\pm 1))$ vs.\ $r(1/0)$ has constant $\mathrm{hw}=2$). The H3 hypothesis must therefore be stated in terms of the true $\Gamma_0(2)$-equivariant half-width $\mathrm{hw}_r(g_s(p/q))$.  The per-slope symmetry input of (H3) is now supplied by Proposition~\ref{prop:lemma-a} (given the matching naturality (F)); the rank and half-width asymptotics remain to be completed.  For the arbitrary-$n$ cocycle, the reductions (A),(B) and the half-space graded dimensions at $s=1/0$ are verified (Section~\ref{sec:cocycle}), with the uniform resolution matching for general $p/q$ still open.
 \end{remark}
 
 \subsubsection*{Computational verification}
@@ -349,7 +444,7 @@ The three \texttt{generic\_tangles} searches are not deduplicated against each o
 
 Additional exact verifications: $102/102$ real 1-component knot closures symmetric with $\mathrm{fm}=0$ (SnapPy); $52/52$ real 2-component link closures with antisymmetric 1-variable Seifert $\Delta_L(t)$ ($\mathrm{sign}=-1$) and Torres-symmetric 2-variable Fox-calculus $\Delta_L(t_1,t_2)$ (\texttt{three\_weightings\_and\_2comp}). Note that $\Delta_L$ checks Euler characteristics only, not full $\HFL$.
 
-New in this version, supporting Lemma~\ref{lem:A1} (Section~\ref{sec:lemmaA}): the corrected $A_4$ lifts, full $1$-cancellation for $\mathcal{F}_{43}\to\mathcal{D}(\tau)$, the finite-dimensional $\mathcal{A}_{34}$ Mor invariants identifying $\tau(\mathfrak{b}_n)$ and $\tau(\mathfrak{d}_n)$, the homology-level pair symmetry for $\tau^m$ ($m=1,2,3$, $n=1,2$), and the $300$-word $(M,\sigma)$ check.  All scripts exit $0$; the exploratory \texttt{10} is reported separately and not used.
+New in this version, supporting Lemma~\ref{lem:A1} (Section~\ref{sec:lemmaA}): the corrected $A_4$ lifts, full $1$-cancellation for $\mathcal{F}_{43}\to\mathcal{D}(\tau)$, the finite-dimensional $\mathcal{A}_{34}$ Mor invariants identifying $\tau(\mathfrak{b}_n)$ and $\tau(\mathfrak{d}_n)$, the homology-level pair symmetry for $\tau^m$ ($m=1,2,3$, $n=1,2$), and the $300$-word $(M,\sigma)$ check. Supporting the cocycle of Section~\ref{sec:cocycle}: the single-curve identity ($232/232$), the long-leg periodicity ($42/42$), the graded half-space dimensions ($1052/1052$ over $62$ probes), and the resolution-level checks for $pq=1/1,1/2$; the leg-only obstruction \texttt{04} ($2$ of $16$ classes) is recorded as a negative result.  All scripts exit $0$; the exploratory \texttt{10} is reported separately and not used.
 
 \section{Open Problems and 3D $\to$ 4D Outlook}\label{sec:open}
 
@@ -357,7 +452,7 @@ New in this version, supporting Lemma~\ref{lem:A1} (Section~\ref{sec:lemmaA}): t
 \end{openproblem}
 \begin{enumerate}
 \item \textbf{Midpoint alignment (corrected Lemma~\ref{lem:A1}).} The block-form Lemma~\ref{lem:A1} and its naturality input (F) are given in Section~\ref{sec:lemmaA} and verified computationally (\texttt{01}--\texttt{09}); the earlier individual-midpoint formulation and the old \texttt{missing\_lemma\_a/}\allowbreak\texttt{02} diagnostic are superseded.  Two items remain here: (a) a fully formal treatment of (F) for arbitrary words (the matching argument is the intended proof; it is verified for $300$ random words); (b) explicit bimodules $\mathcal{D}(\tau_k)$ for the other three half-twists.  The construction \texttt{10\_explicit\_}\allowbreak\texttt{generators.py} is exploratory: $k=0,2$ and the non-cyclic word $\tau_2\circ\tau_0$ match the predictions, while $k=1,3$ need the correct cyclic lift (the naive relabeling fails for one of $\mathfrak{b}_1,\mathfrak{d}_1$).  Item (b) is optional for the main argument, since the general $(M,\sigma)$ action and the matching property (F) are verified without it.
-\item \textbf{Closed-form $\mathrm{hw}_r(p/q)$ and arbitrary-$n$ cocycle:} Give an elementary formula for $\mathrm{hw}_r(p/q)$ without evaluating the Beatty walk, and a formal cocycle proof of $\HF(\mathfrak{r}(p/q), \mathfrak{i}_n(s;P)\oplus\mathfrak{i}_n(s;Q)) = 2n(u+u^{-1})\HF(\mathfrak{r}(p/q),\mathfrak{r}(s))$ for all $n\ge 1$ ($v_s\neq v_w$).
+\item \textbf{Closed-form $\mathrm{hw}_r(p/q)$ and arbitrary-$n$ cocycle:} Give an elementary formula for $\mathrm{hw}_r(p/q)$ without evaluating the Beatty walk.  For the cocycle, the single-curve refinement \eqref{eq:single-curve}, the $n$-fold traversal reduction (B), the reduction (A) to $s=1/0$, and the half-space graded dimensions \eqref{eq:halfspace} are verified ($232/232$, $42/42$, $1052/1052$); the remaining formal input is the uniform resolution matching \eqref{eq:local-L} (Lemma (L)) for arbitrary $p/q$, checked at the resolution level for $pq=1/1$ and $pq=1/2$.  This would give a formal proof of $\HF(\mathfrak{r}(p/q), \mathfrak{i}_n(s;P)\oplus\mathfrak{i}_n(s;Q)) = 2n(u+u^{-1})\HF(\mathfrak{r}(p/q),\mathfrak{r}(s))$ for all $n\ge 1$ ($v_s\neq v_w$).
 \item \textbf{Excluding odd $(a,b)$ in real $\HFT(T)$:} Show whether real 4-ended tangles in $B^3$ can realize an even-index curve (e.g.\ $i_2$) cancelling $i_1$ inside $g_s=0$ to yield multiplicity~$2$ at $t=-1$. Candidate tools include 2-component Torres constraints, $\mathrm{CFK}^-$/$U$-action, $d$-invariants of $\Sigma_2$, and direct $\HFT$ computation via \texttt{kht++}/\texttt{PQM.m}.
 \item \textbf{Full $\HFL$ for 2-component closures:} Verify full link Floer homology (beyond $\Delta_L$) on real 2-component closures using a multi-component $\HFL$ solver.
 \end{enumerate}
