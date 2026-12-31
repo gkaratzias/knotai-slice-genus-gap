@@ -105,9 +105,9 @@ midpoints of `b_n,d_n`.  The Case-2 cancellation is unchanged.  Therefore:
 
 The cocycle refinements from `v9_deep_structure/proof_attack_final8/cocycle_h3b2/`
 are now integrated into `paper_b.tex` as Section 3.3:
-- refined single-curve identity (2): `HF(r(p/q),i_n(s;P)) = HF(r(p/q),i_n(s;Q)) = n(u+u^{-1})HF(r(p/q),r(s))`, verified `232/232`;
+- refined single-curve identity (2): `HF(r(p/q),i_n(s;P)) = HF(r(p/q),i_n(s;Q)) = n(u+u^{-1})HF(r(p/q),r(s))`, verified `232/232` in `w_H` and `273/273` across `w_H,w_V,w_D` (`10_weightings_check.py`);
 - reductions (B) (n-fold traversal, verified `42/42`) and (A) (reduction to `s=1/0`, two-fold cover picture);
 - half-space graded dimensions (3): `dim H_A(aw)=u_r(aw+1)`, `dim H_B(aw)=u_r(aw-1)`, verified `1052/1052` over `62` probes × both pairs;
-- resolution-level form (4): `A(x_+)-A(x_-)=2`, checked for `pq=1/1` and `pq=1/2`;
+- resolution-level form (4): `A(x_+)-A(x_-)=2`, verified termwise for `pq=1/1` and only at the level of graded dimensions/class matching for `pq=1/2` (the middle blocks mix the halves);
 - the leg-only obstruction `04` (2 of 16 classes) is recorded as a negative result.
-Only the verified graded-dimension identities are claimed; the uniform resolution matching (L) for arbitrary `p/q` remains open (Open Problem 2).
+Only the verified graded-dimension identities are claimed; the pointwise uniform resolution matching (L) for arbitrary `p/q` remains open (Open Problem 2). The data-commit reference in §1 is updated to `84b2bea`/`9dc5bd4` (was `cf21763`).

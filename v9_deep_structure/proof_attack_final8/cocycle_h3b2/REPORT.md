@@ -12,11 +12,16 @@ direct-sum claim `H = H_A ⊕ H_B` (`A+B=H` only 712/1052; overlap/codim
 (1,1)/(2,2)/(3,3)); §5.7 states (L) precisely via the resolution definition from
 `[PQMod]` and gives two worked examples of the resolution matching (`pq=1/1`,
 `pq=1/2`, `09`): extreme resolutions are termwise lifts, middle blocks have an
-`A∩B` overlap class and a `mixed` cokernel class; the general-`p/q` proof
-remains open.
+`A∩B` overlap class and a `mixed` cokernel class; §5.8 verifies the
+single-curve and pair identities in the other two balanced weightings
+(`w_V, w_D`): 273/273 across `w_H, w_V, w_D` (`10_weightings_check.py`); the
+general-`p/q` proof remains open.
 
-**Scope:** `w_H = (1,-1,-1,1)`, `v_s ≠ v_w`, `p/q ≠ s` with `v_{p/q} ≠ v_w`,
-`HF` in the same centered normalization as `proof_attack_final6/h3b_halfwidth_proof/09_verify_all_h3b_proof.py`.
+**Scope:** `v_s ≠ v_w`, `p/q ≠ s` with `v_{p/q} ≠ v_w`, `HF` in the same
+centered normalization as `proof_attack_final6/h3b_halfwidth_proof/09_verify_all_h3b_proof.py`.
+The single-curve/pair identities (1),(2) are checked in all three balanced
+weightings (`10_weightings_check.py`); the half-space graded dimensions (3) and
+the resolution-level worked examples are for `w_H = (1,-1,-1,1)`.
 
 ## 1. Finding
 
@@ -571,6 +576,27 @@ finite combinatorial statement about the explicit curves, but it requires a
 uniform description of the resolution components (source/target dots and path
 labels) for arbitrary slope, which is not yet written.
 
+### 5.8 Other balanced weightings: `w_V` and `w_D` (sanity check)
+
+`01`, `06`–`09` were run in `w_H`.  `10_weightings_check.py` (`EXIT = 0`,
+~14 s) repeats the single-curve/pair check of `01` in
+`w_V = (1,1,-1,-1)` and `w_D = (1,-1,1,-1)` (and re-runs `w_H`), for
+admissible slopes/probes: the admissibility condition is
+`vec2(p,q) = (q mod 2, p mod 2) ≠ VW[w]`; inadmissible pairs fail
+`check_curved_undirected` (the known out-of-scope grading mismatch) and are
+excluded.  Per weighting: 5 admissible slopes, 7 admissible probes (parallel
+pairs excluded), `n ∈ {1,2,3}`.
+
+| weighting | cases | `u_P = n(u+u^{-1})u_r` | `u_Q = n(u+u^{-1})u_r` | `u_P = u_Q` | pair identity |
+|---|---|---|---|---|---|
+| `w_H` | 90 | 90/90 | 90/90 | 90/90 | 90/90 |
+| `w_V` | 90 | 90/90 | 90/90 | 90/90 | 90/90 |
+| `w_D` | 93 | 93/93 | 93/93 | 93/93 | 93/93 |
+| total | 273 | 273/273 | 273/273 | 273/273 | 273/273 |
+
+So the single-curve and pair identities are not `w_H`-specific; the
+half-space graded dimensions (3) and the worked examples remain `w_H`-only.
+
 ## 6. Files
 
 - `01_single_curve_identity.py` — reproduces the table above (`EXIT = 0`,
@@ -601,6 +627,9 @@ labels) for arbitrary slope, which is not yet written.
   stable resolutions of `u_r` and `u_i` for both pairs, classifies each `u_i`
   class as `A-only`, `B-only`, `A&B` or `mixed`, and checks the shifted
   dimensions (`EXIT = 0`).
+- `10_weightings_check.py` — single-curve/pair identity check in all three
+  balanced weightings (`w_H, w_V, w_D`): 273/273 cases (`EXIT = 0`, ~14 s),
+  admissible slopes/probes only (`vec2 ≠ VW[w]`).
 - `[PQMod]` source (`arXiv:1712.05050v3`) — extracted to a temporary directory
   for §5.7 (`def:ImmersedCurveInvariantspqMod` = Definition 5.1;
   `def:resolution`, `def:gradingVIAresolution` in `Classification.tex` §4.5);

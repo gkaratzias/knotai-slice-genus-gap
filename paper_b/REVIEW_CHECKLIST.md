@@ -2,7 +2,7 @@
 
 **Manuscript:** `paper_b/paper_b.tex` (compiled `paper_b/paper_b.pdf`, 9 pp).
 **Frozen references:** Paper A `10.5281/zenodo.25798068`; v4.1 preprint `10.5281/zenodo.25770101`.
-**State reviewed:** Paper B integration commit `84b2bea` (`paper_b/`); evidence in the same repository under `v9_deep_structure/proof_attack_final7/lemma_a1/` and `v9_deep_structure/proof_attack_final8/cocycle_h3b2/`.
+**State reviewed:** Paper B integration commit `84b2bea` (`paper_b/`), plus the current revision (§3.3 wording fixes and the `w_V`/`w_D` weighting check); evidence in the same repository under `v9_deep_structure/proof_attack_final7/lemma_a1/` and `v9_deep_structure/proof_attack_final8/cocycle_h3b2/`.
 This checklist is for the independent human check requested before any Paper B upload.
 
 ## 0. Reviewer quick start
@@ -18,6 +18,7 @@ This checklist is for the independent human check requested before any Paper B u
   python v9_deep_structure/proof_attack_final8/cocycle_h3b2/01_single_curve_identity.py   # 232/232, ~23 s
   python v9_deep_structure/proof_attack_final8/cocycle_h3b2/08_half_split_large.py       # 1052/1052, ~7 s
   python v9_deep_structure/proof_attack_final8/cocycle_h3b2/09_pq12_matching.py          # pq=1/2 example
+  python v9_deep_structure/proof_attack_final8/cocycle_h3b2/10_weightings_check.py       # 273/273, w_H,w_V,w_D, ~14 s
   python v9_deep_structure/proof_attack_final7/lemma_a1/01_full_reduction_midpoint.py     # A_4 lifts, F_43 -> D(tau)
   python v9_deep_structure/proof_attack_final7/lemma_a1/09_general_word_functoriality.py # 300 random words
   ```
@@ -36,8 +37,8 @@ This checklist is for the independent human check requested before any Paper B u
 
 | New item | Where | Status label in draft | Evidence / caveat |
 |---|---|---|---|
-| Cocycle: single-curve refinement, reductions (A),(B), half-space graded dimensions | §3.3, eqs. (1)–(4) | **VERIFIED** `232/232`, `42/42`, `1052/1052` | `01`–`09` in `proof_attack_final8/cocycle_h3b2/`; uniform resolution matching (L) open |
-| Resolution-level examples `pq=1/1`, `pq=1/2` | §3.3, final paragraph | verified | worked example `pq=1/1`; `09_pq12_matching.py`; general `p/q` open |
+| Cocycle: single-curve refinement, reductions (A),(B), half-space graded dimensions, weighting checks | §3.3, eqs. (1)–(4) | **VERIFIED** `232/232` ($w_H$), `273/273` ($w_H,w_V,w_D$), `42/42`, `1052/1052` | `01`–`10` in `proof_attack_final8/cocycle_h3b2/`; uniform resolution matching (L) open |
+| Resolution-level examples `pq=1/1`, `pq=1/2` | §3.3, final paragraph | verified | `pq=1/1` termwise; `pq=1/2` graded-dimension/class matching only (middle blocks mix the halves); general `p/q` open |
 | Corrected Lemma A.1 (block form), naturality input (F) | §3.6, Lemma 3.5, proof | **PROVEN from (F), VERIFIED** | matching argument + `01`–`09`; (F) verified for 300 random words |
 | Replacement per-slope symmetry Proposition | §3.6, Prop. 3.7 | **PROVEN from (F)** | reduces to Lemma 3.5; case analysis unchanged from v4.1 |
 | Remark on old individual-midpoint formulation | §3.6, Remark 3.6; §4 item (5) | refuted | `τ` + `w_D`: `(-1/2,+1/2)`; old `02` script diagnosis |
@@ -64,10 +65,14 @@ This checklist is for the independent human check requested before any Paper B u
 4. **Theorem 3.2 (`H3b`) and the §3.3 cocycle:** the exact `Γ₀(2)`-equivariant
    half-width law and the `v_s ≠ v_w` `i_n` identity. The pair identity is
    verified `110/110` for `n∈{1,2,3,4}`; the refined single-curve identity (2)
-   is verified `232/232`, the long-leg periodicity `42/42`, and the half-space
-   graded dimensions (3) `1052/1052` over `62` probes × both pairs. Only these
-   graded-dimension identities and the two worked examples are claimed; no
-   stronger decomposition is asserted.
+   is verified `232/232` in `w_H` and `273/273` across `w_H,w_V,w_D` for
+   admissible slopes/probes (`10_weightings_check.py`, `n∈{1,2,3}`); the
+   long-leg periodicity is `42/42`, and the half-space graded dimensions (3)
+   `1052/1052` over `62` probes × both pairs. The resolution matching is
+   verified termwise at `pq=1/1`; at `pq=1/2` only the graded dimensions and
+   class matching are verified (the middle blocks mix the halves). Only these
+   identities and the two worked examples are claimed; no stronger
+   decomposition is asserted.
 5. **Rank/`±1` shift mechanism in H3b-2 (Lemma (L)):** both `i_n(s;P)` and
    `i_n(s;Q)` contribute both shifts (the earlier `P→+1, Q→−1` sketch is
    superseded). At `s=1/0`, the two long legs `x=±ε` project to the same
@@ -94,10 +99,13 @@ This checklist is for the independent human check requested before any Paper B u
   condition on `w` or on the slope needed?  Can the resolution matching
   `A(x_+)−A(x_-)=2` be proved uniformly from
   `[Zib20, Definition 5.1 and §4.5]`?
-- **Q3 (Scope of §3.3).** Are the hypotheses `p` odd, `v_{p/q}≠v_w`, `v_s≠v_w`,
-  `w=w_H` the correct scope for the single-curve identity (2) and the
-  half-space identities (3)?  Are other weightings obtained by `SL_2(ZZ)`
-  conjugation as asserted?
+- **Q3 (Scope of §3.3).** Are the hypotheses `v_{p/q}≠v_w`, `v_s≠v_w` the
+  correct scope for the single-curve identity (2)?  The identities (1),(2) are
+  now checked directly in all three balanced weightings (`w_H,w_V,w_D`;
+  `10_weightings_check.py`, `273/273`, admissible slopes/probes only,
+  `n∈{1,2,3}`); is the `SL_2(ZZ)`-conjugation argument still needed, and are
+  the half-space identities (3) (verified for `w_H` only) expected in the
+  other weightings with an analogous `A/B` splitting?
 - **Q4 (Theorem 3.2(2)).** Given (2), does the pair identity (1) follow
   formally by additivity of `HF`, and is the half-width consequence
   `hw_r+1` (independent of `n`) then immediate?

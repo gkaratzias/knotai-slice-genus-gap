@@ -30,8 +30,9 @@ Neither is modified here.
 For the independent human check: `paper_b.pdf` (9 pp),
 `paper_b_overleaf.zip` (self-contained `paper_b.tex` + `README.md`), and
 `REVIEW_CHECKLIST.md` (reviewer quick start, claim-to-evidence map, specific
-questions, open items).  State reviewed: commit `84b2bea`; evidence scripts in
-`v9_deep_structure/proof_attack_final7/lemma_a1/` and
+questions, open items).  State reviewed: commit `84b2bea`, plus the current
+revision (§3.3 wording fixes and the `w_V`/`w_D` weighting check); evidence
+scripts in `v9_deep_structure/proof_attack_final7/lemma_a1/` and
 `v9_deep_structure/proof_attack_final8/cocycle_h3b2/`.  No e-print files are in
 the repo or the zip.
 
@@ -40,7 +41,8 @@ the repo or the zip.
 - `v9_deep_structure/proof_attack_final7/lemma_a1/` — scripts `01`–`09` verified
   (`EXIT=0`), `10` exploratory; details in `REPORT.md` there.
 - `v9_deep_structure/proof_attack_final8/cocycle_h3b2/` — cocycle scripts
-  `01`–`09` verified (`EXIT=0`); details in `REPORT.md` there.
+  `01`–`10` verified (`EXIT=0`; `10` is the `w_H/w_V/w_D` weighting check);
+  details in `REPORT.md` there.
 
 ## Compilation (local check)
 
@@ -79,12 +81,14 @@ Compiled with **Tectonic 0.17.0** (temp install, not part of the repo):
   `τ(b_n), τ(d_n)`, the HF-level pair symmetry for `τ^m` (`m=1,2,3`) and the
   random-word `(M,σ)` check are in place.  Lemma 3.5 / Prop. 3.7 are labelled
   **PROVEN from (F), VERIFIED** (not unconditional).
-- Cocycle integrated as §3.3: single-curve refinement (verified `232/232`),
-  `n`-fold traversal (verified `42/42`), reduction to `s=1/0`, and the graded
-  half-space dimensions (verified `1052/1052` over `62` probes × both pairs),
-  plus resolution-level checks for `pq=1/1, 1/2`.  The paper claims only the
-  verified graded-dimension identities; the uniform resolution matching (L)
-  for arbitrary `p/q` is stated as open (Open Problem 2).
+- Cocycle integrated as §3.3: single-curve refinement (verified `232/232` in
+  `w_H`, `273/273` across `w_H,w_V,w_D`), `n`-fold traversal (verified
+  `42/42`), reduction to `s=1/0`, and the graded half-space dimensions
+  (verified `1052/1052` over `62` probes × both pairs); the resolution-level
+  check is termwise at `pq=1/1` and graded-dimension/class-matching at
+  `pq=1/2`.  The paper claims only these verified identities; the pointwise
+  uniform resolution matching (L) for arbitrary `p/q` is stated as open
+  (Open Problem 2).
 - `paper_b.tex` replaces the external `\ref{rmk:RelativeGradings}` with
   `\cite[Remark \texttt{rmk:RelativeGradings}]{Zib20}`; all `\ref`s resolve.
 - Still open for an unconditional proof of the main conjecture: arbitrary-`n`
